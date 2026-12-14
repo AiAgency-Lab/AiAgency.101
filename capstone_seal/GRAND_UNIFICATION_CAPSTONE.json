@@ -1,0 +1,29 @@
+﻿{
+    "timestamp_utc":  "2026-12-14T22:55:44Z",
+    "domain_anchor":  "aiagency101.pty",
+    "xyo_anchor":  "aiagency101.xyo",
+    "sovereign_wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "trinity_capstone_root":  "0xd3cb310ef3d5e841c999dac0f94b758c2cc040811cd160d6f307519b1f5e6f74",
+    "onchain_anchor_tx":  "0x719903baf874fe2e85a65367117eebb9c92c8fff0d1bd6a7417dbe710b1d26fa",
+    "erc721_contracts":  [
+                             "0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1",
+                             "0x68cAd734a0ff70C35bEB2B6D76aB329B82BE8A30"
+                         ],
+    "pillar_repositories":  {
+                                "BitcoinERC721":  {
+                                                      "path":  "C:\\bitcoin-erc721",
+                                                      "root":  "6122791535f36ebd06e104ec7d7af15c24271517",
+                                                      "head":  "6122791535f36ebd06e104ec7d7af15c24271517"
+                                                  },
+                                "WitnessingRepo":  {
+                                                       "path":  "C:\\SPACE\\Witnessing_state_layer",
+                                                       "root":  "6d005e18d541f4db65c9e855cf1f66d6a063f0ab",
+                                                       "head":  "7447664c6544928833b2c692c6f3cf991863ab41"
+                                                   },
+                                "MerkleCore":  {
+                                                   "path":  "C:\\RobDoe-Merkle-Core",
+                                                   "root":  "32601068d6d43ad909b790dc860f671e846285ec",
+                                                   "head":  "2fb2085cb92e448ff58e36b698183b8ce1511a92"
+                                               }
+                            }
+}
