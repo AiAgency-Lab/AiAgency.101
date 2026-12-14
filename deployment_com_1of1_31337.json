@@ -1,0 +1,9 @@
+﻿{
+    "timestamp_utc":  "2026-12-14T21:08:08.5750666Z",
+    "contract":  "0x848DEfD2C16C90562D0BDFc0b41492455b9a178c",
+    "standard":  "ERC721-COM-STRICT-1OF1",
+    "domain":  "\"robdoe.com\"",
+    "domain_hash":  "0x3a7317b5513417cb08a6cb973b79e758fcbfeee53b3561c102d5612e1338de60",
+    "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "total_supply":  1
+}

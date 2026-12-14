@@ -1,0 +1,16 @@
+{
+    "chain_id":  31337,
+    "rpc_url":  "http://127.0.0.1:8545",
+    "deployer":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "treasury":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "master_root":  "0xeab510b0203cf21ae6029e95d7a4475b604a57838f0d9d0666fc6f31f6807e1e",
+    "deployed_utc":  "2026-12-10T21:40:46Z",
+    "contracts":  {
+                      "SovereignToken20":  "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+                      "SovereignDomainRegistryV2":  "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+                      "RobDoeNFT":  "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+                      "SovereignLattice1155":  "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+                      "SovereignFullArchive":  "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+                      "SovereignEquilibriumEngine":  "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6"
+                  }
+}

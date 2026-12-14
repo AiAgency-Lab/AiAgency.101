@@ -1,0 +1,9 @@
+﻿{
+    "timestamp_utc":  "2026-12-14T21:04:42.0935701Z",
+    "contract":  "0x68cAd734a0ff70C35bEB2B6D76aB329B82BE8A30",
+    "standard":  "ERC721-STRICT-1OF1",
+    "total_supply":  "1",
+    "token_id":  1,
+    "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "token_uri":  "\"ipfs://robdoe-com-1of1\""
+}

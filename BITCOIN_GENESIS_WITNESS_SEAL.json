@@ -1,0 +1,11 @@
+﻿{
+    "protocol":  "BITCOIN_MAINNET_GENESIS_WITNESS",
+    "timestamp_utc":  "2026-12-14T17:30:30.5671725Z",
+    "btc_tip_height":  980165,
+    "btc_tip_hash":  "00000000000000000000f62646031ba8bcd759965d9f33c93d927f2be82fb5c8",
+    "anvil_chain_id":  31337,
+    "anvil_archive":  "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+    "anvil_state_sha256":  "894bf44004435f450e2bdff88bcc217c9345df01ccfeb09c2d183512ebb297a9",
+    "witness_root":  "0xe5fd8a6ab8d25e4d6a05582e4a34bbf8b4bb46a2493b0b12b4e6470b9b3ea052",
+    "ots_proof":  "CALENDAR_OFFLINE"
+}

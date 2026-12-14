@@ -1,0 +1,15 @@
+﻿{
+    "description":  "1-of-1 ERC721 sovereign asset",
+    "name":  "RobDoe Genesis Domain",
+    "attributes":  [
+                       {
+                           "value":  "Genesis",
+                           "trait_type":  "Edition"
+                       },
+                       {
+                           "value":  "robdoe.com",
+                           "trait_type":  "Domain"
+                       }
+                   ],
+    "image":  "ipfs://robdoe-com-1of1"
+}
