@@ -1,0 +1,33 @@
+﻿{
+    "timestamp":  "2026-12-15T22:20:19.7029193+11:00",
+    "clock_mhz":  40,
+    "baud_rate":  115200,
+    "bft_nodes":  14,
+    "quorum_votes":  14,
+    "quorum_valid":  true,
+    "quantum_cycles":  64,
+    "compound_yield":  9.16259581,
+    "seeds":  [
+                  0.034,
+                  0.052,
+                  0.75,
+                  0.15
+              ],
+    "merkle_root":  "0x0a66e78906ece057d2dd66d9685d6291a62455bc825dc8215a594acf6e0ef2ab",
+    "node_attestations":  {
+                              "Node_14":  "0xbcb70372ae88abe1386660204f0ecd28d3fa873155b22a2b3b662d4cf9b6f83f",
+                              "Node_08":  "0x9ffd90de0ce5ddba40d3b48f02838bd5553ba3e0cc5ac899eae92ec7b9f8bd54",
+                              "Node_07":  "0x3e6a34cd5f5d2e654e5e42b8864772c4772bea51db1d842f417b74d476487699",
+                              "Node_05":  "0x3c626fdf4fed29d9efc12810cd47962fe02d5ce752f233e16503ecf1c13d896a",
+                              "Node_13":  "0xd33697ef50d0803cfade8ac6d3224593a48deac6abd60de6628ac1a554b0a7a0",
+                              "Node_04":  "0xc1d77425d6edf42a39579b5bdeaae73de7114d2f6be3d070ca4535661f4506c6",
+                              "Node_10":  "0x85783edc39c284f6a29f0ddbf8008dec477c106da7b69851c16cf4248d803f20",
+                              "Node_02":  "0x051aeedad7636e8e0035e632551ad328903666af9428100a21118d5991289743",
+                              "Node_12":  "0x63749e48e7c53faec037d968c6a87028cc1dbf009f20bb50a412ddfd8ffdbe65",
+                              "Node_09":  "0xe3c39ddcfcc5e926faff277cb25546221e2cd76de203c4fa2fd37d870fe71ede",
+                              "Node_03":  "0x7d44193162d08324f1ed3cb2a0a2ae5215dccd7554dc49cd15556d538d81daea",
+                              "Node_01":  "0x3fd7aac056564f676f62e4db8f283f8486c691875b4885846fd3a52a60b1a6cc",
+                              "Node_11":  "0xd08a8f6c91022c81549c5f8882f66ed30434573296c87a4d59bf538b639938c1",
+                              "Node_06":  "0xbdda13f3a52c91b2419193a24c9afd16ca54ca0b5481c40c710176878fd8fe8e"
+                          }
+}
