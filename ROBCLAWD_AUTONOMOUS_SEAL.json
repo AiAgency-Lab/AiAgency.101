@@ -1,0 +1,15 @@
+{
+    "seal_sequence":  1,
+    "timestamp":  "2026-12-15T17:11:14.8149239Z",
+    "clock_mhz":  40,
+    "pattern":  "EHF_HARMONIC_SYNC",
+    "event_count":  2,
+    "primary_artifact":  "ehf_live_state.json",
+    "artifact_sha256":  "0xb1e27b17051cac405e8681f17b3113723b843c5d6fbe0607ecb7280bbcac02b6",
+    "sator_625_index":  40,
+    "sator_glyph":  "O",
+    "ehf_witness_link":  "EHF:MANA-Ð¡Ð˜Ð›Ð-é“ (91.8%)|XYO:b9aac686ea8dea6e",
+    "cumulative_yield":  9.31473357,
+    "prev_root":  "0x9284a348b8e7eb805fe3210453740e870510949744d581835a8b9b9aae4d116d",
+    "merkle_root":  "0x5e9c6698a157554f077aa6833ae835212eb7034899ec324404c25fac951e8396"
+}
