@@ -1,5 +1,5 @@
 ﻿{
-    "timestamp":  "2026-12-15T22:20:19.7029193+11:00",
+    "timestamp":  "2026-12-15T22:21:42.5906486+11:00",
     "clock_mhz":  40,
     "baud_rate":  115200,
     "bft_nodes":  14,
@@ -13,21 +13,21 @@
                   0.75,
                   0.15
               ],
-    "merkle_root":  "0x0a66e78906ece057d2dd66d9685d6291a62455bc825dc8215a594acf6e0ef2ab",
+    "merkle_root":  "0x432c1946dc2cea088045a4335233a2af217e9156f68de63bc44064cc250baeb6",
     "node_attestations":  {
-                              "Node_14":  "0xbcb70372ae88abe1386660204f0ecd28d3fa873155b22a2b3b662d4cf9b6f83f",
-                              "Node_08":  "0x9ffd90de0ce5ddba40d3b48f02838bd5553ba3e0cc5ac899eae92ec7b9f8bd54",
-                              "Node_07":  "0x3e6a34cd5f5d2e654e5e42b8864772c4772bea51db1d842f417b74d476487699",
-                              "Node_05":  "0x3c626fdf4fed29d9efc12810cd47962fe02d5ce752f233e16503ecf1c13d896a",
-                              "Node_13":  "0xd33697ef50d0803cfade8ac6d3224593a48deac6abd60de6628ac1a554b0a7a0",
-                              "Node_04":  "0xc1d77425d6edf42a39579b5bdeaae73de7114d2f6be3d070ca4535661f4506c6",
-                              "Node_10":  "0x85783edc39c284f6a29f0ddbf8008dec477c106da7b69851c16cf4248d803f20",
+                              "Node_14":  "0x0b20c670264ed77bab081d976e12c09e7f1532a0dc09a14939a1a06f3cd8ce77",
+                              "Node_08":  "0x567673d3d8b41fd7877cb79e39627d56f3dd6b1dcab8f631538887129b0c7f77",
+                              "Node_07":  "0x18395faf2be94a7a4e22133a65cc72583c5c3cf34100fda37510c849b4d751cc",
+                              "Node_05":  "0xdb143d0e1c80f653c22f83b0fbbe35d8a454e7780a89fe13db25a9edbe1c3213",
+                              "Node_13":  "0xb80fbc34dedc2f1acfb3588bab3ed590be7ee9e7b45d75257c33beca409fa222",
+                              "Node_04":  "0xd52d8a5f4f97f8412160240527e6505ef3a6d656a13aafd179bda1885c6e6843",
+                              "Node_10":  "0x6d9dc92b6441e5b1cece38e512618cc64e74e73d4f8ce31f9dcd0b2bb6b743a3",
                               "Node_02":  "0x051aeedad7636e8e0035e632551ad328903666af9428100a21118d5991289743",
-                              "Node_12":  "0x63749e48e7c53faec037d968c6a87028cc1dbf009f20bb50a412ddfd8ffdbe65",
-                              "Node_09":  "0xe3c39ddcfcc5e926faff277cb25546221e2cd76de203c4fa2fd37d870fe71ede",
-                              "Node_03":  "0x7d44193162d08324f1ed3cb2a0a2ae5215dccd7554dc49cd15556d538d81daea",
+                              "Node_12":  "0x8dd9836d05eb19962607b1633494686673cf2faf774e8659b4a4c1a4b239b7b2",
+                              "Node_09":  "0x1125f8444090f5471cb7031917a7d2a0c85ddd147b385d985f5a05297ca441e0",
+                              "Node_03":  "0x7fd01f18d4124432f3c6bdc2baed923d4f867116375b4e2db9642bfd37bdac7e",
                               "Node_01":  "0x3fd7aac056564f676f62e4db8f283f8486c691875b4885846fd3a52a60b1a6cc",
-                              "Node_11":  "0xd08a8f6c91022c81549c5f8882f66ed30434573296c87a4d59bf538b639938c1",
-                              "Node_06":  "0xbdda13f3a52c91b2419193a24c9afd16ca54ca0b5481c40c710176878fd8fe8e"
+                              "Node_11":  "0x15b890a5f3b68e5f994f7a6c485fffc69768f2c0f9b61203f0939d773c88ec95",
+                              "Node_06":  "0x2cf3471ff0e01aeca09b16b08e8bfd3506e0bbf565473cfa95cdf4a229657173"
                           }
 }
