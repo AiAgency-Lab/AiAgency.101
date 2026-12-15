@@ -1,0 +1,13 @@
+﻿{
+    "timestamp_utc":  "2026-12-15T01:17:11Z",
+    "entity":  "ROBDOE PTY TLD",
+    "jurisdiction":  "NSW, Australia (UTC+11:00)",
+    "source_file":  "My_Main_Portfolio_transactions_JjRtmX.csv",
+    "transaction_count":  33,
+    "tx_merkle_root_sha256":  "0x8fe18959e102994992b42dcbd94816a077833a43e228555ce9391040f1c2067d",
+    "bitcoin_erc721_root":  "0x62e3ce7f1ea1aa38e2d45d0d17f0e3a5c1fe6b93ebcdb94a7c21d3fc58146735",
+    "net_summary_usd":  {
+                            "total_buy_cost_usd":  90918793399.94,
+                            "total_sell_proceeds_usd":  10981.77
+                        }
+}
