@@ -1,0 +1,32 @@
+﻿{
+    "timestamp_utc":  "2026-12-15T00:05:42.7880242Z",
+    "chain_id":  31337,
+    "block_number":  6619,
+    "sov_contract":  "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+    "balances":  [
+                     {
+                         "Role":  "Primary-SelfCustody",
+                         "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                         "Local_ETH":  5750,
+                         "Local_SOV":  500000
+                     },
+                     {
+                         "Role":  "Secondary-SelfCustody",
+                         "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                         "Local_ETH":  3000,
+                         "Local_SOV":  300000
+                     },
+                     {
+                         "Role":  "Custody-Lite-Relay",
+                         "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                         "Local_ETH":  1000,
+                         "Local_SOV":  200000
+                     },
+                     {
+                         "Role":  "Deployer-Vault",
+                         "Address":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                         "Local_ETH":  249.8508,
+                         "Local_SOV":  0
+                     }
+                 ]
+}

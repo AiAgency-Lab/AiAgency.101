@@ -1,0 +1,36 @@
+{
+  "liquidity_data": {
+    "invariant_base": 932808725,
+    "timestamp": "2026-12-14T23:42:31.581741+00:00",
+    "pools": {
+      "BTC": {
+        "volume": 79.08,
+        "anchor": 76.0,
+        "status": "SECURED_LEDGER"
+      },
+      "HYPE": {
+        "volume": 10600.0,
+        "status": "ACTIVE_YIELD"
+      },
+      "BNB": {
+        "volume": 500.0,
+        "status": "LIQUID_RESERVE"
+      },
+      "CHECK": {
+        "volume": 753.0,
+        "status": "VERIFIED_ATTESTATION"
+      },
+      "GECKO": {
+        "volume": 10000.0,
+        "status": "POOL_SYNC"
+      },
+      "ECHO": {
+        "volume": 500.0,
+        "status": "MOVEVM_STAKED"
+      }
+    },
+    "system_status": "ABSOLUTE_EQUILIBRIUM"
+  },
+  "hyper_seal": "ad86bc29c02b733b5480f66b8a1296677e14f5e5df350eb21b02406e5115310664893fcf96a7a7005ebf3b64a5f4497a412ed85c0c1c4c22d665c7c6daf47dea",
+  "seal_algorithm": "SHA-512-CANONICAL"
+}
