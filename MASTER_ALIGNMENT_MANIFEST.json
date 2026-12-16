@@ -1,0 +1,715 @@
+{
+    "timestamp_utc":  "2026-12-16T07:42:40.0156374Z",
+    "aligned_count":  117,
+    "master_merkle_root":  "0x3cc0c34dcf303b2a2a003ba4a2899d63164f3080d002f3a8a23f8560db13b8e3",
+    "workspaces":  [
+                       "C:\\SPACE",
+                       "C:\\Tron-grid",
+                       "C:\\RobclawD",
+                       "C:\\bitcoin-erc721"
+                   ],
+    "artifacts":  [
+                      {
+                          "Workspace":  "C:\\SPACE",
+                          "Artifact":  "SPACE_WORKSPACE_SEAL.json",
+                          "Sha256":  "0xc7841ef118e0ec529cd622c2e2b417d722814daf0009d09dad1b2b548f3c3f82",
+                          "Bytes":  225
+                      },
+                      {
+                          "Workspace":  "C:\\Tron-grid",
+                          "Artifact":  "ASCII_MOTION_SEAL.srt",
+                          "Sha256":  "0xb6a2f2c55676276124d843b2b37f59f96a11a52004b1f61a9a3e0cea5aa505f2",
+                          "Bytes":  69591
+                      },
+                      {
+                          "Workspace":  "C:\\Tron-grid",
+                          "Artifact":  "DOMAIN_CUSTODY_MINT_REGISTRY.json",
+                          "Sha256":  "0x5a1cba28e95fd99b0623e2699f7a06caed7572bb99ecd79721778203e0ac6f1a",
+                          "Bytes":  2070
+                      },
+                      {
+                          "Workspace":  "C:\\Tron-grid",
+                          "Artifact":  "POW_GRAND_MERKLE_ROOT.json",
+                          "Sha256":  "0x7f68f7ec10d47e6b411b6ddcf83e04febe6e1a61cee67c5e9667dde90ad35b9d",
+                          "Bytes":  207282
+                      },
+                      {
+                          "Workspace":  "C:\\Tron-grid",
+                          "Artifact":  "QUAD_SOVEREIGN_GRAND_UNIFICATION_SEAL.json",
+                          "Sha256":  "0xd68a3cefd27ec75817a4c6af92c3bd775503dc642d71ac49cc249a21102b6a3d",
+                          "Bytes":  1227
+                      },
+                      {
+                          "Workspace":  "C:\\Tron-grid",
+                          "Artifact":  "SATOR_625_MATRIX_SEAL.json",
+                          "Sha256":  "0x94841f6ccb665c7b08eb547caf96005ff6dd393313685bea38ac7f26d4a4d6a4",
+                          "Bytes":  338
+                      },
+                      {
+                          "Workspace":  "C:\\Tron-grid",
+                          "Artifact":  "SATOR_9LEVEL_TENET_SEAL.json",
+                          "Sha256":  "0x39941a8c2a47b7cd0d5040ec770488fe7752c790b88d8e01d860c10d9cd2992a",
+                          "Bytes":  5045
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "13ms_ledger.json",
+                          "Sha256":  "0x97a3fbc8fffc016050b3e89e7f0dd3402a3ce15784681e963203126624e0d944",
+                          "Bytes":  2785
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "AERO_BYPASS_3RDPERSON_SEAL.json",
+                          "Sha256":  "0x5afa06d8472be06bc179dacb2ca6d0597ebad92c64ca84477316425c5467345f",
+                          "Bytes":  1989
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "AIAGENCY101_POLYGON_LIVE_PROOF.json",
+                          "Sha256":  "0xbcf1f7420bab8b2945068a90c12b2b02d5105e68372b690487016380fa78ddf9",
+                          "Bytes":  1718
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "AIAGENCY101_XYO_DUAL_DOMAIN_SEAL.json",
+                          "Sha256":  "0x837c041a46a191dca41b9bc553dac7364e2b4a53795ee212daea2732bc6d160b",
+                          "Bytes":  778
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "AIRBENDER_88_FRACTAL_DAG_SEAL.json",
+                          "Sha256":  "0x03f57f04b539b3c12592012f265d49c377d7d8c4e0f8b803758f93a43af88b0a",
+                          "Bytes":  489
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "APEX_CAPSTONE_LEDGER_SEAL.json",
+                          "Sha256":  "0xf7a63c0b0c94a4adaad92c82086ac8cdde5e510559989fafbc4b51e8d9b2eb44",
+                          "Bytes":  36797
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "APEX_STATE_SEAL.json",
+                          "Sha256":  "0x4b0adbff90cf2b0cbd26a6aa7c1eb4cb10bf836bf069f45223e92d3de3f7fe0a",
+                          "Bytes":  33672
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ASIC_5D_ERC721_NFT_SEAL.json",
+                          "Sha256":  "0xe2f47062e9e4211156c0fe3019740a2639aaeea3599a6de0cc1d587e94f27949",
+                          "Bytes":  3479
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ASSET_VALUATION_SEAL.json",
+                          "Sha256":  "0xa0da5e158c1d02e52c72a3c058d457aa45cdd406a1cfd3fb27538efe26eddf60",
+                          "Bytes":  1513
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "BFT3_DOMAIN_ANCHOR_SEAL.json",
+                          "Sha256":  "0xe6af2972d726f91a185606317d987009cb63b2e722f74185fca6896bb0cc16eb",
+                          "Bytes":  2070
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "BINARY_ORACLE_3N7_MARKOV_SEAL.json",
+                          "Sha256":  "0x8d975453e0168b2bce977d72870bc96c3b7e839a87922b98a60dd4ff47ba2358",
+                          "Bytes":  2311
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "BITTY_MASTER_UNIFIED_SEAL.json",
+                          "Sha256":  "0x32fb25524ce2e73c8336946fb8923737c5c714f37c1a9b22a0897fab26ea057b",
+                          "Bytes":  6599
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "BLACKHAT_PYTHON3_SEAL.json",
+                          "Sha256":  "0x305cf5799952c17dc4dbca789127a3014c6e9d17f0db1ecb496c3a70a36e23e7",
+                          "Bytes":  332
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "BOM_XYO_VALIDATION_PROOF.json",
+                          "Sha256":  "0x62cb41cffeb41928b30ac42b0be3a34d3c6c603d882c2ece4069915e9b2478b5",
+                          "Bytes":  1522
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "BUREAU_OF_METEOROLOGY_SEAL.json",
+                          "Sha256":  "0x95ed1f3b1a3d529e055938973495ff12e5d50d8636a6a6bf3b0c143cb586055c",
+                          "Bytes":  356
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "BYZANTINE_BFT_CONSENSUS_SEAL.json",
+                          "Sha256":  "0x78ee3311994f3212770f88295a502a8cf8db776cdb961990acdf49afed749893",
+                          "Bytes":  9900
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "chain31334_audit_seal.json",
+                          "Sha256":  "0xd35153b155e5905bac919e36d32d350f00227aa5c91741eae3ce9c0e7bccb57e",
+                          "Bytes":  5439
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "CHEST_RIG_CRUX_ENTROPY_SEAL.json",
+                          "Sha256":  "0x9576c390c0cc4ea0a9adba175f0d72f26a7364f15bfd723e5daf418667bd3f05",
+                          "Bytes":  3210
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "CHON_KINETIC_ML_SEAL.json",
+                          "Sha256":  "0x586d750124cbea12ab19e50871ea1c56b21eb7c94a044c85f5678ea3e92b0191",
+                          "Bytes":  931
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "CIRCADIAN_BIOELECTRIC_BRIDGE_SEAL.json",
+                          "Sha256":  "0x32a940720bedc40da536d7e0274fee25f11b47a4c3cd3d11f70c385868432783",
+                          "Bytes":  4624
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "CLOSED_LOOP_INVARIANCE_SEAL.json",
+                          "Sha256":  "0xbec2644ed68904dbde7c78326299da25d3cec4c9e13386f4d4b21602e9efbfeb",
+                          "Bytes":  499
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "COLLAPSE_TO_ONE_KAGGLE_SEAL.json",
+                          "Sha256":  "0xea6115cc75cca558e8b355dfd75492f927b9dc2aa7af2bcb5ceb5e71d1ac595c",
+                          "Bytes":  520
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "CONSOLIDATED_SESSION_MERKLE_SEAL.json",
+                          "Sha256":  "0xd622c9c60324aeea1b8db042299a1d56210a70974e87af2ad669c57812e301da",
+                          "Bytes":  1982
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "CROSS_WORKSPACE_GRAND_BRIDGE_SEAL.json",
+                          "Sha256":  "0x0ac91980771b434d39ec1585a0c4c408ca0fe2d2bac3d29d2b831ab6724d6cef",
+                          "Bytes":  4532
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "DEFENSIVE_ATTESTATION_SEAL.json",
+                          "Sha256":  "0x9cdfaca3b7c06c4e1daaf9c9fe18ac5cc295db90210ae49870981e71aa2be097",
+                          "Bytes":  1860
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "DOCKER_3ENGINE_AUDIT_SEAL.json",
+                          "Sha256":  "0x83aca97d0422d4295372c45e41b394b7f7bde13b5de65b2d637cbc0b13c75fe1",
+                          "Bytes":  151
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "DUAL_OSCILLATOR_MATH_SEAL.json",
+                          "Sha256":  "0xf6a7eec8adbf3adee046dd870062187136e213dcf674bf1667ef65060124ce58",
+                          "Bytes":  527
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "E14_DOCKER_CONSENSUS_SEAL.json",
+                          "Sha256":  "0xc85eb740ea10c82508e83df011e119c3e692c73852173e7eba1418bdf96f013f",
+                          "Bytes":  3194
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ENERGI_CHAIN_31334_RECEIPT.json",
+                          "Sha256":  "0x0a5d564b1ff5462489c5430240b2461d3f5641d5c624c85b14cbe5e34b1c6049",
+                          "Bytes":  1025
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ENERGI_CHAIN_31337_RECEIPT.json",
+                          "Sha256":  "0xfb2d541f2a0678fa5a79c9379b24785899f7b5dca0aa56615128edc8752b6954",
+                          "Bytes":  937
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ENERGI_SEAL.json",
+                          "Sha256":  "0x616c7f969af2d6a1b024c9bf32f0874ed62870ebbdcaf74a9354e31fd04b2de1",
+                          "Bytes":  312
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ENTERPRISE_MASTER_ATTESTATION.json",
+                          "Sha256":  "0xfc098597ad2318e5c67e3ae8229dc83336dc74524ab743cce312e438183c8ba2",
+                          "Bytes":  6007
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ENTROPOLY_R1_ATTRACTOR_SEAL.json",
+                          "Sha256":  "0x7a7605cb720c537f9f46c48659d2f3afc7a4c1913f3eeee6508cf332147e7a3d",
+                          "Bytes":  3729
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ERC721_COM_PTY_1OF1_SEAL.json",
+                          "Sha256":  "0x2c507e3d2bd512f2cbaedb9fe3aedebdc554f62f78ee3227926f9a981c8b2780",
+                          "Bytes":  1727
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "EXTERNAL_SHADOW_RIPPLE_SEAL.json",
+                          "Sha256":  "0xb4d17c33018ca375191b53b889bf783af1ff7533948a80b4343ae9dec310e95e",
+                          "Bytes":  4212
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "FIRE17_DAY72_SHARED_PERCEPTION_SEAL.json",
+                          "Sha256":  "0xc0a57f15d9caeabf7ec84a5af7c1b270b0974c0b05f6a4ff973fbc94e30656f7",
+                          "Bytes":  2568
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "FOUR_FOLD_ARCSEC_SEAL.json",
+                          "Sha256":  "0x41644d622740c2d1f252cce4428857170e1497454b5f82d125d5eb4f02c4d13c",
+                          "Bytes":  2452
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "FOUR_GATE_QIGONG_REIKI_SEAL.json",
+                          "Sha256":  "0x84cb8832a3974c3798c24f8d9e6ac277717f4575436875330a3e7331ccc55a86",
+                          "Bytes":  1501
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "FULL_THROTTLE_MASTER_SEAL.json",
+                          "Sha256":  "0x526afb15902cd26005e3c035192dfc1b7dcb9e7784bff4337634b4a7b6d05ade",
+                          "Bytes":  326
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "GITTAGS_78_MERKLE_BTREE_SEAL.json",
+                          "Sha256":  "0x852debfd8a664a70bb0d0e82552144ea3e93f5ad8fd7994351dda5fb2b168593",
+                          "Bytes":  107982
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "GODSEYE_TENET_7LANG_SEAL.json",
+                          "Sha256":  "0x1676fd7ee6b53fe8e913631e18320404fe7a7315b2e76796403af1eff7c7b82d",
+                          "Bytes":  4176
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "GRAND_SOVEREIGN_WORKSPACE_SEAL.json",
+                          "Sha256":  "0xb22638877cdc378cff4510f29dd314b23ac54e481318da150cbc016a80e4c9b8",
+                          "Bytes":  2376
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "GREAT_YEAR_PRECESSION_SEAL.json",
+                          "Sha256":  "0xa050fc87140f18c3fe049da0281de0ff562b45dbdb3cfa67f298f3f97a300889",
+                          "Bytes":  3350
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "HALTRON_KURAMOTO_MATH_SEAL.json",
+                          "Sha256":  "0xaa3eb149970ca2339aa8139c6e7b534049c3b28589d6332fddde5bdd383d400c",
+                          "Bytes":  4722
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "HA_CORE_ZHA_WITNESS_SEAL.json",
+                          "Sha256":  "0x2dbad6ab1e7760c909c8f3e47f31b2011de2a8071d3d26a46ea8ad282d5e81a2",
+                          "Bytes":  408
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "HUIYIN_BAIHUI_FASCIAL_SEAL.json",
+                          "Sha256":  "0x4c76d37f90a49c3cd3316c6183e0aad860b5c4b7b21f0710592dd1ca19ed64b7",
+                          "Bytes":  4062
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json",
+                          "Sha256":  "0x66b46bc8a8cdcf3fcd5e5ca678c3c6cfaa391518606c73ab3b748a379d79c253",
+                          "Bytes":  5037
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "MANGA_5D_ACSA_ORACLE_SEAL.json",
+                          "Sha256":  "0x0e44b3286ab79b3d26589d44f9a877636e42f8444d60eb41e9b6da6ec95a845a",
+                          "Bytes":  3266
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "MASTER_OMNI_SEAL.json",
+                          "Sha256":  "0xc53aed57025c9ce85ec90709d21ec432284830d376b5bd853531612fa4f25483",
+                          "Bytes":  5395
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "MASTER_PLENUM_SEAL.json",
+                          "Sha256":  "0x4d31c2b6f1a6e9ff089f951fd2136814a5e1b93a6043a0f066501c9e3a033576",
+                          "Bytes":  4536
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "MERKLE_DAG_BTREE_POW_SEAL.json",
+                          "Sha256":  "0xf61305b4bfb4f4dedfab981f8e666e1d8307eaf7d5b0dbe1614fcd44948dee70",
+                          "Bytes":  1065
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "MONOLITH_MATH_WITNESS.json",
+                          "Sha256":  "0xd7ff37497a2ccc03118cb1b7f2346a7ab560f486fbee361491986ced66cde0d6",
+                          "Bytes":  1077
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "MPSPDZ_ARCHIVE_72CH_SEAL.json",
+                          "Sha256":  "0xc1761848f5693e303570b5018a519b94042e9e69dd52c30ce25b431654288383",
+                          "Bytes":  294
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "MP_SPDZ_ARCHIVE_SEAL.json",
+                          "Sha256":  "0xac5b7caf0b3da176487c6c9067563769e7686c3559f1843f193c0958855fc857",
+                          "Bytes":  332
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "MULTI_REGION_MET_XYO_SEAL.json",
+                          "Sha256":  "0xa8329a580d7930303af770ceefba593f4294da14aec83e11901b1fe60f5b03c9",
+                          "Bytes":  5795
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "NASA_TRI_AERO_CELESTIAL_SEAL.json",
+                          "Sha256":  "0xbb4c14deca33a74695face31435ed8cea517031fa5c5df3cbb62a62579fe86d4",
+                          "Bytes":  5078
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "NEMOSIS_ARCHIVE_SEAL.json",
+                          "Sha256":  "0x9f62be2bcbc13ef1ad0c4827ad80524b8398896699a500359f3aa12d19f26ba8",
+                          "Bytes":  331
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "NSW_FEDERAL_OVERSIGHT_LICENSE_SEAL.json",
+                          "Sha256":  "0x13112294d9d051811a28c2cdff14033ff797733bca4b80567467b2a67af3518d",
+                          "Bytes":  145408
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "OPENNEM_ARCHIVE_SEAL.json",
+                          "Sha256":  "0xf663dad28d6978915b363fc1cb14716bce279871a8505102f90251970bf69cb0",
+                          "Bytes":  589
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "OPEN_CODE_REVIEW_SEAL.json",
+                          "Sha256":  "0x966a35c43958f12401ead561be769031b57b689a4d4653d16c3d493ab6c0fe29",
+                          "Bytes":  327
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "PLATONIC_7CIRCLE_KURAMOTO_SEAL.json",
+                          "Sha256":  "0x2d4c904a7a346f7e64f7728b664861b7fa155c0752e8a2dddd4e0f6c666b4c68",
+                          "Bytes":  3130
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "POW_GRAND_MERKLE_ROOT.json",
+                          "Sha256":  "0x7f68f7ec10d47e6b411b6ddcf83e04febe6e1a61cee67c5e9667dde90ad35b9d",
+                          "Bytes":  207282
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "PRECESSION_7200_THERMOSTAT.json",
+                          "Sha256":  "0xb6c090bfd033ca83c51f863d2043f6d8409acd36cc150dda79748772b07d6888",
+                          "Bytes":  460
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "QUAD_SOVEREIGN_GRAND_UNIFICATION_SEAL.json",
+                          "Sha256":  "0xdf6df41981f5c68d5e8ec1cb1f24206dd7a104b2a51131d227ebe776fcb5bf01",
+                          "Bytes":  1245
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "QUANTUM_COLLAPSE_SEAL.json",
+                          "Sha256":  "0x09508886dd5ace2a30adfe71facb4a849e95012b4b5c9f5285f3a6c847a83b32",
+                          "Bytes":  275
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "REAL_MULTITHREAD_AUDIT.json",
+                          "Sha256":  "0x30b7b411d2535333f5c2dc35e1c2698958f7355e008de9bf45dc73b3770df6d8",
+                          "Bytes":  2813
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ROBD0E_REPOS_MERKLE_SEAL.json",
+                          "Sha256":  "0x476123a3859acafa0bbc2baee72f1040b083806c7a7326c7649a1f7e3fa4c9ee",
+                          "Bytes":  3116
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ROOT_TO_CROWN_ASCENT_SEAL.json",
+                          "Sha256":  "0x06b665a1b28262c29ad1f85dea948b7653f235e60ad561fd01ef8cab4b3796ea",
+                          "Bytes":  2110
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SATELLITE_GENESIS_MINT_WITNESS.json",
+                          "Sha256":  "0x3a724c96fd515b3875150429217e4b9171cc67f046fb3b584cb78c2f48b2e02c",
+                          "Bytes":  11393
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SATOR_PIEQUARTZ_SPECTRUM_SEAL.json",
+                          "Sha256":  "0x86d491c8ba85bc694704a1018e8b4ba1c634afd4e28fb5dd2139754d013b24b8",
+                          "Bytes":  2445
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SATOR_TEMET_DUALITY_SEAL.json",
+                          "Sha256":  "0x8b93b6306d6cc3e9a2ad90d833379c96ef159f4d0418164b33193172dcfcd10a",
+                          "Bytes":  771
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SELF_SUFFICIENT_ENTROPY_SEAL.json",
+                          "Sha256":  "0x3ab7d072cfb7357d038635421ac0ca9d5f04b3b9ff50d7898b2078810bf61415",
+                          "Bytes":  2918
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SIGN_LANGUAGE_4D_NFT_SEAL.json",
+                          "Sha256":  "0xc6ffb209aa27696d7e977871219984b81f34637bda46b7510022e79988cabd32",
+                          "Bytes":  4425
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SIGN_LANGUAGE_5D_NFT_SEAL.json",
+                          "Sha256":  "0x052b4a1ad2c86daa6780dba110091e0f8987c0acee18a990bdb9e439cbf26823",
+                          "Bytes":  4889
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SOVEREIGN_KERNEL_BENCHMARK_SEAL.json",
+                          "Sha256":  "0x4d349f1489613b6a70030641791cc1642bbd8d45823cc8486936187d83119079",
+                          "Bytes":  462
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SOVEREIGN_MASTER_STATE.json",
+                          "Sha256":  "0x7490cff489dda9dbfddb97cb348fa3e4e538b941473e726e069d42e90623dda6",
+                          "Bytes":  5232
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SOVEREIGN_ORACLE_MASTER_SEAL.json",
+                          "Sha256":  "0x4f17ba753cdd3bdaa234842aa6da355a0ff6ec1b07478338d0f1d0ba0b36b1a2",
+                          "Bytes":  4253
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SPACEROBDSWARM_ARCHIVE_SEAL.json",
+                          "Sha256":  "0x9335916cceb7242ee8d1939379ab2c2b2168aef5d5fbada6384d510a00df8070",
+                          "Bytes":  343
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SPECTRUM_5D_7D_11D_LASER_SEAL.json",
+                          "Sha256":  "0x2ae48e7a8fbc74b064dfc904113dcfcaa34c7862d3487f802ef57cc42759220c",
+                          "Bytes":  3689
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SYMBOLIC_MOTION_2026_NFT_SEAL.json",
+                          "Sha256":  "0x67e2b7cb3d1f1536b2e4043419d8c60284789f643ea159a3d466f3b873c19904",
+                          "Bytes":  6005
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "SYMBOLIC_SHADOW_2026_NFT_SEAL.json",
+                          "Sha256":  "0xbdb57dac60022629f7ad83d6038d4c2cebad3d7f2e94e753f091b104f1b9927a",
+                          "Bytes":  5175
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "TAG_31_MERKLE_CONTINUATION_SEAL.json",
+                          "Sha256":  "0x2f2b6c89fc4d208853a4d51b967147588422d4705ea839330b1cbf2e92e47046",
+                          "Bytes":  1694
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "TENET_5D_ASSIST_PATTERN_NFT_SEAL.json",
+                          "Sha256":  "0xa6e5cf7feedc2cf55d273622b72d385f8d3360d96be4c99ea421177638000db3",
+                          "Bytes":  7022
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "TENET_BLACKHOLE_TESSERACT_SEAL.json",
+                          "Sha256":  "0xf076f5284edfb95bf09b8a10a4ae68e491737a8079c6215ca3142b5b6ec0ff94",
+                          "Bytes":  13916
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "TRINITY_SATELLITE_GENESIS_SEAL.json",
+                          "Sha256":  "0xc7e862afe8d514f755e32c42f858f4ca963463162fac40a29ff4fdeb20725b55",
+                          "Bytes":  2234
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "TRUTH_TRIANGLE_345_LIGHT_SEAL.json",
+                          "Sha256":  "0x140c5c4bb32917bd3159e9d1ad8dd830ff4466cd0b32a6fe1238f262d9d0eff5",
+                          "Bytes":  1103
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "UNIFIED_7REPOS_72CH_SEAL.json",
+                          "Sha256":  "0xdfe7ec48b177ae984561087a70b2dab1db119add516e5183cc94cbaa8bef50ff",
+                          "Bytes":  286
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "witness_anchor_20261215_072143.json",
+                          "Sha256":  "0xe5bea45c73b82893d6954a367e08040b754007df4eb75c44161bf0674de06113",
+                          "Bytes":  77535
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "WUSHU_CHAOS_CONTROL_SEAL.json",
+                          "Sha256":  "0x6b17af9d720390674333eb882f85be97ad203b4faabd0f13b943094d0381eacf",
+                          "Bytes":  4290
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "WUSHU_CIRCADIAN_BIOELECTRIC_SEAL.json",
+                          "Sha256":  "0xd3df6a416165b4533cedbf522dd8e9a79b14fd34975d9017ca81cccbcb38ee51",
+                          "Bytes":  2582
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "WUSHU_MOMENTUM_FLOW_SEAL.json",
+                          "Sha256":  "0x71a6d92df332993ba3e7511c45a64b468b9019e8a48b6b1c949fef838bb0ecd0",
+                          "Bytes":  1495
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ZERO_IMPACT_ATTESTATION.json",
+                          "Sha256":  "0x5d7e366450866c3c97bafc57be87f361747971b0a0107d2552983ca41f3e0bf2",
+                          "Bytes":  3615
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ZHA_CHINESE_INTEGRATION_SEAL.json",
+                          "Sha256":  "0x19a3321a7819a2f0f3d27397883908a9e402b44aeec26069000ef5c041283fe0",
+                          "Bytes":  1113
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ZHA_TRON_RHYTHM_CONSENSUS_SEAL.json",
+                          "Sha256":  "0x1418ec0fbb0a263ed2207f1cd6d4b920e6e373aaa9e188bc557ef61387c9bb8a",
+                          "Bytes":  4753
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ZHA_UNIFIED_PLATFORM_SEAL.json",
+                          "Sha256":  "0x188251772a5adb6cbc2abb7ebd3dcadceb6aa1bf64296ea2831548d411d16d3d",
+                          "Bytes":  1323
+                      },
+                      {
+                          "Workspace":  "C:\\RobclawD",
+                          "Artifact":  "ZODIAC_4ELEMENT_CYCLE_SEAL.json",
+                          "Sha256":  "0x3818a7a4b3126f95baf210f596e8f82141a5bd8a77933498662e0037fd507dea",
+                          "Bytes":  1948
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "anvil_state.json",
+                          "Sha256":  "0x0be1cc44ebfde69b34f4d1c5c9eb0358b24ee25bfbcf5858242d3040fd6ef795",
+                          "Bytes":  51010881
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "asset_tracker.py",
+                          "Sha256":  "0xb46a912a21647d24a453b5b65915efb9c2f94dd582c8b1de79e224cc0f494642",
+                          "Bytes":  479
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "BFT_QUANTUM_COMPOUND_SEAL.json",
+                          "Sha256":  "0x793d889918fa421785687a0ae26beac121581e651a1ea4587cd23b162dcc0279",
+                          "Bytes":  4334
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "BITCOIN_GENESIS_WITNESS_SEAL.json",
+                          "Sha256":  "0xb6738d868ac211fa5253156242a0ddc3c4aac98a4ae4ee9e0e20aff9ecfd9451",
+                          "Bytes":  565
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "CONTRACT_DIFF_4821.json",
+                          "Sha256":  "0x2abc68dc48bb62ceb5f7fc096775fa0a7fc97ac74a2559ec47dab4cff8d29735",
+                          "Bytes":  1683
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "deployment_1of1_31337.json",
+                          "Sha256":  "0x85fdbd757a1457f7c0c90d450e4d2429c20946b479a58289d906d5691e276482",
+                          "Bytes":  325
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "deployment_chain_31334.json",
+                          "Sha256":  "0x0a5d564b1ff5462489c5430240b2461d3f5641d5c624c85b14cbe5e34b1c6049",
+                          "Bytes":  1025
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "deployment_chain_31337.json",
+                          "Sha256":  "0xfb2d541f2a0678fa5a79c9379b24785899f7b5dca0aa56615128edc8752b6954",
+                          "Bytes":  937
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "deployment_com_1of1_31337.json",
+                          "Sha256":  "0x8faa7426b1177bb177bcc9a03474e5d48565f821686021211758c82da3d352d3",
+                          "Bytes":  382
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "PORTFOLIO_TX_MERKLE_SEAL.json",
+                          "Sha256":  "0xef8ad3f2146b630a761a76885c9aebbfb5a64e29a6f01992ec9424269684baa9",
+                          "Bytes":  627
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "ROBCLAWD_AUTONOMOUS_SEAL.json",
+                          "Sha256":  "0xf43dff3d4225984e20598ec86c73cf71c3d07a25ed299c7536b0016dcbf13efd",
+                          "Bytes":  675
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "Sovereign-ControlPanel.ps1",
+                          "Sha256":  "0xa76dd42f8f3276d4a5d6485216bd63373ca227617787b5871d8c759487e77eb3",
+                          "Bytes":  2089
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "UNIFIED_BRIDGE_MERKLE_SEAL.json",
+                          "Sha256":  "0x077e8c4fc5a417000d31d353dbbf0ff3182bcf42e7c61627aea3fa038c9478ec",
+                          "Bytes":  6470
+                      },
+                      {
+                          "Workspace":  "C:\\bitcoin-erc721",
+                          "Artifact":  "VERIFIED_LEDGER_BLK_6619.json",
+                          "Sha256":  "0xfee44f909e8c6dd96603a767388282f2f46dc959bb831bd14aedb0b71340a72f",
+                          "Bytes":  1355
+                      }
+                  ]
+}
