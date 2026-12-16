@@ -1,0 +1,147 @@
+{
+    "Protocol":  "SOVEREIGN-BFT-E14-ORACLE-MINT",
+    "PrimaryAnchor":  "aiagency101.pty",
+    "ResolverTarget":  "aiagency101.xyo",
+    "TimestampUTC":  "2026-12-16T15:48:07.9876370Z",
+    "DomainPolicy":  {
+                         "Web3AlwaysMinted":  true,
+                         "AutoMintDns":  true
+                     },
+    "DualHiveStack":  {
+                          "Port11434":  "ONLINE",
+                          "Port11435":  "ONLINE"
+                      },
+    "BftConsensus":  {
+                         "Nodes":  14,
+                         "QuorumRequired":  10,
+                         "WinningRoot":  "0x69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470",
+                         "FaultTolerance":  4,
+                         "VotesAchieved":  14,
+                         "Valid":  true
+                     },
+    "EvmBridge":  {
+                      "RpcUrl":  "http://127.0.0.1:8545",
+                      "Status":  "ONLINE (0x7a69)",
+                      "SolidityContract":  "C:\\RobclawD\\foundry-domain-mint\\src\\SovereignDomainBftMinter.sol"
+                  },
+    "Wallets":  [
+                    {
+                        "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "Role":  "Self-Custody Primary",
+                        "AnvilTx":  "0x0a562e48560237e2774bda3730ad6b4460644884867f26047247eb91a905749a",
+                        "ResolvesTo":  "aiagency101.xyo"
+                    },
+                    {
+                        "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                        "Role":  "Self-Custody Secondary",
+                        "AnvilTx":  "0xb765887c9732e567b81e09640ce215ae93e075da35f6a99a55905301f3ae8527",
+                        "ResolvesTo":  "aiagency101.xyo"
+                    },
+                    {
+                        "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                        "Role":  "Custody Lite",
+                        "AnvilTx":  "0x2e5f72d3eb9e6e11ebf6188c6bf04d462886c082273a34df1859b9141c04d521",
+                        "ResolvesTo":  "aiagency101.xyo"
+                    }
+                ],
+    "NodeAttestations":  [
+                             {
+                                 "NodeId":  1,
+                                 "Chakra":  "Root",
+                                 "Coordinate":  "91314878543409209430650157560624351394",
+                                 "Digest":  "a288a40c5b2ad8a8aa8d66f71b9bb244bacdc94d8571136d9cbd6278f538a940",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  2,
+                                 "Chakra":  "Sacral",
+                                 "Coordinate":  "161625283206674918763665614131120445614",
+                                 "Digest":  "ae18b61d9a72524db5efe978b3e59779d5c7ee7c3ddec4125a8c15c601626c5e",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  3,
+                                 "Chakra":  "SolarPlexus",
+                                 "Coordinate":  "162501140715129557287514219335641604645",
+                                 "Digest":  "2522ca0958279e0ce59c7a6ccf94407abd1d748977e134050b9ed4f31ad6f8c8",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  4,
+                                 "Chakra":  "Heart",
+                                 "Coordinate":  "135529538547681655883523478304651932644",
+                                 "Digest":  "e4f3b21657b528de267d1468270af6651d48047a8fc969462f4e845af90275f7",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  5,
+                                 "Chakra":  "Throat",
+                                 "Coordinate":  "229989730059623859040330072666834410602",
+                                 "Digest":  "6a1c3b6a9cfbcdbb572589572a6906ad3412891d6ef976f52fc4635b4a002d3b",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  6,
+                                 "Chakra":  "ThirdEye",
+                                 "Coordinate":  "6085021852999631377483080244477124873",
+                                 "Digest":  "0961b527229739446bcb528ebdee93042b17dbd385ffa1b8310a772fc2910195",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  7,
+                                 "Chakra":  "Crown",
+                                 "Coordinate":  "292926351362886449553987733515826841026",
+                                 "Digest":  "c2453f53ab19630191d3fb2f2b905fdc75397184c94f27863fa64c6439aa841b",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  8,
+                                 "Chakra":  "Root",
+                                 "Coordinate":  "102377856196606357453815512353632086703",
+                                 "Digest":  "afea429b852b3b6779a07e050542054d36f88de875db52988e0ea608a30385e1",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  9,
+                                 "Chakra":  "Sacral",
+                                 "Coordinate":  "190828031111060342896078516773646331592",
+                                 "Digest":  "c86ed94d68818f6ae31d2fd25524908f25b0c7d8723092d3fbb953d26486748f",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  10,
+                                 "Chakra":  "SolarPlexus",
+                                 "Coordinate":  "30554657868332654222263143929909626754",
+                                 "Digest":  "82478824ae0f460c7c972309f19cfc16d66a160f2fab7cd99e22c77d61868911",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  11,
+                                 "Chakra":  "Heart",
+                                 "Coordinate":  "238725396464979934189160464596192944625",
+                                 "Digest":  "f161af3af0d177e94d7d7aacc5d698b3a50ed762809fee6510d71d2579f6d764",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  12,
+                                 "Chakra":  "Throat",
+                                 "Coordinate":  "54393503322367498232918019457533186137",
+                                 "Digest":  "59900954d3eff786d817ed4dc4ceeb284d7788802f6fb1f1cb5f19ae3cd674d1",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  13,
+                                 "Chakra":  "ThirdEye",
+                                 "Coordinate":  "78909377249625278670614907751302959349",
+                                 "Digest":  "f510845825992503f5fbf247ac645d3b94ec500ead512fcd75c4b42c46c76a22",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             },
+                             {
+                                 "NodeId":  14,
+                                 "Chakra":  "Crown",
+                                 "Coordinate":  "67001822875928537594837136782522892444",
+                                 "Digest":  "9cc058625aa4607fb5076853ea14683264a936f44aca5ba1e00828fd45683268",
+                                 "Vote":  "69ed799545ce58ad35c960454c61152f10ffbe59b4a29c73d6a6852aef11b470"
+                             }
+                         ]
+}
