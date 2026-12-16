@@ -1,0 +1,25 @@
+﻿{
+    "timestamp_utc":  "2026-12-15T04:50:35.0952623Z",
+    "contract":  "0x460Dc666450efDcDEb62904E6565D9cc451Ad666",
+    "tx_hash":  "0x23eef90437d1710f45d4a985a2489ddd5d8998a494b0d701fd2df4a6cf30a1a2",
+    "bytecode_immutable":  true,
+    "pre_state_root":  "0x140ea8b28eb439bd0d737521930cb3d6b444097294af6ead238bc098c9e2cdae",
+    "post_state_root":  "0x374b42f98bf828fe898f71a21d5e6ccb77f8f243fbccdfbc765afa90216adce6",
+    "storage_diffs":  {
+                          "owner_4821_slot":  {
+                                                  "changed":  true,
+                                                  "before":  "0x0000000000000000000000000000000000000000000000000000000000000000",
+                                                  "after":  "0x000000000000000000000000f39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+                                              },
+                          "treasury_eth":  {
+                                               "before":  "6750.304000000000000000",
+                                               "delta":  "+0.0760 ETH",
+                                               "after":  "6750.380000000000000000"
+                                           },
+                          "minter_bal_slot":  {
+                                                  "changed":  true,
+                                                  "before":  "0x0000000000000000000000000000000000000000000000000000000000000000",
+                                                  "after":  "0x0000000000000000000000000000000000000000000000000000000000000001"
+                                              }
+                      }
+}
