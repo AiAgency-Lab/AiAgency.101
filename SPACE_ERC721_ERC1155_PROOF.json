@@ -1,15 +1,28 @@
 ﻿{
-    "seal_id":  "ROBDOE_SPACE_E14_CID_LOCKED",
-    "timestamp_utc":  "2026-12-16T14:34:44.399Z",
+    "seal_id":  "ROBDOE_EVERYTHING_SOVEREIGN_PS51",
+    "timestamp_utc":  "2026-12-16T14:38:51.528Z",
     "domain_anchor":  "aiagency101.pty",
-    "wallet_anchor":  "0x1ae2af702063d304f8ebac2153c91d79c62e381c",
+    "wallets":  {
+                    "0x1ae2af702063d304f8ebac2153c91d79c62e381c":  {
+                                                                       "status":  "OFFLINE_ANCHOR",
+                                                                       "wei":  "0",
+                                                                       "hex":  "0x0"
+                                                                   },
+                    "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018":  {
+                                                                       "status":  "OFFLINE_ANCHOR",
+                                                                       "wei":  "0",
+                                                                       "hex":  "0x0"
+                                                                   }
+                },
     "space_seal_cid":  "bafkreighqqppcgha5rjjzvrcylrlif6xekau3lyabhij3li3fnki6pb7qi",
-    "space_seal_uri":  "ipfs://bafkreighqqppcgha5rjjzvrcylrlif6xekau3lyabhij3li3fnki6pb7qi",
+    "deploy_package_cid":  "bafybeif4slypn3nfw6hbjngcsm6r5d2r33suejczkp5yvi3o33peiqmmum",
+    "deploy_package_uri":  "ipfs://bafybeif4slypn3nfw6hbjngcsm6r5d2r33suejczkp5yvi3o33peiqmmum",
     "chon_harmonic_index":  14.79289386,
     "qubittillion_vector":  "38392914504520291973404990417831143973250883",
-    "bft_14_node_root":  "ebee8f269941eb8fb360bdb5b69c27c08eca79048b63f2060676b8a901a1e502",
-    "bft_14_node_cid":  "bafkreihl52hsngkb5oh3gyf5ww3jyj6ar3fhsbelmpzambtwxcuqdipfai",
+    "bft_14_node_root":  "2bdd9bf55fe1220c74257e6dbb6dbbe7cfcbd7f7eeb08332143da2ab60577802",
+    "bft_14_node_cid":  "bafkreibl3wn7kx7beighijl6nw5w3o7hz7f5p57owcbtefb5ukvwav3yai",
     "erc20_liquidation":  "38392914504520291973404990 WEI_CHON_LIQ",
-    "erc721_token_hash":  "0xebee8f269941eb8fb360bdb5b69c27c08eca7904",
-    "erc1155_batch_id":  "1155-space-c7841ef118e0ec52"
+    "erc721_token_hash":  "0x2bdd9bf55fe1220c74257e6dbb6dbbe7cfcbd7f7",
+    "erc1155_batch_id":  "1155-sovereign-bc92f0f6eda5b78e",
+    "dual_hive_status":  "HIVE_1:ONLINE(1)|HIVE_2:STANDBY"
 }
