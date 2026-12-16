@@ -2,7 +2,7 @@
     "Protocol":  "SOVEREIGN-BFT-E14-ORACLE-MINT",
     "PrimaryAnchor":  "aiagency101.pty",
     "ResolverTarget":  "aiagency101.xyo",
-    "TimestampUTC":  "2026-12-16T15:48:07.9876370Z",
+    "TimestampUTC":  "2026-12-16T15:50:20.5386780Z",
     "DomainPolicy":  {
                          "Web3AlwaysMinted":  true,
                          "AutoMintDns":  true
@@ -28,19 +28,19 @@
                     {
                         "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
                         "Role":  "Self-Custody Primary",
-                        "AnvilTx":  "0x0a562e48560237e2774bda3730ad6b4460644884867f26047247eb91a905749a",
+                        "AnvilTx":  "0xeb7ad86c4eff8b196309ada47075c4dd49195e9af4a77ff05782de4a4985bb36",
                         "ResolvesTo":  "aiagency101.xyo"
                     },
                     {
                         "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
                         "Role":  "Self-Custody Secondary",
-                        "AnvilTx":  "0xb765887c9732e567b81e09640ce215ae93e075da35f6a99a55905301f3ae8527",
+                        "AnvilTx":  "0xc6c680eaabced9dc45e83a16bfb264b56931f19331bf6bf66f360ecde90400fd",
                         "ResolvesTo":  "aiagency101.xyo"
                     },
                     {
                         "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
                         "Role":  "Custody Lite",
-                        "AnvilTx":  "0x2e5f72d3eb9e6e11ebf6188c6bf04d462886c082273a34df1859b9141c04d521",
+                        "AnvilTx":  "0xa43c780a34fd3fb3c7c7d08aba24c06c5c35a8ad80c01afe96e3b5b269274cd1",
                         "ResolvesTo":  "aiagency101.xyo"
                     }
                 ],
