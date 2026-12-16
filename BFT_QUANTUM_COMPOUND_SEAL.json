@@ -1,34 +1,90 @@
 ﻿{
-    "timestamp":  "2026-12-16T02:59:23.5543974+11:00",
-    "detected_pattern":  "DATA_ARTIFACT_DRIFT",
-    "batch_events":  1,
-    "trigger_source":  "C:\\bitcoin-erc721\\anvil_state.json",
-    "clock_mhz":  40,
-    "baud_rate":  115200,
-    "bft_nodes":  14,
-    "quorum_votes":  14,
-    "compound_yield":  9.16259581,
+    "domain_anchor":  "tenet.pty",
+    "timestamp_utc":  "2026-12-16T02:38:16.655Z",
+    "hardware_sync":  {
+                          "baud_rate":  115200,
+                          "clock_mhz":  40
+                      },
     "seeds":  [
                   0.034,
                   0.052,
                   0.75,
                   0.15
               ],
-    "merkle_root":  "0x285d9314595652929e11c6a294c7dc5d7d71e496f73ba454c01a68e51b1ac3cc",
-    "node_attestations":  {
-                              "Node_10":  "0xd9b61d6ee8e0f129611098d78c35c064592b34d7f7829b073043ca902cdeefdf",
-                              "Node_07":  "0x6d18672d33c4db6016812871b9d44a4e12a1d09647e15362a384de3a079b1c2e",
-                              "Node_05":  "0xda2d10ade494f16da441b0a537d4a5e630d55c0cdbaae67cb9dea7250cfc6db0",
-                              "Node_13":  "0x4c801cda6abb4000e7d94ce976b4e4c9ba0d7289ef3970a1dd4c1de9a5b66520",
-                              "Node_04":  "0x454074630e4f394b8fcb0897a0a0fb854993de05803204e792498d09a126333a",
-                              "Node_08":  "0xb0c96a183634f1e85437080a43b6dbcfa7209680c0d0c5deb0a3568d4854dabe",
-                              "Node_02":  "0x4f3a44ac3dd66f8287026d71576e684d406f9a5716c757ec49031ae616ed15ce",
-                              "Node_12":  "0x9780a315676bae15839c8cf9a3c880b297b32ff7707e8cec682c845dc3486acf",
-                              "Node_14":  "0x5124056c2394e66649a3582096f5f0d86de4c1433595a744ef2455320a887348",
-                              "Node_09":  "0x8f418615bf66ac5cd367723118a954e97bea29948fbce3598b674193b74445ba",
-                              "Node_03":  "0x23dfc9305ec8e1ed99df6b27160a01a69f3fe32a837d0bf6230c1bb41d5dc266",
-                              "Node_01":  "0xc2dc2669887e1b5ac6b232db115443afda9c57f03f0aa6935bd51665db7e8e36",
-                              "Node_11":  "0x7a819bf61809c55d9f3d35893ecee64f388c75319d81d5fcbff4385e321565e3",
-                              "Node_06":  "0x52a31ee6ee9c11ead510359f66a5706c70a78008539c40ae347ceb7195eab712"
+    "dual_stack":  {
+                       "HIVE_Primary":  "ONLINE (Models: 1)",
+                       "HIVE_Secondary":  "OFFLINE / STANDBY"
+                   },
+    "bft_consensus":  [
+                          {
+                              "NodeId":  1,
+                              "Weight":  0.011806,
+                              "NodeHash":  "267f028876d4466d93acc5c3fc5db0c148fa7b9ef5a62fb63ed0a9ddf3807e8c"
+                          },
+                          {
+                              "NodeId":  2,
+                              "Weight":  0.036111,
+                              "NodeHash":  "1ddb1da04ee87359f3c09bbcf1b9d1732d7a53119e9c184227ce5a0deada48b8"
+                          },
+                          {
+                              "NodeId":  3,
+                              "Weight":  0.78125,
+                              "NodeHash":  "6298201c7de540b8c42ee3cfa00733fbc4b16866e67d9fe5c97d9251baefe4b7"
+                          },
+                          {
+                              "NodeId":  4,
+                              "Weight":  0.208333,
+                              "NodeHash":  "6da566761fc1ee27e7f458849f5710207e751f4acca8ec137c39848dcf298e51"
+                          },
+                          {
+                              "NodeId":  5,
+                              "Weight":  0.059028,
+                              "NodeHash":  "3dff4c2042b4ef2113ff9371445e0e24530be22ba859ac9802b48c9dd41bd5f5"
+                          },
+                          {
+                              "NodeId":  6,
+                              "Weight":  0.108333,
+                              "NodeHash":  "132376c3f55bf71259555139ed8cb7cdb21bd56b763eece5e60e19c9652c5d59"
+                          },
+                          {
+                              "NodeId":  7,
+                              "Weight":  1.822917,
+                              "NodeHash":  "2f0be88860859393093d2329cb90d27ca291fefecdfb489ac48b41aef86ad0aa"
+                          },
+                          {
+                              "NodeId":  8,
+                              "Weight":  0.416667,
+                              "NodeHash":  "790b25f96e32be472c2e8eafa6a8e0dbc0599392b60b1760e6254906d7858dca"
+                          },
+                          {
+                              "NodeId":  9,
+                              "Weight":  0.10625,
+                              "NodeHash":  "4521da24915418de466dfb473f63119ce153ccd261469f68381468ac544b1476"
+                          },
+                          {
+                              "NodeId":  10,
+                              "Weight":  0.180556,
+                              "NodeHash":  "3fa9b9c8220afbe9f8882a2baaeba15664aa5a4b9740ebf784e732e2f7fede12"
+                          },
+                          {
+                              "NodeId":  11,
+                              "Weight":  2.864583,
+                              "NodeHash":  "73d0401b786fb519d92fde593c2049f0ee229d2a2283e283ad085b9524517c0d"
+                          },
+                          {
+                              "NodeId":  12,
+                              "Weight":  0.625,
+                              "NodeHash":  "0eb23fe6b726166c062ea31f616430f75dc92c990e01031c72d55135e93b124c"
+                          },
+                          {
+                              "NodeId":  13,
+                              "Weight":  0.153472,
+                              "NodeHash":  "97a9277b5069c8435ffa319f6214c1bb2f7b6bf72c9a069ca2c8e13dc6336f37"
+                          },
+                          {
+                              "NodeId":  14,
+                              "Weight":  0.252778,
+                              "NodeHash":  "73db302d8dc9aa131f818fa055a25e83f505de980b1e89a4a10969181b702853"
                           }
+                      ]
 }
