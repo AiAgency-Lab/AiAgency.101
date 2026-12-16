@@ -1,6 +1,6 @@
 ﻿{
     "seal_id":  "ROBDOE_EVERYTHING_SOVEREIGN_PS51",
-    "timestamp_utc":  "2026-12-16T14:46:10.398Z",
+    "timestamp_utc":  "2026-12-16T14:46:55.173Z",
     "domain_anchor":  "aiagency101.pty",
     "wallets":  {
                     "0x1ae2af702063d304f8ebac2153c91d79c62e381c":  {
@@ -24,5 +24,5 @@
     "erc20_liquidation":  "38392914504520291973404990 WEI_CHON_LIQ",
     "erc721_token_hash":  "0x2bdd9bf55fe1220c74257e6dbb6dbbe7cfcbd7f7",
     "erc1155_batch_id":  "1155-sovereign-bc92f0f6eda5b78e",
-    "dual_hive_status":  "HIVE_1:ONLINE(1)|HIVE_2:STANDBY"
+    "dual_hive_status":  "HIVE_1:ONLINE(1)|HIVE_2:ONLINE(1)"
 }
