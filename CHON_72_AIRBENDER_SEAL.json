@@ -1,0 +1,1019 @@
+{
+    "timestamp":  "2026-12-17T15:46:34Z",
+    "system":  "RobdoeNet-ECO-GEO-LocalFirst",
+    "topology":  "open-sky-courtyard + 14-weaver-tunnels + 14-tit-chambers",
+    "parentBlock":  6742,
+    "parentSeal":  "0xa66c806e84a20af38951aeefbf7ce79627a1b0800f1edb37603d0e0baaafbffe",
+    "chonCount":  72,
+    "airbenderSeal":  "1ba4009ca68baa17f8ff3fee8ed52e0ca94351d1f6c4d68411a1c27a5da6c3745abe4d9a166da474fc07abb64812a2709c32d479e91d18ac462b97d1f067673f",
+    "entries":  [
+                    {
+                        "index":  1,
+                        "chonSlot":  "CHON-01",
+                        "bftNode":  0,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  0,
+                                          "airflowNorm":  0,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "0xa66c806e84a20af38951aeefbf7ce79627a1b0800f1edb37603d0e0baaafbffe",
+                        "chonHash512":  "c9a967cf3eb8fce26acea3fb5c7340e4822e679651fc158f929bee7d966486027c7bcbf77e8c1002674e1ab3da5274087020b3352edb54fc90d653fccfa7b275"
+                    },
+                    {
+                        "index":  2,
+                        "chonSlot":  "CHON-02",
+                        "bftNode":  1,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  5,
+                                          "airflowNorm":  0.087156,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "c9a967cf3eb8fce26acea3fb5c7340e4822e679651fc158f929bee7d966486027c7bcbf77e8c1002674e1ab3da5274087020b3352edb54fc90d653fccfa7b275",
+                        "chonHash512":  "85263204432686a2fa835a42cb7e7e764b8403840a027a864b98cadd7bf821b3957b651376078b81a9dd0d3a2c1035ced7517a76f470d6d023a8e573697a3456"
+                    },
+                    {
+                        "index":  3,
+                        "chonSlot":  "CHON-03",
+                        "bftNode":  2,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  10,
+                                          "airflowNorm":  0.173648,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "85263204432686a2fa835a42cb7e7e764b8403840a027a864b98cadd7bf821b3957b651376078b81a9dd0d3a2c1035ced7517a76f470d6d023a8e573697a3456",
+                        "chonHash512":  "f97840ae624103306dadcd19ac923bfaa92d9ab3b2e68aadfdbd892e9ec5b340f270b9ec25d3ca124e67d767ce94cc553acb45deaafa15614d70a351235ea5ef"
+                    },
+                    {
+                        "index":  4,
+                        "chonSlot":  "CHON-04",
+                        "bftNode":  3,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  15,
+                                          "airflowNorm":  0.258819,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "f97840ae624103306dadcd19ac923bfaa92d9ab3b2e68aadfdbd892e9ec5b340f270b9ec25d3ca124e67d767ce94cc553acb45deaafa15614d70a351235ea5ef",
+                        "chonHash512":  "52016a47856c75d878e65d70b8c34bd69cb85fd7f3829b291fbe0cf9909b7bc1b6446ca718d8620b19b338a66873bc05f0b1a87f87bd871f340bca9fa24e59e5"
+                    },
+                    {
+                        "index":  5,
+                        "chonSlot":  "CHON-05",
+                        "bftNode":  4,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  20,
+                                          "airflowNorm":  0.34202,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "52016a47856c75d878e65d70b8c34bd69cb85fd7f3829b291fbe0cf9909b7bc1b6446ca718d8620b19b338a66873bc05f0b1a87f87bd871f340bca9fa24e59e5",
+                        "chonHash512":  "62894a7168117b0ab71e25535bfcda0bdb3a30970afb81f754ab1bca45d72cc60394d435d15e0b4be82c752a17494bebc90fcb830f47f5835940e20f6d21393e"
+                    },
+                    {
+                        "index":  6,
+                        "chonSlot":  "CHON-06",
+                        "bftNode":  5,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  25,
+                                          "airflowNorm":  0.422618,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "62894a7168117b0ab71e25535bfcda0bdb3a30970afb81f754ab1bca45d72cc60394d435d15e0b4be82c752a17494bebc90fcb830f47f5835940e20f6d21393e",
+                        "chonHash512":  "0df25030a7605119af0494fdce9ba323230c0caf10268d40fd0acb885cdf503113a5d1d186f006e24b7e89093798e421742f42fb459ff3eacd14e3523f367867"
+                    },
+                    {
+                        "index":  7,
+                        "chonSlot":  "CHON-07",
+                        "bftNode":  6,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  30,
+                                          "airflowNorm":  0.5,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "0df25030a7605119af0494fdce9ba323230c0caf10268d40fd0acb885cdf503113a5d1d186f006e24b7e89093798e421742f42fb459ff3eacd14e3523f367867",
+                        "chonHash512":  "721d1d4e7efc6c6af94629b4e0e830b0fbc3cc951e73b86d3dd545669498ed3b4e9d184970a029a01b720b3bf8e4ead9f72ebfea482710730827e629df8c8b32"
+                    },
+                    {
+                        "index":  8,
+                        "chonSlot":  "CHON-08",
+                        "bftNode":  7,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  35,
+                                          "airflowNorm":  0.573576,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "721d1d4e7efc6c6af94629b4e0e830b0fbc3cc951e73b86d3dd545669498ed3b4e9d184970a029a01b720b3bf8e4ead9f72ebfea482710730827e629df8c8b32",
+                        "chonHash512":  "0e4d6a56cd6a3eefa315925d689191cfeea390c7f669311e3c7c3ac263da2995871ac69dd0ab45de39be92bfa0fd5b5fb43982b979e1765c28d1e86cf4970bd7"
+                    },
+                    {
+                        "index":  9,
+                        "chonSlot":  "CHON-09",
+                        "bftNode":  8,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  40,
+                                          "airflowNorm":  0.642788,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "0e4d6a56cd6a3eefa315925d689191cfeea390c7f669311e3c7c3ac263da2995871ac69dd0ab45de39be92bfa0fd5b5fb43982b979e1765c28d1e86cf4970bd7",
+                        "chonHash512":  "160007efb5c5df48de839454f81fb64fa15c0b083fa62a73fb1361766f55f39e79fdc4ab1377a063afb95420a72728f43d374e0ba55694803228f580d070fceb"
+                    },
+                    {
+                        "index":  10,
+                        "chonSlot":  "CHON-10",
+                        "bftNode":  9,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  45,
+                                          "airflowNorm":  0.707107,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "160007efb5c5df48de839454f81fb64fa15c0b083fa62a73fb1361766f55f39e79fdc4ab1377a063afb95420a72728f43d374e0ba55694803228f580d070fceb",
+                        "chonHash512":  "73a6f2e30d7ae1fee4bebfb530e5dea1ddd92223fa9e0f1503c86cdcb46a94482dd8e08b2be045fde96d3bdacf90b53d119d4daab59dada0b54b78e7e4e07182"
+                    },
+                    {
+                        "index":  11,
+                        "chonSlot":  "CHON-11",
+                        "bftNode":  10,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  50,
+                                          "airflowNorm":  0.766044,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "73a6f2e30d7ae1fee4bebfb530e5dea1ddd92223fa9e0f1503c86cdcb46a94482dd8e08b2be045fde96d3bdacf90b53d119d4daab59dada0b54b78e7e4e07182",
+                        "chonHash512":  "6bd06199f9a28b1a3440b100df33d97b45f0a92c1e541c8d1d715866c758f5f82d12679b4667a964f79873755846c913cd2fc5fdb1f0dafabcd9ae849c5b9871"
+                    },
+                    {
+                        "index":  12,
+                        "chonSlot":  "CHON-12",
+                        "bftNode":  11,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  55,
+                                          "airflowNorm":  0.819152,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "6bd06199f9a28b1a3440b100df33d97b45f0a92c1e541c8d1d715866c758f5f82d12679b4667a964f79873755846c913cd2fc5fdb1f0dafabcd9ae849c5b9871",
+                        "chonHash512":  "ba96e64331cebc92f6c345826298c3fdf06cb23afeb94a3bed0b10601c1df2baf95539636b37f27c5dd31ac0d74ae8a3eff5af7671198db253df6118fd612761"
+                    },
+                    {
+                        "index":  13,
+                        "chonSlot":  "CHON-13",
+                        "bftNode":  12,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  60,
+                                          "airflowNorm":  0.866025,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "ba96e64331cebc92f6c345826298c3fdf06cb23afeb94a3bed0b10601c1df2baf95539636b37f27c5dd31ac0d74ae8a3eff5af7671198db253df6118fd612761",
+                        "chonHash512":  "07856c74b88f3ee6dcab65c90fafcb9845c26dc27390b2de126edf909c309b6090ab7d210f4299704cebcc334690fef8e51919918885111cbab2f95b47a700ba"
+                    },
+                    {
+                        "index":  14,
+                        "chonSlot":  "CHON-14",
+                        "bftNode":  13,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  65,
+                                          "airflowNorm":  0.906308,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "07856c74b88f3ee6dcab65c90fafcb9845c26dc27390b2de126edf909c309b6090ab7d210f4299704cebcc334690fef8e51919918885111cbab2f95b47a700ba",
+                        "chonHash512":  "44c67419ccb10fe05b2696f1cf12602dc7fe7ab263a2cfc0c34b0ffc08470cceb690204aef7370d2c2979c922d8474b8041a2a3bedd712d8fc2ac450449cec0b"
+                    },
+                    {
+                        "index":  15,
+                        "chonSlot":  "CHON-15",
+                        "bftNode":  0,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  70,
+                                          "airflowNorm":  0.939693,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "44c67419ccb10fe05b2696f1cf12602dc7fe7ab263a2cfc0c34b0ffc08470cceb690204aef7370d2c2979c922d8474b8041a2a3bedd712d8fc2ac450449cec0b",
+                        "chonHash512":  "48edfacd8799d521bdbdb10b8e5b208a2c8c58caad240a1b6b9acfc5b72435cab501fe77cb08529ca9c1f75c8316e6bf66420aeea71c0c137b23d242d622bcfd"
+                    },
+                    {
+                        "index":  16,
+                        "chonSlot":  "CHON-16",
+                        "bftNode":  1,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  75,
+                                          "airflowNorm":  0.965926,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "48edfacd8799d521bdbdb10b8e5b208a2c8c58caad240a1b6b9acfc5b72435cab501fe77cb08529ca9c1f75c8316e6bf66420aeea71c0c137b23d242d622bcfd",
+                        "chonHash512":  "e60a6cdfe1c9d9fc166cfe9890a9944e88c28f1700aa6dd5729328545a692ae5a7074ddffa4ad6c97a316592d8864e356afe6227cde69367c0456fc64596f853"
+                    },
+                    {
+                        "index":  17,
+                        "chonSlot":  "CHON-17",
+                        "bftNode":  2,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  80,
+                                          "airflowNorm":  0.984808,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "e60a6cdfe1c9d9fc166cfe9890a9944e88c28f1700aa6dd5729328545a692ae5a7074ddffa4ad6c97a316592d8864e356afe6227cde69367c0456fc64596f853",
+                        "chonHash512":  "b1fb567d38e9a422eb58de0dc6a703b655ab5633dda5bc61681d18d5a8f10d08b2074337e99b308d7df80d912c4cf35e959c40648a4e117c57b721d802743eec"
+                    },
+                    {
+                        "index":  18,
+                        "chonSlot":  "CHON-18",
+                        "bftNode":  3,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  85,
+                                          "airflowNorm":  0.996195,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "b1fb567d38e9a422eb58de0dc6a703b655ab5633dda5bc61681d18d5a8f10d08b2074337e99b308d7df80d912c4cf35e959c40648a4e117c57b721d802743eec",
+                        "chonHash512":  "ba7c2cf067273b0e6912f04e216cda22776aa153d73ccc6d36d2ea711e3226180addd5f2334b67c34602e135d23e9cfc1c889597c0042b166c41afd822ab1787"
+                    },
+                    {
+                        "index":  19,
+                        "chonSlot":  "CHON-19",
+                        "bftNode":  4,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  90,
+                                          "airflowNorm":  1,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "ba7c2cf067273b0e6912f04e216cda22776aa153d73ccc6d36d2ea711e3226180addd5f2334b67c34602e135d23e9cfc1c889597c0042b166c41afd822ab1787",
+                        "chonHash512":  "663b42991e9f4e76682e535680bf86778b0621428ba2cbb024622b36441e1ef448095c8d7c2bccf7a59f5019042d6fc5428b70a05c0e6d3118e0b077fde76ef0"
+                    },
+                    {
+                        "index":  20,
+                        "chonSlot":  "CHON-20",
+                        "bftNode":  5,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  95,
+                                          "airflowNorm":  0.996195,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "663b42991e9f4e76682e535680bf86778b0621428ba2cbb024622b36441e1ef448095c8d7c2bccf7a59f5019042d6fc5428b70a05c0e6d3118e0b077fde76ef0",
+                        "chonHash512":  "7063bab8680b511a166f773e6fd3e6a270e72d3518d0f95ca8356b6549f44f86d065571cb3f8f02a57545e2a1475141453875a72e53089db83930e78a73f3c64"
+                    },
+                    {
+                        "index":  21,
+                        "chonSlot":  "CHON-21",
+                        "bftNode":  6,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  100,
+                                          "airflowNorm":  0.984808,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "7063bab8680b511a166f773e6fd3e6a270e72d3518d0f95ca8356b6549f44f86d065571cb3f8f02a57545e2a1475141453875a72e53089db83930e78a73f3c64",
+                        "chonHash512":  "76d403bdd55d8f5d6354cd39d698691c270ef7e9c63a883c02f56937b863d988e2ebb5e0e32efe15c329f4b095fad21db013a725c7f0adc37d10d20b11a8bf8f"
+                    },
+                    {
+                        "index":  22,
+                        "chonSlot":  "CHON-22",
+                        "bftNode":  7,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  105,
+                                          "airflowNorm":  0.965926,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "76d403bdd55d8f5d6354cd39d698691c270ef7e9c63a883c02f56937b863d988e2ebb5e0e32efe15c329f4b095fad21db013a725c7f0adc37d10d20b11a8bf8f",
+                        "chonHash512":  "4fbb942b8d1608559d0e97b34e84f02f2f68e2e4a9e718db19189eecbd3d0b53867808cf81f85d30fee124c0dfb35eae0adece66640cb7f1f055ef96eddbbf31"
+                    },
+                    {
+                        "index":  23,
+                        "chonSlot":  "CHON-23",
+                        "bftNode":  8,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  110,
+                                          "airflowNorm":  0.939693,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "4fbb942b8d1608559d0e97b34e84f02f2f68e2e4a9e718db19189eecbd3d0b53867808cf81f85d30fee124c0dfb35eae0adece66640cb7f1f055ef96eddbbf31",
+                        "chonHash512":  "0329c379f9c7024c67037d50a8258112dc494a1174045445dbdfa6f3a373754a7846105a109141fe1c345f489dcf3dcbae4142db1cbd08a647813d719c37e125"
+                    },
+                    {
+                        "index":  24,
+                        "chonSlot":  "CHON-24",
+                        "bftNode":  9,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  115,
+                                          "airflowNorm":  0.906308,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "0329c379f9c7024c67037d50a8258112dc494a1174045445dbdfa6f3a373754a7846105a109141fe1c345f489dcf3dcbae4142db1cbd08a647813d719c37e125",
+                        "chonHash512":  "b85743c885e615b83dfbf07ceb600767f1614f6e6260c9634f5f335a47c1b3eecdfb41a7736772a8662087256e2fe68caf2f003044c1753d825471185856ea43"
+                    },
+                    {
+                        "index":  25,
+                        "chonSlot":  "CHON-25",
+                        "bftNode":  10,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  120,
+                                          "airflowNorm":  0.866025,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "b85743c885e615b83dfbf07ceb600767f1614f6e6260c9634f5f335a47c1b3eecdfb41a7736772a8662087256e2fe68caf2f003044c1753d825471185856ea43",
+                        "chonHash512":  "92f90843b4f6962108e16ecbcd47ac681d7780d4464b6e353bdbfbdd5a7cf6cecf3f2593291ff74059a69a3fe4d9cf3a83786d80e8a7f57b25ee035b82c51c75"
+                    },
+                    {
+                        "index":  26,
+                        "chonSlot":  "CHON-26",
+                        "bftNode":  11,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  125,
+                                          "airflowNorm":  0.819152,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "92f90843b4f6962108e16ecbcd47ac681d7780d4464b6e353bdbfbdd5a7cf6cecf3f2593291ff74059a69a3fe4d9cf3a83786d80e8a7f57b25ee035b82c51c75",
+                        "chonHash512":  "2ea0e95ae4586ae0558a15a82ffd2aef24d8d74b63dd29260176a6525da6bcab95797f28efef3ca4900b30f058f81952ddc3fe07b5c0e074a3887c82454524ca"
+                    },
+                    {
+                        "index":  27,
+                        "chonSlot":  "CHON-27",
+                        "bftNode":  12,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  130,
+                                          "airflowNorm":  0.766044,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "2ea0e95ae4586ae0558a15a82ffd2aef24d8d74b63dd29260176a6525da6bcab95797f28efef3ca4900b30f058f81952ddc3fe07b5c0e074a3887c82454524ca",
+                        "chonHash512":  "a5e7656e2937ecad62a177700656cbdb435929bc04d903b2a951ef5a2d741bd8dc3964d4f24582e2711cfabce4b74765acc628ca5ba56d2cbee1d1f2c75bfec1"
+                    },
+                    {
+                        "index":  28,
+                        "chonSlot":  "CHON-28",
+                        "bftNode":  13,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  135,
+                                          "airflowNorm":  0.707107,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "a5e7656e2937ecad62a177700656cbdb435929bc04d903b2a951ef5a2d741bd8dc3964d4f24582e2711cfabce4b74765acc628ca5ba56d2cbee1d1f2c75bfec1",
+                        "chonHash512":  "3c214c768d626a77e81e252701abcd0a700d3f326c9459a7d93272e348c4cc12d79431282ea5aaabd0b22179ef7d695c9f3693fe4dcc9f5cfb16ec053b139763"
+                    },
+                    {
+                        "index":  29,
+                        "chonSlot":  "CHON-29",
+                        "bftNode":  0,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  140,
+                                          "airflowNorm":  0.642788,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "3c214c768d626a77e81e252701abcd0a700d3f326c9459a7d93272e348c4cc12d79431282ea5aaabd0b22179ef7d695c9f3693fe4dcc9f5cfb16ec053b139763",
+                        "chonHash512":  "b28972c513bd34d158ac648fa20a4a00344ece8a664b2a9f8b2ec04c48df850d285f899ece380e7f22ca595e08555e6504a3064a05ac87e680f9fccb4eced112"
+                    },
+                    {
+                        "index":  30,
+                        "chonSlot":  "CHON-30",
+                        "bftNode":  1,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  145,
+                                          "airflowNorm":  0.573576,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "b28972c513bd34d158ac648fa20a4a00344ece8a664b2a9f8b2ec04c48df850d285f899ece380e7f22ca595e08555e6504a3064a05ac87e680f9fccb4eced112",
+                        "chonHash512":  "d61c373ccd164775db37a9597cd6fda580d64c106ac8b968e442d24ea2cbdeaac74e5b6d36f128b63f7efa6b49a28cf27c534fa9d8acd71d097f754c09e0807b"
+                    },
+                    {
+                        "index":  31,
+                        "chonSlot":  "CHON-31",
+                        "bftNode":  2,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  150,
+                                          "airflowNorm":  0.5,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "d61c373ccd164775db37a9597cd6fda580d64c106ac8b968e442d24ea2cbdeaac74e5b6d36f128b63f7efa6b49a28cf27c534fa9d8acd71d097f754c09e0807b",
+                        "chonHash512":  "ae9a1d242c648c366df9c76b8e962dcea18c8d1f7b403361cabe8618d7faae10b185eabca20449882c61dc0c92b4db69f56340cd7b7b17a15b27b59192afa4c9"
+                    },
+                    {
+                        "index":  32,
+                        "chonSlot":  "CHON-32",
+                        "bftNode":  3,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  155,
+                                          "airflowNorm":  0.422618,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "ae9a1d242c648c366df9c76b8e962dcea18c8d1f7b403361cabe8618d7faae10b185eabca20449882c61dc0c92b4db69f56340cd7b7b17a15b27b59192afa4c9",
+                        "chonHash512":  "21b1fae048492f4c04b72d0707038894c048918adb90fe1c1c8ffa8e2bd6cea6ad7bf652d2429f958d70bf0b13ef5b231c5bcf0f1f737333146dff0a84c59fb4"
+                    },
+                    {
+                        "index":  33,
+                        "chonSlot":  "CHON-33",
+                        "bftNode":  4,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  160,
+                                          "airflowNorm":  0.34202,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "21b1fae048492f4c04b72d0707038894c048918adb90fe1c1c8ffa8e2bd6cea6ad7bf652d2429f958d70bf0b13ef5b231c5bcf0f1f737333146dff0a84c59fb4",
+                        "chonHash512":  "3965de0bd81768a72d535605de1fe37d64c4bca8d8d15e744657ed05521af3567d41eb21de2b61457442f2e76d7618cf111d911fad5f36bc18b0826a6417c5ae"
+                    },
+                    {
+                        "index":  34,
+                        "chonSlot":  "CHON-34",
+                        "bftNode":  5,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  165,
+                                          "airflowNorm":  0.258819,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "3965de0bd81768a72d535605de1fe37d64c4bca8d8d15e744657ed05521af3567d41eb21de2b61457442f2e76d7618cf111d911fad5f36bc18b0826a6417c5ae",
+                        "chonHash512":  "d20ec2e96982b99df38a4157b344a00197060fc4829cfbc0f2fc3c742ece6ec57e406843e40373df98714d5aab89a7806930a369414d833cc7f60e482e3b51b2"
+                    },
+                    {
+                        "index":  35,
+                        "chonSlot":  "CHON-35",
+                        "bftNode":  6,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  170,
+                                          "airflowNorm":  0.173648,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "d20ec2e96982b99df38a4157b344a00197060fc4829cfbc0f2fc3c742ece6ec57e406843e40373df98714d5aab89a7806930a369414d833cc7f60e482e3b51b2",
+                        "chonHash512":  "77e6630ad1f407515e22f538abac03a864d846cc0f1145748507c8c02380d612e5200210f8da62adceab5b80705436afe173987a592829c70105f1c152e0a700"
+                    },
+                    {
+                        "index":  36,
+                        "chonSlot":  "CHON-36",
+                        "bftNode":  7,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  175,
+                                          "airflowNorm":  0.087156,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "77e6630ad1f407515e22f538abac03a864d846cc0f1145748507c8c02380d612e5200210f8da62adceab5b80705436afe173987a592829c70105f1c152e0a700",
+                        "chonHash512":  "cc5abdb49563a6d10d40d83bd53c079d04e7be926a9cacad095722f73d8172bf9a46f91381393941fed4d59bcc12af80d030528449ea24758bc5e1ec79b0323d"
+                    },
+                    {
+                        "index":  37,
+                        "chonSlot":  "CHON-37",
+                        "bftNode":  8,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  180,
+                                          "airflowNorm":  0,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "cc5abdb49563a6d10d40d83bd53c079d04e7be926a9cacad095722f73d8172bf9a46f91381393941fed4d59bcc12af80d030528449ea24758bc5e1ec79b0323d",
+                        "chonHash512":  "1f6b815a91b10f15408fcf4993d49d45007174ec339aa75f1237d32e8ec1f7d0be520b22e5af7ff280c8a49fc06e721001552f226965d84b84836fd4614debe1"
+                    },
+                    {
+                        "index":  38,
+                        "chonSlot":  "CHON-38",
+                        "bftNode":  9,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  185,
+                                          "airflowNorm":  -0.087156,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "1f6b815a91b10f15408fcf4993d49d45007174ec339aa75f1237d32e8ec1f7d0be520b22e5af7ff280c8a49fc06e721001552f226965d84b84836fd4614debe1",
+                        "chonHash512":  "51c462c4bb3a6a04ed866fead53876bc89ff4ed8330f5882e9e4f31441f0032040b85b5c5c37360383ce5fd377adc04268ce2ad09475f522f777e219c0af1bd6"
+                    },
+                    {
+                        "index":  39,
+                        "chonSlot":  "CHON-39",
+                        "bftNode":  10,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  190,
+                                          "airflowNorm":  -0.173648,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "51c462c4bb3a6a04ed866fead53876bc89ff4ed8330f5882e9e4f31441f0032040b85b5c5c37360383ce5fd377adc04268ce2ad09475f522f777e219c0af1bd6",
+                        "chonHash512":  "46036356fe909bda1ee208cd64029a54348e239768e0b5930eab69772802036e1752a35f8b638a158b4723c01454abbb1fea9397b7ed1562e52855b90f7ccf4e"
+                    },
+                    {
+                        "index":  40,
+                        "chonSlot":  "CHON-40",
+                        "bftNode":  11,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  195,
+                                          "airflowNorm":  -0.258819,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "46036356fe909bda1ee208cd64029a54348e239768e0b5930eab69772802036e1752a35f8b638a158b4723c01454abbb1fea9397b7ed1562e52855b90f7ccf4e",
+                        "chonHash512":  "761f26a98e34cc3ce2e259b27edd775fdc878bbb61a9d03ebfd36c5de99d7a7e7a023012a9a2a7d6296ee6486d1ad221208add61d75021d5d550ae8659215413"
+                    },
+                    {
+                        "index":  41,
+                        "chonSlot":  "CHON-41",
+                        "bftNode":  12,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  200,
+                                          "airflowNorm":  -0.34202,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "761f26a98e34cc3ce2e259b27edd775fdc878bbb61a9d03ebfd36c5de99d7a7e7a023012a9a2a7d6296ee6486d1ad221208add61d75021d5d550ae8659215413",
+                        "chonHash512":  "ae867a8ea6a5b5804f9a309e8b5eceb43662b0f2a67d0b7961308318aba4e570637172e9d687f2d1af5ceeebb9d437117e12fdeff46d1d3f97cba583b849faed"
+                    },
+                    {
+                        "index":  42,
+                        "chonSlot":  "CHON-42",
+                        "bftNode":  13,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  205,
+                                          "airflowNorm":  -0.422618,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "ae867a8ea6a5b5804f9a309e8b5eceb43662b0f2a67d0b7961308318aba4e570637172e9d687f2d1af5ceeebb9d437117e12fdeff46d1d3f97cba583b849faed",
+                        "chonHash512":  "6ee7a6eece4fd182abf229370ffcb25034830316741d7178c88ab1f675b21d899ef2339d0fe0875d1608cc5cc247f43f5ba00469d7a77addde65ab41761efd3e"
+                    },
+                    {
+                        "index":  43,
+                        "chonSlot":  "CHON-43",
+                        "bftNode":  0,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  210,
+                                          "airflowNorm":  -0.5,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "6ee7a6eece4fd182abf229370ffcb25034830316741d7178c88ab1f675b21d899ef2339d0fe0875d1608cc5cc247f43f5ba00469d7a77addde65ab41761efd3e",
+                        "chonHash512":  "a427e90347ec7d5349f4f2d0cadcc71a216e9951c88d412c373dadc415f59b1296e201a8d1ceca4dc62e441450db1b88ba1c9be56c65f892c77154b93003a9dc"
+                    },
+                    {
+                        "index":  44,
+                        "chonSlot":  "CHON-44",
+                        "bftNode":  1,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  215,
+                                          "airflowNorm":  -0.573576,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "a427e90347ec7d5349f4f2d0cadcc71a216e9951c88d412c373dadc415f59b1296e201a8d1ceca4dc62e441450db1b88ba1c9be56c65f892c77154b93003a9dc",
+                        "chonHash512":  "b4df1aea9f79cc9a1ae54922b6459cf28da275a0640d9b5d1ae2ac215d45841771e1b3f5303d71d5b33a867992d8592e8ad8d8190091cee9c639a633cbf21b3b"
+                    },
+                    {
+                        "index":  45,
+                        "chonSlot":  "CHON-45",
+                        "bftNode":  2,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  220,
+                                          "airflowNorm":  -0.642788,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "b4df1aea9f79cc9a1ae54922b6459cf28da275a0640d9b5d1ae2ac215d45841771e1b3f5303d71d5b33a867992d8592e8ad8d8190091cee9c639a633cbf21b3b",
+                        "chonHash512":  "438cd235c5208b794b5ed47ed8571501c449c512c0080a6cb386e00bacc179781ea85391e55193687645c3f4b0bc707cc2d6d7dba755ed83ed15f4397e3a0944"
+                    },
+                    {
+                        "index":  46,
+                        "chonSlot":  "CHON-46",
+                        "bftNode":  3,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  225,
+                                          "airflowNorm":  -0.707107,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "438cd235c5208b794b5ed47ed8571501c449c512c0080a6cb386e00bacc179781ea85391e55193687645c3f4b0bc707cc2d6d7dba755ed83ed15f4397e3a0944",
+                        "chonHash512":  "6884652b96544e2fa395d705298bac188d93ac44cc13076e917915a36afb6e5cfdc8503c9856fb208eb5b7f38771c3bc812cc1ec7d1ad0d653d49e0f668d1e03"
+                    },
+                    {
+                        "index":  47,
+                        "chonSlot":  "CHON-47",
+                        "bftNode":  4,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  230,
+                                          "airflowNorm":  -0.766044,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "6884652b96544e2fa395d705298bac188d93ac44cc13076e917915a36afb6e5cfdc8503c9856fb208eb5b7f38771c3bc812cc1ec7d1ad0d653d49e0f668d1e03",
+                        "chonHash512":  "d1d671eafd68363b2cb5058090ca3c95f08152c59ecef1d22a47a822ead825e1cc2cf46cd88af06814efe690f760a7953bf931a982ec74155dce613144e3c2eb"
+                    },
+                    {
+                        "index":  48,
+                        "chonSlot":  "CHON-48",
+                        "bftNode":  5,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  235,
+                                          "airflowNorm":  -0.819152,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "d1d671eafd68363b2cb5058090ca3c95f08152c59ecef1d22a47a822ead825e1cc2cf46cd88af06814efe690f760a7953bf931a982ec74155dce613144e3c2eb",
+                        "chonHash512":  "f0330cd74613c490ddd2a49bc956d25eefb6f17b77fab3171edd6efb76a453533ffd50f01370ba060bef7fc4cd63c941da0e0b8b179c5b5a09ab9d9c29d7bf9a"
+                    },
+                    {
+                        "index":  49,
+                        "chonSlot":  "CHON-49",
+                        "bftNode":  6,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  240,
+                                          "airflowNorm":  -0.866025,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "f0330cd74613c490ddd2a49bc956d25eefb6f17b77fab3171edd6efb76a453533ffd50f01370ba060bef7fc4cd63c941da0e0b8b179c5b5a09ab9d9c29d7bf9a",
+                        "chonHash512":  "791b3d2ac62a623e217bb06c314c3cf39ba696307a76440c942ed39e4005217b1b8da0fad6fdc1b1f8f690c6dc918ab86661983f96e467126e8b034b7075efa6"
+                    },
+                    {
+                        "index":  50,
+                        "chonSlot":  "CHON-50",
+                        "bftNode":  7,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  245,
+                                          "airflowNorm":  -0.906308,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "791b3d2ac62a623e217bb06c314c3cf39ba696307a76440c942ed39e4005217b1b8da0fad6fdc1b1f8f690c6dc918ab86661983f96e467126e8b034b7075efa6",
+                        "chonHash512":  "6ccf817a37b1b3b0ee856db8ab98e7bc38bb08ec507c2264defda7389cfbaa9292c585e3a6766e12d3d33e9987f8bc20d21ae300ae9fd394233a389f79dbfd01"
+                    },
+                    {
+                        "index":  51,
+                        "chonSlot":  "CHON-51",
+                        "bftNode":  8,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  250,
+                                          "airflowNorm":  -0.939693,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "6ccf817a37b1b3b0ee856db8ab98e7bc38bb08ec507c2264defda7389cfbaa9292c585e3a6766e12d3d33e9987f8bc20d21ae300ae9fd394233a389f79dbfd01",
+                        "chonHash512":  "a459061a28b7867e1be0cf68e18ab26bfed9132c9ca05d2d9f235ae9f078885a05cec6457093b4ed9e0761f31013895a1be79b0f571396c1262f47a3f8e5ffc8"
+                    },
+                    {
+                        "index":  52,
+                        "chonSlot":  "CHON-52",
+                        "bftNode":  9,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  255,
+                                          "airflowNorm":  -0.965926,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "a459061a28b7867e1be0cf68e18ab26bfed9132c9ca05d2d9f235ae9f078885a05cec6457093b4ed9e0761f31013895a1be79b0f571396c1262f47a3f8e5ffc8",
+                        "chonHash512":  "3022a667a24c486a460f94f0499c3dc05a6b185361648fc3504c6a874db7f76a9d312bd271b7cc49cc12e0743437eaa45aa2679508b279b60f270e88ddea664d"
+                    },
+                    {
+                        "index":  53,
+                        "chonSlot":  "CHON-53",
+                        "bftNode":  10,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  260,
+                                          "airflowNorm":  -0.984808,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "3022a667a24c486a460f94f0499c3dc05a6b185361648fc3504c6a874db7f76a9d312bd271b7cc49cc12e0743437eaa45aa2679508b279b60f270e88ddea664d",
+                        "chonHash512":  "80fd753c681d4ed7239317ba11d49039cb027c6236941af96425e9244a082736340d95460b6934aad57b57e9a42788b5f1fc02aa294ca027f5bfeabd8feb5c7f"
+                    },
+                    {
+                        "index":  54,
+                        "chonSlot":  "CHON-54",
+                        "bftNode":  11,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  265,
+                                          "airflowNorm":  -0.996195,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "80fd753c681d4ed7239317ba11d49039cb027c6236941af96425e9244a082736340d95460b6934aad57b57e9a42788b5f1fc02aa294ca027f5bfeabd8feb5c7f",
+                        "chonHash512":  "0f3a7f140ea64046be892ec3248c1cac8d72bfd540644acfdf29edc6e02c611862976a2b7099a2e8ab4edac4856ba4c68f3d67cb0efac93faaf607c177c904b5"
+                    },
+                    {
+                        "index":  55,
+                        "chonSlot":  "CHON-55",
+                        "bftNode":  12,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  270,
+                                          "airflowNorm":  -1,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "0f3a7f140ea64046be892ec3248c1cac8d72bfd540644acfdf29edc6e02c611862976a2b7099a2e8ab4edac4856ba4c68f3d67cb0efac93faaf607c177c904b5",
+                        "chonHash512":  "f7f924b59690acec999acddb8ec531cbc5c4a2f725dc3c6e3f38d735fed1bc7742c8772805a53c450ecafe991e5e4fab6daf72b4c20f8cba00acd965eff6a9ad"
+                    },
+                    {
+                        "index":  56,
+                        "chonSlot":  "CHON-56",
+                        "bftNode":  13,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  275,
+                                          "airflowNorm":  -0.996195,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "f7f924b59690acec999acddb8ec531cbc5c4a2f725dc3c6e3f38d735fed1bc7742c8772805a53c450ecafe991e5e4fab6daf72b4c20f8cba00acd965eff6a9ad",
+                        "chonHash512":  "793a367a21e914074920f6e6d9f2ebf9dd9a90a5bf8f52df0e54d7699670bcf1598f43743dbc548fa8a23f4df528b139351d059d27bd12d08cfbcd5360a3a24e"
+                    },
+                    {
+                        "index":  57,
+                        "chonSlot":  "CHON-57",
+                        "bftNode":  0,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  280,
+                                          "airflowNorm":  -0.984808,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "793a367a21e914074920f6e6d9f2ebf9dd9a90a5bf8f52df0e54d7699670bcf1598f43743dbc548fa8a23f4df528b139351d059d27bd12d08cfbcd5360a3a24e",
+                        "chonHash512":  "4f490ffaa2c456206288004cb7db5e626bc357f40c630a440876e72b3984fb084ba0dbaa85e713be12b1e9f4a8937b5d32d8a29c580491b59bed2892fa4f6336"
+                    },
+                    {
+                        "index":  58,
+                        "chonSlot":  "CHON-58",
+                        "bftNode":  1,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  285,
+                                          "airflowNorm":  -0.965926,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "4f490ffaa2c456206288004cb7db5e626bc357f40c630a440876e72b3984fb084ba0dbaa85e713be12b1e9f4a8937b5d32d8a29c580491b59bed2892fa4f6336",
+                        "chonHash512":  "65145693457b8f78a80a761d30a6506e7249f89ef5a15a561bbb8d7af208b044c42544f3881cd23454f328c6d9e9d6e047af0548fccefe81f5b94c8d2cfe5e62"
+                    },
+                    {
+                        "index":  59,
+                        "chonSlot":  "CHON-59",
+                        "bftNode":  2,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  290,
+                                          "airflowNorm":  -0.939693,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "65145693457b8f78a80a761d30a6506e7249f89ef5a15a561bbb8d7af208b044c42544f3881cd23454f328c6d9e9d6e047af0548fccefe81f5b94c8d2cfe5e62",
+                        "chonHash512":  "804df53e99de4f288e70ec51510c52c44ebe75cdc9f4f11af6dfa085568b7b7c0936d117eb34352d2c6989a0561f84bf903f80070aa7e8c37578d9242c67d705"
+                    },
+                    {
+                        "index":  60,
+                        "chonSlot":  "CHON-60",
+                        "bftNode":  3,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  295,
+                                          "airflowNorm":  -0.906308,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "804df53e99de4f288e70ec51510c52c44ebe75cdc9f4f11af6dfa085568b7b7c0936d117eb34352d2c6989a0561f84bf903f80070aa7e8c37578d9242c67d705",
+                        "chonHash512":  "4a14d86916fdd4c289f1b91f5a3adf820524c2cb0781bc1a3f0a277e2ba5930640cab364dcf7d667ccbd68e52274fa276fe6b27d4eb8c4fdbd516fdb74e9f248"
+                    },
+                    {
+                        "index":  61,
+                        "chonSlot":  "CHON-61",
+                        "bftNode":  4,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  300,
+                                          "airflowNorm":  -0.866025,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "4a14d86916fdd4c289f1b91f5a3adf820524c2cb0781bc1a3f0a277e2ba5930640cab364dcf7d667ccbd68e52274fa276fe6b27d4eb8c4fdbd516fdb74e9f248",
+                        "chonHash512":  "9bb453bd6325975cadfa3dc219ad9d20260584c29ef4cde2d3a568fc24b22193aeed1ba1623ffa740bbb2e50308c8ba3569de9678342cff1dc1ec48582f8a9b9"
+                    },
+                    {
+                        "index":  62,
+                        "chonSlot":  "CHON-62",
+                        "bftNode":  5,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  305,
+                                          "airflowNorm":  -0.819152,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "9bb453bd6325975cadfa3dc219ad9d20260584c29ef4cde2d3a568fc24b22193aeed1ba1623ffa740bbb2e50308c8ba3569de9678342cff1dc1ec48582f8a9b9",
+                        "chonHash512":  "e3d40996edc468583d4ddd50486f05456e09050c06f74ceebca412503251101ae518490a21f8073f2d859418bd4e4085bc1850d8d654f1efbd85e8c15e281756"
+                    },
+                    {
+                        "index":  63,
+                        "chonSlot":  "CHON-63",
+                        "bftNode":  6,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  310,
+                                          "airflowNorm":  -0.766044,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "e3d40996edc468583d4ddd50486f05456e09050c06f74ceebca412503251101ae518490a21f8073f2d859418bd4e4085bc1850d8d654f1efbd85e8c15e281756",
+                        "chonHash512":  "fc2817b7caa774891ab6ff195250e6aac72a3d36aaf4a9980be1345b31e33f1ba70923066118bcb8c19734396958de31bd4a13b2b81405dd178812f1f4402622"
+                    },
+                    {
+                        "index":  64,
+                        "chonSlot":  "CHON-64",
+                        "bftNode":  7,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  315,
+                                          "airflowNorm":  -0.707107,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "fc2817b7caa774891ab6ff195250e6aac72a3d36aaf4a9980be1345b31e33f1ba70923066118bcb8c19734396958de31bd4a13b2b81405dd178812f1f4402622",
+                        "chonHash512":  "aa63c19ba34a31e66e59a84065c3792457fe2f9eb4be072da89272b3005169d9203b1e5461d73bfd3ff4efb911be7c9525bd8e340c770ab38e2eb1c610b3cb9f"
+                    },
+                    {
+                        "index":  65,
+                        "chonSlot":  "CHON-65",
+                        "bftNode":  8,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  320,
+                                          "airflowNorm":  -0.642788,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "aa63c19ba34a31e66e59a84065c3792457fe2f9eb4be072da89272b3005169d9203b1e5461d73bfd3ff4efb911be7c9525bd8e340c770ab38e2eb1c610b3cb9f",
+                        "chonHash512":  "4f4b750c64acdc37f6de7894dbadde73d8281b8071793874011b8a407d721106f7e912fcbcd9fd572176b01ee189d8c660567fb63064e18f5fe48094369f3134"
+                    },
+                    {
+                        "index":  66,
+                        "chonSlot":  "CHON-66",
+                        "bftNode":  9,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  325,
+                                          "airflowNorm":  -0.573576,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "4f4b750c64acdc37f6de7894dbadde73d8281b8071793874011b8a407d721106f7e912fcbcd9fd572176b01ee189d8c660567fb63064e18f5fe48094369f3134",
+                        "chonHash512":  "0b8a2da58a7b9d725fd4a1c784cf4cc38d410e525f42c0f059419cd8fc9f40f0a55049152f92bd1d1a0b14ffbb1117c8970547b776199724a2cb7f937258652c"
+                    },
+                    {
+                        "index":  67,
+                        "chonSlot":  "CHON-67",
+                        "bftNode":  10,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  330,
+                                          "airflowNorm":  -0.5,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "0b8a2da58a7b9d725fd4a1c784cf4cc38d410e525f42c0f059419cd8fc9f40f0a55049152f92bd1d1a0b14ffbb1117c8970547b776199724a2cb7f937258652c",
+                        "chonHash512":  "642833d2de1398eb06313eed19fa7e59a0fdc661f53db925a03bf8a8bc247256a7490dcf9c17122d4ad6a1d3c23a6da686a0fb215ad2dc4859852c444ce11ae0"
+                    },
+                    {
+                        "index":  68,
+                        "chonSlot":  "CHON-68",
+                        "bftNode":  11,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  335,
+                                          "airflowNorm":  -0.422618,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "642833d2de1398eb06313eed19fa7e59a0fdc661f53db925a03bf8a8bc247256a7490dcf9c17122d4ad6a1d3c23a6da686a0fb215ad2dc4859852c444ce11ae0",
+                        "chonHash512":  "db50f4cbb286d9c5e2ad3b48a179af273fe5f01854c98ead2ce6ccab38ec5b13463b85f07c72154c777d6e6f4ce0a96269e401cde6ac0c974eb0d4ca306b9599"
+                    },
+                    {
+                        "index":  69,
+                        "chonSlot":  "CHON-69",
+                        "bftNode":  12,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  340,
+                                          "airflowNorm":  -0.34202,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "AIR-OPEN-SKY"
+                                      },
+                        "prevDigest":  "db50f4cbb286d9c5e2ad3b48a179af273fe5f01854c98ead2ce6ccab38ec5b13463b85f07c72154c777d6e6f4ce0a96269e401cde6ac0c974eb0d4ca306b9599",
+                        "chonHash512":  "d5936b0649a83ea91d4ba09c182b3ee0a5bbb456dd9219f0825075a5efc518d899e92626ea87debc01b2013eebf2f85708d55fd08b48b2609f18fe685f1e3164"
+                    },
+                    {
+                        "index":  70,
+                        "chonSlot":  "CHON-70",
+                        "bftNode":  13,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  345,
+                                          "airflowNorm":  -0.258819,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "WEAVER-CITY"
+                                      },
+                        "prevDigest":  "d5936b0649a83ea91d4ba09c182b3ee0a5bbb456dd9219f0825075a5efc518d899e92626ea87debc01b2013eebf2f85708d55fd08b48b2609f18fe685f1e3164",
+                        "chonHash512":  "4b861788c33484e5e782f1e6e033c4101cf96a843721a260ffe14e1833929485d0554347163c49bcc44cbb75a476eaf39af2a383e235c00075a659678e755cf0"
+                    },
+                    {
+                        "index":  71,
+                        "chonSlot":  "CHON-71",
+                        "bftNode":  0,
+                        "chamberType":  "weaver-tunnel",
+                        "airbender":  {
+                                          "phaseDeg":  350,
+                                          "airflowNorm":  -0.173648,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "TIT-DECOY-TRAP"
+                                      },
+                        "prevDigest":  "4b861788c33484e5e782f1e6e033c4101cf96a843721a260ffe14e1833929485d0554347163c49bcc44cbb75a476eaf39af2a383e235c00075a659678e755cf0",
+                        "chonHash512":  "4807142218e0dca77d84b7cd43356f40befa622fb7f52f8094caa7ec6809699ab2c6553cb93f0188086d07d141337ef5dc81c25c2ae85117098459657c6a4e90"
+                    },
+                    {
+                        "index":  72,
+                        "chonSlot":  "CHON-72",
+                        "bftNode":  1,
+                        "chamberType":  "tit-pinched-chamber",
+                        "airbender":  {
+                                          "phaseDeg":  355,
+                                          "airflowNorm":  -0.087156,
+                                          "draftMode":  "open-sky-courtyard-no-roof",
+                                          "element":  "COURTYARD-FLOW"
+                                      },
+                        "prevDigest":  "4807142218e0dca77d84b7cd43356f40befa622fb7f52f8094caa7ec6809699ab2c6553cb93f0188086d07d141337ef5dc81c25c2ae85117098459657c6a4e90",
+                        "chonHash512":  "1ba4009ca68baa17f8ff3fee8ed52e0ca94351d1f6c4d68411a1c27a5da6c3745abe4d9a166da474fc07abb64812a2709c32d479e91d18ac462b97d1f067673f"
+                    }
+                ]
+}
