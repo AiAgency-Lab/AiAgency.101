@@ -1,0 +1,42 @@
+{
+    "protocol":  "BITCOIN-ERC721-BEAT-FLOW-4X7",
+    "upstreamSeal":  "0xa66c806e84a20af38951aeefbf7ce79627a1b0800f1edb37603d0e0baaafbffe",
+    "upstreamTx":  "0xe4ded2e2d4b2adbf3a3533783ef28d33488c967f4c248ee97ea9cff59456628f",
+    "anvilBlock":  6742,
+    "bpm":  128,
+    "flowMasterHash":  "0x9c4fc4169509fe964616221a3c34b0673a90d03bf67c6134d7dae40fa511b817",
+    "bars":  [
+                 {
+                     "bar":  1,
+                     "cadence":  "DOWNBEAT_KICK",
+                     "bpm":  128,
+                     "groove":  0.794053,
+                     "tick":  4998596174268,
+                     "hash":  "37f10ce276fa76b94ffbbf7519910cae5f5132bc3c3a977ea346fbc946fb907c"
+                 },
+                 {
+                     "bar":  2,
+                     "cadence":  "SYNCOPATED_SNARE",
+                     "bpm":  128,
+                     "groove":  -0.22656,
+                     "tick":  4998596403544,
+                     "hash":  "4cf1aa5901d7e0c7da718e1be098013b02d13ffbd2f1a50574d91d0442a0c767"
+                 },
+                 {
+                     "bar":  3,
+                     "cadence":  "POLYRHYTHM_HAT",
+                     "bpm":  128,
+                     "groove":  -0.962137,
+                     "tick":  4998596454853,
+                     "hash":  "8d0f0c260c9e3c3dfb11b3d1dbc2be9f30fb56552d89e7054e8e2013c2538399"
+                 },
+                 {
+                     "bar":  4,
+                     "cadence":  "DROP_FLOW_LOCK",
+                     "bpm":  128,
+                     "groove":  -0.334319,
+                     "tick":  4998596505234,
+                     "hash":  "aec419b3fe64463c2e8d143288e21804df0edc1cc722ca30553ad1f0fa15b179"
+                 }
+             ]
+}
