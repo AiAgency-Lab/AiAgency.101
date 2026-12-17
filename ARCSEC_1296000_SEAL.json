@@ -1,0 +1,12 @@
+{
+    "timestamp":  "2026-12-17T16:39:41Z",
+    "seed":  "CHON-BFT-14|0.034,0.052,0.75,0.15|40MHz",
+    "arcSteps":  1296000,
+    "rateHps":  327637,
+    "rootSeal":  "8f3d0aface530dd690ce4b05c7e2012c49d991e26b72b9035dcc0fb84a834a061e172bec73c8b7b8642db04317dbf5e065cb49ccb9fdd9264b78c8d8f86b939d",
+    "bundleFile":  "bitcoin-erc721_20261218_030838.bundle",
+    "bundleSha256":  "3468d2beaef29938660e19415b29fd65b108fac0c17a3b0561c44f6240966cd5",
+    "bundleHead":  "09a96c98e6679a45b551bb143255389679f817e2",
+    "lfsTelemetryFile":  "atmospheric_truth_telemetry.log",
+    "lfsSha256":  "7770d0bfef9aaf2078caf9325a7609d3216dadb206e269c1640993fab7044677"
+}
