@@ -1,31 +1,31 @@
 {
     "name":  "Sovereign Wushu NFT :: aiagency101.pty",
     "discipline":  "WUSHU + QiDue + REIKI + INTERNAL_CLARITY",
-    "clarity":  0.344684,
+    "clarity":  0.200062,
     "anchor":  "aiagency101.pty",
     "target":  "aiagency101.xyo",
-    "tick":  489558.779741,
-    "hwTicks":  4895587797411,
+    "tick":  491385.004275,
+    "hwTicks":  4913850042748,
     "bftValid":  true,
     "quorum":  "14/14 (req 10)",
-    "root":  "0xbc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62",
+    "root":  "0xd5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f",
     "rpc":  "ONLINE(0x7a69)",
     "solPath":  "C:\\RobclawD\\foundry-domain-mint\\src\\SovereignDomainBftMinter.sol",
     "wallets":  [
                     {
                         "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
                         "ResolvesTo":  "aiagency101.xyo",
-                        "AnvilTx":  "0x279eb409882c41c1749c754901b753eb832a6e124b3b0c6f41b7f705bf948c00"
+                        "AnvilTx":  "0x43c0993b7d1a5bf98afe4ec49eae45b2841494e4b7b4b8d87eeffd4a0774c961"
                     },
                     {
                         "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
                         "ResolvesTo":  "aiagency101.xyo",
-                        "AnvilTx":  "0xe661bda0a86631bf6118a87a947203c9da0fa796d5020cdecc0d76875ee3b035"
+                        "AnvilTx":  "0xa9420aaab217ba3e37982dc913840a7a0cb8ea1ddd9e3e6160f2c89163bdfc80"
                     },
                     {
                         "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
                         "ResolvesTo":  "aiagency101.xyo",
-                        "AnvilTx":  "0x17229a134bc969cff015f75cfa84a03176ab942e69850190ddb394684b7516fd"
+                        "AnvilTx":  "0xc203191f0282558d7645c85a8aef7295e1eef7913cfda7f6ffa1cb2c6c87a897"
                     }
                 ],
     "nodes":  [
@@ -34,112 +34,112 @@
                       "Chakra":  "Root",
                       "Polarity":  "Yang",
                       "Discipline":  "WUSHU",
-                      "Digest":  "c0a4b1b90b36a41f1b6f66f801737a99dc887f3e177fb1c621204e73797cc594",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "bfbbac9a26dc7ffc49bd95cee21106926dc420f14c927f1e1d8be8f035ea2a5e",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  2,
                       "Chakra":  "Sacral",
                       "Polarity":  "Yin",
                       "Discipline":  "QiDue",
-                      "Digest":  "b8025cf7174599c71e471a290a1a61e35c5724b2f2356e0d4c4d2e1932dd7941",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "87a97cad873ba6c5196c6ee52f504c4771cd2903f66210d8080fddbb3a917622",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  3,
                       "Chakra":  "SolarPlexus",
                       "Polarity":  "Yang",
                       "Discipline":  "REIKI",
-                      "Digest":  "0b872b767347c61c1fbf4c77490efc8c27539aca4128470c1ce77c2f117159b4",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "f823f02a6f5ae5b0f7c833b9ae3e4f7fe1222c800790a93732346f87db27de5f",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  4,
                       "Chakra":  "Heart",
                       "Polarity":  "Yin",
                       "Discipline":  "INTERNAL_CLARITY",
-                      "Digest":  "bca9df3f691b8db362c31be4c8d7f2eb5adc24990abdc02f82abd54eb232afac",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "497016b17bee19bc8d12f9ff52c625e727de5575d58d5173e492d6a0cc95b981",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  5,
                       "Chakra":  "Throat",
                       "Polarity":  "Yang",
                       "Discipline":  "WUSHU",
-                      "Digest":  "863ed45dd5dc14f4ca10eab181a9b04dff2343c3ee71a41c43924798baccf1a4",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "fbd07e696113f45f28d585bbaf930ad6711981e40580d0c2368d67d0deaae623",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  6,
                       "Chakra":  "ThirdEye",
                       "Polarity":  "Yin",
                       "Discipline":  "QiDue",
-                      "Digest":  "1814045ea46431d77786de95aa1906d648d6f1b9dd14419b4b12417f77cd6ee8",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "f036a4c0ef46a4126e06a615337f14e7ebf6ecdb3b2034924544358044139dd4",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  7,
                       "Chakra":  "Crown",
                       "Polarity":  "Yang",
                       "Discipline":  "REIKI",
-                      "Digest":  "cb176467b58fc9f90b67b6e74ca764f5e4836479f3706bc666deda39c51fc3c9",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "4fee9d6911324a316b761383bf3cdeaaa17e443ec8cd2ca747b7f64113a388b7",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  8,
                       "Chakra":  "Root",
                       "Polarity":  "Yin",
                       "Discipline":  "INTERNAL_CLARITY",
-                      "Digest":  "c0c6b1b9ce21a1127f8eb84d7c46949332f7d422ff2384e3dda0f8c7d48c2271",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "3886ca6e0d046681db8ace9f14355bf7dad813f48d6d545c4ace67696866034f",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  9,
                       "Chakra":  "Sacral",
                       "Polarity":  "Yang",
                       "Discipline":  "WUSHU",
-                      "Digest":  "973c43c84b040dd15fb72199e9c3adc931c933c5b19a5212cbfd3273e8c3e146",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "13987964d354043f5641cac97af252f9855810d56f40c1ad97a51219bbc56343",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  10,
                       "Chakra":  "SolarPlexus",
                       "Polarity":  "Yin",
                       "Discipline":  "QiDue",
-                      "Digest":  "9f00e0b2e4337070b4eac8dc73feb9b7450e8e0685afe5e4efbe0a22bed4279e",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "59f1758d60a45f2a7c6c88ba367dcfc6563dad2359b7983f19325f7dfc227474",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  11,
                       "Chakra":  "Heart",
                       "Polarity":  "Yang",
                       "Discipline":  "REIKI",
-                      "Digest":  "13deb1dc31376c82f3e5fbb77cb49a414d4de797cee58fd3ed3a9772e616abbc",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "bcdfc07d9020a1b41e8798dce774ab509a7f4f36efe90ef6eba9a0fd68a2f9bc",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  12,
                       "Chakra":  "Throat",
                       "Polarity":  "Yin",
                       "Discipline":  "INTERNAL_CLARITY",
-                      "Digest":  "6e802692440da0464abe934890794062800fb200846d88dcf836ddde850d73ed",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "e94d5af460d90ee8473bd81727c33cdffec8bbd398deab84e89be716f40b9dee",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  13,
                       "Chakra":  "ThirdEye",
                       "Polarity":  "Yang",
                       "Discipline":  "WUSHU",
-                      "Digest":  "c2d971c357ea6967900bc310b75845ad0de002b53deb2102308260e889040f3e",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "a3f1fe3d940f8f8c982a8ab34d17903ecbd73e4e06ef05eaf4c4aae42938d385",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   },
                   {
                       "Node":  14,
                       "Chakra":  "Crown",
                       "Polarity":  "Yin",
                       "Discipline":  "QiDue",
-                      "Digest":  "81b7efc85eb73b1f1d64a1ae58af05f589439dbedb7dc0d6e8c9cd2d7f9349d1",
-                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                      "Digest":  "7a72b82b3a555654ff47ffd63f4616cbca5c9e15bc318d8e8eb076dd9693971d",
+                      "Vote":  "d5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f"
                   }
               ]
 }
