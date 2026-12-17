@@ -1,0 +1,9 @@
+{
+    "timestamp":  "2026-12-17T15:58:00Z",
+    "protocol":  "MASTER-3D-GRAVITY-BFT-14",
+    "witnessTag":  "master-3d-bft-4995929832852",
+    "quorum":  "14/14",
+    "valid":  true,
+    "winningRoot":  "0xa809c8a7461e18c1e91a77d9039124d0fcb819893662dc7da573df767238c836",
+    "seal":  "ac34ce29284c080aa297ba2fba76622fd60c6e6af72a48c48c9cfc6a0fe44ed6"
+}
