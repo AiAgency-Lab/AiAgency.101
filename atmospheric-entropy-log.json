@@ -1,0 +1,9 @@
+{
+    "timestamp_utc":  "2026-11-13T01:40:17Z",
+    "entropy_seed":  "b27ff5f40926d3781480a74f04fe21d794caf61233bc760916b690b2043777f9",
+    "sources":  [
+                    "stopwatch_jitter",
+                    "network_ping_latency",
+                    "csp_rng"
+                ]
+}

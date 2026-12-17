@@ -1,0 +1,29 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "TimestampEpoch":  "1793559265.59914",
+    "TimestampISO":  "2026-11-01T18:54:25.5991357+11:00",
+    "TotalTertiaryFiles":  18,
+    "ERC721GenesisMint":  "VERIFIED_ON_CHAIN",
+    "BitLockerAnchor":  "8761E0C6-1EB9-4E45-BBAA-4FE512E113C0",
+    "CelestialDriftEngine":  "ACTIVE",
+    "Artifacts":  [
+                      "C:\\ERC721_Genesis_Mint.json",
+                      "C:\\ETHERSCAN_SIGNED_PROOF.md",
+                      "C:\\hologram.json",
+                      "C:\\IdentityAlignmentLog.txt",
+                      "C:\\init.txt",
+                      "C:\\Install-RobDoeSystem.ps1",
+                      "C:\\Invoke-GlobalSovereignCore.ps1",
+                      "C:\\KURAMOTO_10MHZ_SYNC.json",
+                      "C:\\appverifUI.dll",
+                      "C:\\ARCHITECTURE.md",
+                      "C:\\asset_tracker.py",
+                      "C:\\BitLocker Recovery Key 8761E0C6-1EB9-4E45-BBAA-4FE512E113C0.TXT",
+                      "C:\\celestial_drift_engine.py",
+                      "C:\\chon_card_phd_engine.py",
+                      "C:\\energy-report.html",
+                      "C:\\enterprise_venture_engine.py",
+                      "C:\\ERC721_Bulk_Domains.json",
+                      "C:\\erc721_dotcom_absolute_root.json"
+                  ]
+}

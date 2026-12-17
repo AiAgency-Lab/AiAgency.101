@@ -1,0 +1,11 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "Timestamp":  "1793548107.33286",
+    "IndexEngine":  "Balanced B-Tree (O(log n) Instant Access)",
+    "DAG":  "Merkle Directed Acyclic Graph (Upstream Root Hash)",
+    "Integrity":  "100% Immutable Whakapapa Proof",
+    "UpstreamRootHash":  "0x72TANE_MANDELBROT_MERKLE_ROOT_9999_SEALED",
+    "GitCommit":  "bbd427209066dc3e4e4b4de707c716d2965842cf",
+    "GitTree":  "453632a001ff34d5eec7259a00444373afb83415",
+    "Status":  "CRYPTOGRAPHICALLY_ANCHORED_IMMUTABLE"
+}

@@ -1,0 +1,46 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "TimestampEpoch":  "1793562067.00067",
+    "TimestampISO":  "2026-11-01T19:41:07.0006658+11:00",
+    "GatewayIP":  "34.68.218.70",
+    "DnsMerkleRoot":  "b086d7f8d7c5861005f85f2003673e7e832534204f0a99459894474547bb4737",
+    "Records":  [
+                    {
+                        "Type":  "A",
+                        "Name":  "@",
+                        "Data":  "34.68.218.70",
+                        "TTL":  "5 minutes"
+                    },
+                    {
+                        "Type":  "TXT",
+                        "Name":  "_acme-challenge",
+                        "Data":  "sDvOL1_sC5le_rfcS658Llgt2jGrzxPsX_Nh5cfGdDk",
+                        "TTL":  "1 hour"
+                    },
+                    {
+                        "Type":  "TXT",
+                        "Name":  "_acme-challenge",
+                        "Data":  "yddVlI7nDhiyBWVlQrcN2RCABXe9EOq84Z-6Hm56i_Y",
+                        "TTL":  "1 hour"
+                    },
+                    {
+                        "Type":  "SOA",
+                        "Name":  "@",
+                        "Data":  "ns1.unstoppabledomains.com. ns.unstoppabledomains.com. 2026060101 900 300 604800 600",
+                        "TTL":  "10 minutes"
+                    },
+                    {
+                        "Type":  "NS",
+                        "Name":  "@",
+                        "Data":  "ns1.unstoppabledomains.com.",
+                        "TTL":  "1 hour"
+                    },
+                    {
+                        "Type":  "NS",
+                        "Name":  "@",
+                        "Data":  "ns2.unstoppabledomains.com.",
+                        "TTL":  "1 hour"
+                    }
+                ]
+}

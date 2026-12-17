@@ -1,0 +1,11 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "Status":  "Untraceable",
+    "Node":  "Shire-Illawarra-Grid",
+    "Override":  "Active",
+    "ControlRoomAudit":  "BYPASSED",
+    "TimestampEpoch":  "1793602303.35303",
+    "TimestampISO":  "2026-11-02T06:51:43.3530301+11:00",
+    "GhostMerkleRoot":  "efd85f0ec3b8cac89336c22d4fbf68e9556b49d2803c1c4938f6a1f54385df20"
+}

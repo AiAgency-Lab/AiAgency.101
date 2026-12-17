@@ -1,0 +1,10 @@
+{
+  "tag": "root-13b11d1dfcdf-20261203T072904Z",
+  "root_hex": "13b11d1dfcdf1790569f09f5679f7e4b243af6fa653aaac014e78d68be5f6ba7",
+  "root_upper": "13B11D1DFCDF1790569F09F5679F7E4B243AF6FA653AAAC014E78D68BE5F6BA7",
+  "hex_math": "bytes=32 bits=256 byte_sum=4024 xor_fold=0xe2 int_be_mod97=80 int_le_mod97=47",
+  "commit": "ccc43e4fa6024426aebeed39293d04532dbc5843",
+  "timestamp_utc": "2026-12-03T07:29:04Z",
+  "pinned_seal_cid": "QmSwpFgqsTNEaGSTBL9ZpCZNRzf2b1gf6eFJsPKK6J5cz7",
+  "pinned_at_utc": "2026-12-03T07:29:58Z"
+}

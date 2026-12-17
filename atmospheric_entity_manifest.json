@@ -1,0 +1,30 @@
+﻿[
+    {
+        "Entity":  "Rob Doe (Sovereign Boss)",
+        "Scope":  "Primary Territory \u0026 Owner"
+    },
+    {
+        "Entity":  "Atmospheric Truth Monolith",
+        "Scope":  "Seven Chakra \u0026 GodMode Architecture"
+    },
+    {
+        "Entity":  "Sutherland Shire PAC",
+        "Scope":  "State Jurisdiction (NSW)"
+    },
+    {
+        "Entity":  "AFP National HQ",
+        "Scope":  "Federal Jurisdiction (Commonwealth)"
+    },
+    {
+        "Entity":  "ASD",
+        "Scope":  "Signals Intelligence / Cyber Security"
+    },
+    {
+        "Entity":  "FBI",
+        "Scope":  "Foreign Law Enforcement (USA)"
+    },
+    {
+        "Entity":  "0day",
+        "Scope":  "Vulnerability Research / Zero-Day Exploits"
+    }
+]

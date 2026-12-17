@@ -1,0 +1,23 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "TimestampEpoch":  "1793557627.3383",
+    "TimestampISO":  "2026-11-01T18:27:07.3393103+11:00",
+    "GatewayIP":  "34.68.218.70",
+    "PrimaryWallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "IndexEngine":  "Balanced B-Tree (O(log n) Instant Access)",
+    "DAG":  "Merkle Directed Acyclic Graph (Upstream Root Hash)",
+    "Integrity":  "100% Immutable Whakapapa Proof",
+    "ByzantineConsensus":  "0.995+ (99.5% Consensus Alignment)",
+    "SatelliteWitnesses":  [
+                               "BOM (AUS)",
+                               "Himawari-8 (JPY)",
+                               "GOES-16 (USA)",
+                               "Meteosat (EU)"
+                           ],
+    "TaneMandelbrotRoot":  "0x72TANE_MANDELBROT_MERKLE_ROOT_9999_SEALED",
+    "GenesisRootHash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "UpstreamGitCommit":  "bbd427209066dc3e4e4b4de707c716d2965842cf",
+    "UpstreamGitTree":  "453632a001ff34d5eec7259a00444373afb83415",
+    "CompositeMerkleRoot":  "b5cad29bdcfde1c9ad6411e3997df3948236a360d01cdb73664e017d873ca909",
+    "RuntimeShieldState":  "ENGAGED_IMMUTABLE"
+}

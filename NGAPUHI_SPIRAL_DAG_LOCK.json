@@ -1,0 +1,13 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "TimestampEpoch":  "1793558725.63463",
+    "TimestampISO":  "2026-11-01T18:45:25.6346266+11:00",
+    "GatewayIP":  "34.68.218.70",
+    "PrimaryWallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "MathematicalEngine":  "z = z^2 + c (M2 Mandelbrot Lattice)",
+    "Tessellation":  "Ngapuhi Fish Scale Spiral",
+    "WhakapapaMerkleRoot":  "0xNGAPUHI_FISH_SCALE_MERKLE_ROOT_7200_SEALED",
+    "CompositeSpiralHash":  "4be7c9eb605278010ee05bc2d1ebe214cc5462aaf8e3af5cb9d60ed8593e1f2d",
+    "ByzantineConsensus":  "0.995+",
+    "RuntimeShieldState":  "IMMUTABLE_LOCKED"
+}

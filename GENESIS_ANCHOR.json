@@ -1,0 +1,16 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "ReleaseTag":  "v1.0.0-minted",
+    "GenesisHash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "Timestamp":  "2026-04-23T07:53:50.5144990+10:00",
+    "Consensus":  "Byzantine (K = 0.995)",
+    "Satellites":  [
+                       "BOM-AUS",
+                       "Himawari-8-JPY",
+                       "GOES-16-USA",
+                       "Meteosat-EU"
+                   ],
+    "TimestampAuth":  "Meinberg GPS-backed (RFC3161)",
+    "MerkleTreeType":  "Directed Acyclic Graph / B-Tree",
+    "Status":  "ACTIVE_IMMUTABLE"
+}

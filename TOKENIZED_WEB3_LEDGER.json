@@ -1,0 +1,208 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "Timestamp":  "1793469176.80116",
+    "TotalAssets":  25,
+    "PrimaryWallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "Assets":  [
+                   {
+                       "Domain":  "robertdoe.zil",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Zilliqa Layer-1 (ZIL)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "romanticio.com",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Web3 Decentralized Gateway (34.68.218.70)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "soakdoe.pw",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Web3 Decentralized Gateway (34.68.218.70)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "theonlyio.com",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Web3 Decentralized Gateway (34.68.218.70)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "web3io.pw",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Web3 Decentralized Gateway (34.68.218.70)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robdoe.zil",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Zilliqa Layer-1 (ZIL)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robdoe.crypto",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Polygon / Ethereum ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robdoe.nft",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Ethereum ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robdoe.x",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Polygon ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robdoe.wallet",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "EVM Multi-Chain",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robertdoe.crypto",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Polygon / Ethereum ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robertdoe.nft",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Ethereum ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robertdoe.x",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Polygon ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robertdoe.wallet",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "EVM Multi-Chain",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robertdoe.dao",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Governance DAO Node",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "romanticio.zil",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Zilliqa Layer-1 (ZIL)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "romanticio.crypto",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Polygon / Ethereum ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "romanticio.nft",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Ethereum ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "soakdoe.zil",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Zilliqa Layer-1 (ZIL)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "soakdoe.crypto",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Polygon / Ethereum ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "theonlyio.zil",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Zilliqa Layer-1 (ZIL)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "theonlyio.crypto",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Polygon / Ethereum ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "web3io.zil",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Zilliqa Layer-1 (ZIL)",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "web3io.crypto",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Polygon / Ethereum ERC-721",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   },
+                   {
+                       "Domain":  "robdoe.polygon",
+                       "AssetType":  "Tokenized ERC-721 / Web3 Domain",
+                       "Blockchain":  "Polygon PoS Network",
+                       "HoldingNode":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Gateway":  "34.68.218.70",
+                       "Status":  "MINTED_AND_ANCHORED"
+                   }
+               ]
+}

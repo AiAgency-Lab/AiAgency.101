@@ -1,0 +1,16 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "TimestampEpoch":  "1793559458.08383",
+    "TimestampISO":  "2026-11-01T18:57:38.0838293+11:00",
+    "MasterMerkleRoot":  "5b7b1b7825433d95a2d4c413eb8409927535b6ae366f0abc741a82885d3d3ea6",
+    "ByzantineConsensus":  "0.995+",
+    "SystemState":  "SOVEREIGN_MONOLITH_ABSOLUTELY_LOCKED",
+    "ComponentLayers":  [
+                            "SPIDER_WEB_C_DRIVE_INDEX.json:5a80ffcb03bb2df1fa83a7643ae21aa60e700ea4d39efc8344821a0ff967d3a4",
+                            "C_ROOT_ARTIFACT_MESH.json:7f34d85e703b9b13a40e3e58dea99cb1dc180337bd859dcc68c3ca956c008a50",
+                            "C_SECONDARY_ROOT_ARTIFACT_MESH.json:d56789a7187327b6e9a5bdcb756ad716c5075748ef1abb8c46c5b78b0b7d45a7",
+                            "C_TERTIARY_ROOT_ARTIFACT_MESH.json:6229fe3aa6511081dcceec2a4c76a15c7ed618b591ab4ed2605c33c72ac19e26",
+                            "NGAPUHI_SPIRAL_DAG_LOCK.json:48bf9e937fd2543847ab5843e4536694c92126763801fdf57fca18a745d2dc55"
+                        ]
+}

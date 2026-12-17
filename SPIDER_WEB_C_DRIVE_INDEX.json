@@ -1,0 +1,1145 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "SpiderTopology":  "Orb-Web Radial \u0026 Spiral",
+    "TraversalMode":  "Not Goin Homme",
+    "TimestampEpoch":  "1793558918.59064",
+    "TimestampISO":  "2026-11-01T18:48:38.5906434+11:00",
+    "ScannedDrive":  "C:\\",
+    "TotalTopFolders":  189,
+    "RadialNodes":  [
+                        {
+                            "Name":  " atmospheric-truth-layer",
+                            "FullPath":  "C:\\ atmospheric-truth-layer",
+                            "LastModified":  "2026-10-31T15:23:41.7718472+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  ".github",
+                            "FullPath":  "C:\\.github",
+                            "LastModified":  "2026-09-14T22:24:56.7137774+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Absorb",
+                            "FullPath":  "C:\\Absorb",
+                            "LastModified":  "2026-09-28T02:13:05.2923703+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "AI",
+                            "FullPath":  "C:\\AI",
+                            "LastModified":  "2026-10-28T13:41:23.6218514+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Ai-cypher-puzzle-fiction",
+                            "FullPath":  "C:\\Ai-cypher-puzzle-fiction",
+                            "LastModified":  "2026-08-23T02:31:41.7730603+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "AiAgency-Lab",
+                            "FullPath":  "C:\\AiAgency-Lab",
+                            "LastModified":  "2026-08-04T09:48:59.8219907+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "AiAgency.101",
+                            "FullPath":  "C:\\AiAgency.101",
+                            "LastModified":  "2026-08-04T09:49:04.6337901+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "AiFACTORi",
+                            "FullPath":  "C:\\AiFACTORi",
+                            "LastModified":  "2026-11-01T02:04:32.4758339+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "AiTenet",
+                            "FullPath":  "C:\\AiTenet",
+                            "LastModified":  "2026-10-30T10:09:45.7980359+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "app",
+                            "FullPath":  "C:\\app",
+                            "LastModified":  "2026-07-30T16:36:12.0003196+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "atmospheric-truth-layer",
+                            "FullPath":  "C:\\atmospheric-truth-layer",
+                            "LastModified":  "2026-11-01T18:45:25.6401511+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "awesomerobdoe-green-software.robdoe",
+                            "FullPath":  "C:\\awesomerobdoe-green-software.robdoe",
+                            "LastModified":  "2026-10-28T19:16:57.3696402+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Backups",
+                            "FullPath":  "C:\\Backups",
+                            "LastModified":  "2026-10-23T08:21:33.1036209+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "bitcoin-core",
+                            "FullPath":  "C:\\bitcoin-core",
+                            "LastModified":  "2026-10-18T21:40:47.2935518+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "chakaras#",
+                            "FullPath":  "C:\\chakaras#",
+                            "LastModified":  "2026-09-28T02:13:50.1895686+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra01_Root_Red_Yang_Pull",
+                            "FullPath":  "C:\\Chakra01_Root_Red_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:16:25.6037308+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra01_Root_Red_Yin_Push",
+                            "FullPath":  "C:\\Chakra01_Root_Red_Yin_Push",
+                            "LastModified":  "2026-08-21T17:16:25.6027460+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra02_Sacral_Orange_Yang_Pull",
+                            "FullPath":  "C:\\Chakra02_Sacral_Orange_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:16:25.6037308+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra02_Sacral_Orange_Yin_Push",
+                            "FullPath":  "C:\\Chakra02_Sacral_Orange_Yin_Push",
+                            "LastModified":  "2026-08-21T17:16:25.6037308+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra03_Solar_Yellow_Yang_Pull",
+                            "FullPath":  "C:\\Chakra03_Solar_Yellow_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:16:25.6056742+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra03_Solar_Yellow_Yin_Push",
+                            "FullPath":  "C:\\Chakra03_Solar_Yellow_Yin_Push",
+                            "LastModified":  "2026-08-21T17:16:25.6050636+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra04_Heart_Green_Yang_Pull",
+                            "FullPath":  "C:\\Chakra04_Heart_Green_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:16:25.6071767+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra04_Heart_Green_Yin_Push",
+                            "FullPath":  "C:\\Chakra04_Heart_Green_Yin_Push",
+                            "LastModified":  "2026-08-21T17:16:25.6066798+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra05_Throat_Blue_Yang_Pull",
+                            "FullPath":  "C:\\Chakra05_Throat_Blue_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:16:25.6088016+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra05_Throat_Blue_Yin_Push",
+                            "FullPath":  "C:\\Chakra05_Throat_Blue_Yin_Push",
+                            "LastModified":  "2026-08-21T17:16:25.6077802+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra06_ThirdEye_Indigo_Yang_Pull",
+                            "FullPath":  "C:\\Chakra06_ThirdEye_Indigo_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:16:25.6093103+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra06_ThirdEye_Indigo_Yin_Push",
+                            "FullPath":  "C:\\Chakra06_ThirdEye_Indigo_Yin_Push",
+                            "LastModified":  "2026-08-21T17:16:25.6093103+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra07_Crown_Violet_Yang_Pull",
+                            "FullPath":  "C:\\Chakra07_Crown_Violet_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:16:25.6103193+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra07_Crown_Violet_Yin_Push",
+                            "FullPath":  "C:\\Chakra07_Crown_Violet_Yin_Push",
+                            "LastModified":  "2026-08-21T17:16:25.6103193+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra10_Universal",
+                            "FullPath":  "C:\\Chakra10_Universal",
+                            "LastModified":  "2026-08-21T16:57:29.9648397+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra11_Galactic",
+                            "FullPath":  "C:\\Chakra11_Galactic",
+                            "LastModified":  "2026-08-21T16:57:29.9683945+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra12_SolarGateway",
+                            "FullPath":  "C:\\Chakra12_SolarGateway",
+                            "LastModified":  "2026-08-21T16:57:29.9744552+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra13_UniversalGateway",
+                            "FullPath":  "C:\\Chakra13_UniversalGateway",
+                            "LastModified":  "2026-08-21T16:57:29.9763085+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra14_DivineCore",
+                            "FullPath":  "C:\\Chakra14_DivineCore",
+                            "LastModified":  "2026-08-21T16:57:29.9773156+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra1_Root",
+                            "FullPath":  "C:\\Chakra1_Root",
+                            "LastModified":  "2026-08-21T16:57:29.9504748+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra2_Sacral",
+                            "FullPath":  "C:\\Chakra2_Sacral",
+                            "LastModified":  "2026-08-21T16:57:29.9518681+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra3_SolarPlexus",
+                            "FullPath":  "C:\\Chakra3_SolarPlexus",
+                            "LastModified":  "2026-08-21T16:57:29.9528728+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra4_Heart",
+                            "FullPath":  "C:\\Chakra4_Heart",
+                            "LastModified":  "2026-08-21T16:57:29.9569200+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra5_Throat",
+                            "FullPath":  "C:\\Chakra5_Throat",
+                            "LastModified":  "2026-08-21T16:57:29.9582775+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra6_ThirdEye",
+                            "FullPath":  "C:\\Chakra6_ThirdEye",
+                            "LastModified":  "2026-08-21T16:57:29.9597914+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra7_Crown",
+                            "FullPath":  "C:\\Chakra7_Crown",
+                            "LastModified":  "2026-08-21T16:57:29.9597914+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra8_SoulStar",
+                            "FullPath":  "C:\\Chakra8_SoulStar",
+                            "LastModified":  "2026-08-21T16:57:29.9623209+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra9_SpiritStar",
+                            "FullPath":  "C:\\Chakra9_SpiritStar",
+                            "LastModified":  "2026-08-21T16:57:29.9638297+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_01_Red_Root_Yin_Push",
+                            "FullPath":  "C:\\Chakra_01_Red_Root_Yin_Push",
+                            "LastModified":  "2026-10-23T08:13:00.4302898+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_02_Red_Root_Yang_Pull",
+                            "FullPath":  "C:\\Chakra_02_Red_Root_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:17:14.9823636+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_03_Orange_Sacral_Yin_Push",
+                            "FullPath":  "C:\\Chakra_03_Orange_Sacral_Yin_Push",
+                            "LastModified":  "2026-08-21T17:17:14.9839809+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_04_Orange_Sacral_Yang_Pull",
+                            "FullPath":  "C:\\Chakra_04_Orange_Sacral_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:17:14.9839809+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_05_Yellow_Solar_Yin_Push",
+                            "FullPath":  "C:\\Chakra_05_Yellow_Solar_Yin_Push",
+                            "LastModified":  "2026-08-21T17:17:14.9852099+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_06_Yellow_Solar_Yang_Pull",
+                            "FullPath":  "C:\\Chakra_06_Yellow_Solar_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:17:14.9856774+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_07_Green_Heart_Yin_Push",
+                            "FullPath":  "C:\\Chakra_07_Green_Heart_Yin_Push",
+                            "LastModified":  "2026-08-21T17:17:14.9856774+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_08_Green_Heart_Yang_Pull",
+                            "FullPath":  "C:\\Chakra_08_Green_Heart_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:17:14.9867063+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_09_Blue_Throat_Yin_Push",
+                            "FullPath":  "C:\\Chakra_09_Blue_Throat_Yin_Push",
+                            "LastModified":  "2026-08-21T17:17:14.9867063+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_10_Blue_Throat_Yang_Pull",
+                            "FullPath":  "C:\\Chakra_10_Blue_Throat_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:17:14.9867063+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_11_Indigo_ThirdEye_Yin_Push",
+                            "FullPath":  "C:\\Chakra_11_Indigo_ThirdEye_Yin_Push",
+                            "LastModified":  "2026-08-21T17:17:14.9882302+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_12_Indigo_ThirdEye_Yang_Pull",
+                            "FullPath":  "C:\\Chakra_12_Indigo_ThirdEye_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:17:14.9882302+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_13_Violet_Crown_Yin_Push",
+                            "FullPath":  "C:\\Chakra_13_Violet_Crown_Yin_Push",
+                            "LastModified":  "2026-08-21T17:17:14.9882302+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Chakra_14_Violet_Crown_Yang_Pull",
+                            "FullPath":  "C:\\Chakra_14_Violet_Crown_Yang_Pull",
+                            "LastModified":  "2026-08-21T17:17:14.9892385+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "cml-RB",
+                            "FullPath":  "C:\\cml-RB",
+                            "LastModified":  "2026-07-27T07:35:55.8998500+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "COM",
+                            "FullPath":  "C:\\COM",
+                            "LastModified":  "2026-06-25T06:20:26.8069831+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "core",
+                            "FullPath":  "C:\\core",
+                            "LastModified":  "2026-09-30T02:36:28.9741604+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "CryptoLibRob",
+                            "FullPath":  "C:\\CryptoLibRob",
+                            "LastModified":  "2026-08-01T08:27:56.2218160+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "DeepSeek-V3",
+                            "FullPath":  "C:\\DeepSeek-V3",
+                            "LastModified":  "2026-09-09T21:15:02.9063229+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "dspy-RobDoing",
+                            "FullPath":  "C:\\dspy-RobDoing",
+                            "LastModified":  "2026-09-04T16:30:03.2412980+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "DualNode_Pattern_Safety_System",
+                            "FullPath":  "C:\\DualNode_Pattern_Safety_System",
+                            "LastModified":  "2026-11-01T16:42:09.1009513+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "E14",
+                            "FullPath":  "C:\\E14",
+                            "LastModified":  "2026-07-30T16:36:12.0023169+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "E14-MESH",
+                            "FullPath":  "C:\\E14-MESH",
+                            "LastModified":  "2026-09-02T09:35:13.9639497+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "ENGINE14",
+                            "FullPath":  "C:\\ENGINE14",
+                            "LastModified":  "2026-10-20T16:58:39.5499534+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "ENGINE2",
+                            "FullPath":  "C:\\ENGINE2",
+                            "LastModified":  "2026-09-16T10:46:42.1418400+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "EngineEnforcer",
+                            "FullPath":  "C:\\EngineEnforcer",
+                            "LastModified":  "2026-10-01T13:12:47.8063070+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "erc721-infra",
+                            "FullPath":  "C:\\erc721-infra",
+                            "LastModified":  "2026-11-01T01:59:27.2989352+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "ErgometerRobDoe",
+                            "FullPath":  "C:\\ErgometerRobDoe",
+                            "LastModified":  "2026-09-28T02:39:08.8068816+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "esphelp",
+                            "FullPath":  "C:\\esphelp",
+                            "LastModified":  "2026-07-23T06:29:49.2722263+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Ethereum_Brethren_Court",
+                            "FullPath":  "C:\\Ethereum_Brethren_Court",
+                            "LastModified":  "2026-10-22T15:53:03.9575763+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "EVMEngine",
+                            "FullPath":  "C:\\EVMEngine",
+                            "LastModified":  "2026-10-19T20:08:19.6498400+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "GenesisMint",
+                            "FullPath":  "C:\\GenesisMint",
+                            "LastModified":  "2026-10-18T21:33:50.9843891+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "gh-clones",
+                            "FullPath":  "C:\\gh-clones",
+                            "LastModified":  "2026-09-21T23:02:49.6055103+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "gh-stomp",
+                            "FullPath":  "C:\\gh-stomp",
+                            "LastModified":  "2026-10-23T13:38:51.7783325+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "ghostesp-cyd-case",
+                            "FullPath":  "C:\\ghostesp-cyd-case",
+                            "LastModified":  "2026-08-29T07:10:56.8595052+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "GhostNet_Daemon",
+                            "FullPath":  "C:\\GhostNet_Daemon",
+                            "LastModified":  "2026-10-30T01:32:00.3707233+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "gh_top72_merkle",
+                            "FullPath":  "C:\\gh_top72_merkle",
+                            "LastModified":  "2026-10-23T13:39:14.1312383+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "GitHub",
+                            "FullPath":  "C:\\GitHub",
+                            "LastModified":  "2026-07-31T14:12:51.2895597+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "gods-eye-viewftKILLEDIT",
+                            "FullPath":  "C:\\gods-eye-viewftKILLEDIT",
+                            "LastModified":  "2026-09-29T13:03:26.5421999+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "gods-eye-viewftRobdoe",
+                            "FullPath":  "C:\\gods-eye-viewftRobdoe",
+                            "LastModified":  "2026-09-12T01:56:32.1769185+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "hived",
+                            "FullPath":  "C:\\hived",
+                            "LastModified":  "2026-09-23T21:49:06.5638884+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Hyper-V",
+                            "FullPath":  "C:\\Hyper-V",
+                            "LastModified":  "2026-08-15T02:44:27.9738595+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "HyperV",
+                            "FullPath":  "C:\\HyperV",
+                            "LastModified":  "2026-10-18T12:11:31.0061659+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "HYPEV",
+                            "FullPath":  "C:\\HYPEV",
+                            "LastModified":  "2026-07-19T06:55:32.3583866+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "inetpub",
+                            "FullPath":  "C:\\inetpub",
+                            "LastModified":  "2026-05-21T03:20:49.4508475+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Intel",
+                            "FullPath":  "C:\\Intel",
+                            "LastModified":  "2026-10-30T00:29:04.9976443+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "iTunesFix",
+                            "FullPath":  "C:\\iTunesFix",
+                            "LastModified":  "2026-07-27T10:24:16.5265978+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "kubernetes",
+                            "FullPath":  "C:\\kubernetes",
+                            "LastModified":  "2026-09-28T02:42:28.4362224+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "kuramoto",
+                            "FullPath":  "C:\\kuramoto",
+                            "LastModified":  "2026-09-16T10:46:47.1239969+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "KuramotoHive",
+                            "FullPath":  "C:\\KuramotoHive",
+                            "LastModified":  "2026-08-22T08:30:21.6455434+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "LadbotOneLad_External-Base-Case-Necessity-Recursive-Universe-Proven-by-Recursion-Theory-and-Godel-robdoe",
+                            "FullPath":  "C:\\LadbotOneLad_External-Base-Case-Necessity-Recursive-Universe-Proven-by-Recursion-Theory-and-Godel-robdoe",
+                            "LastModified":  "2026-11-01T16:47:10.0606732+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "LadbotOneLad_hive",
+                            "FullPath":  "C:\\LadbotOneLad_hive",
+                            "LastModified":  "2026-09-09T21:17:37.2213981+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Lattice_Alpha_Visible",
+                            "FullPath":  "C:\\Lattice_Alpha_Visible",
+                            "LastModified":  "2026-08-27T12:53:55.6335618+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Lattice_Beta_Internal",
+                            "FullPath":  "C:\\Lattice_Beta_Internal",
+                            "LastModified":  "2026-08-11T03:18:27.5811651+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Lattice_Gamma_Telemetry",
+                            "FullPath":  "C:\\Lattice_Gamma_Telemetry",
+                            "LastModified":  "2026-08-11T03:18:27.5817108+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Lattice_Omega_System",
+                            "FullPath":  "C:\\Lattice_Omega_System",
+                            "LastModified":  "2026-10-23T13:32:56.8155237+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Licences",
+                            "FullPath":  "C:\\Licences",
+                            "LastModified":  "2026-10-18T17:05:25.4532083+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Licences-main",
+                            "FullPath":  "C:\\Licences-main",
+                            "LastModified":  "2026-09-30T14:33:57.9535321+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "likec4Robdoe",
+                            "FullPath":  "C:\\likec4Robdoe",
+                            "LastModified":  "2026-08-03T10:43:02.8377977+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "logs",
+                            "FullPath":  "C:\\logs",
+                            "LastModified":  "2026-09-03T02:08:44.9257793+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "manifests",
+                            "FullPath":  "C:\\manifests",
+                            "LastModified":  "2026-10-29T00:00:28.9204837+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "ManimPangoRobDoe",
+                            "FullPath":  "C:\\ManimPangoRobDoe",
+                            "LastModified":  "2026-07-24T01:23:07.2778930+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "mermaid",
+                            "FullPath":  "C:\\mermaid",
+                            "LastModified":  "2026-09-28T02:00:54.4918487+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "mesh",
+                            "FullPath":  "C:\\mesh",
+                            "LastModified":  "2026-07-30T16:36:12.0068588+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "mesh-repo-1",
+                            "FullPath":  "C:\\mesh-repo-1",
+                            "LastModified":  "2026-09-16T23:40:54.2555188+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "mesh_backup_20260531_081144",
+                            "FullPath":  "C:\\mesh_backup_20260531_081144",
+                            "LastModified":  "2026-07-30T16:36:12.0144894+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "mesh_backup_20260531_081405",
+                            "FullPath":  "C:\\mesh_backup_20260531_081405",
+                            "LastModified":  "2026-07-30T16:36:12.0087997+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Monolith",
+                            "FullPath":  "C:\\Monolith",
+                            "LastModified":  "2026-09-28T03:34:39.9723253+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Monoutation",
+                            "FullPath":  "C:\\Monoutation",
+                            "LastModified":  "2026-07-24T05:26:39.3666771+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "msys64",
+                            "FullPath":  "C:\\msys64",
+                            "LastModified":  "2026-08-10T20:22:34.4677256+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "NASA",
+                            "FullPath":  "C:\\NASA",
+                            "LastModified":  "2026-09-04T16:24:07.7408604+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "NFC",
+                            "FullPath":  "C:\\NFC",
+                            "LastModified":  "2026-09-08T19:25:07.5835118+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "open-meteo",
+                            "FullPath":  "C:\\open-meteo",
+                            "LastModified":  "2026-09-28T02:01:03.1046289+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "openclaws-RobDoing",
+                            "FullPath":  "C:\\openclaws-RobDoing",
+                            "LastModified":  "2026-09-28T03:35:10.0716448+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "openfoodnetwork",
+                            "FullPath":  "C:\\openfoodnetwork",
+                            "LastModified":  "2026-07-30T16:36:11.9774330+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "opennem",
+                            "FullPath":  "C:\\opennem",
+                            "LastModified":  "2026-08-03T10:43:03.0829968+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "ops",
+                            "FullPath":  "C:\\ops",
+                            "LastModified":  "2026-09-29T18:29:37.7604947+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "output",
+                            "FullPath":  "C:\\output",
+                            "LastModified":  "2026-10-28T23:45:48.9412118+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "pailler",
+                            "FullPath":  "C:\\pailler",
+                            "LastModified":  "2026-08-01T07:47:44.7779142+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "path",
+                            "FullPath":  "C:\\path",
+                            "LastModified":  "2026-07-30T16:36:12.0175011+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "perflink",
+                            "FullPath":  "C:\\perflink",
+                            "LastModified":  "2026-10-12T01:49:22.3304056+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "PerfLogs",
+                            "FullPath":  "C:\\PerfLogs",
+                            "LastModified":  "2026-07-30T16:36:12.0230373+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "PowerShell-Fkn-RobDoing",
+                            "FullPath":  "C:\\PowerShell-Fkn-RobDoing",
+                            "LastModified":  "2026-10-31T01:21:35.4982155+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "PowerShellLogs",
+                            "FullPath":  "C:\\PowerShellLogs",
+                            "LastModified":  "2026-09-28T03:42:34.6227505+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Program Files",
+                            "FullPath":  "C:\\Program Files",
+                            "LastModified":  "2026-09-11T13:48:14.1281610+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Program Files (x86)",
+                            "FullPath":  "C:\\Program Files (x86)",
+                            "LastModified":  "2026-10-07T18:54:13.3477391+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "ProxSpace",
+                            "FullPath":  "C:\\ProxSpace",
+                            "LastModified":  "2026-07-23T01:08:16.3841032+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Python314",
+                            "FullPath":  "C:\\Python314",
+                            "LastModified":  "2026-09-08T05:34:36.9828080+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "RD-ORBIS",
+                            "FullPath":  "C:\\RD-ORBIS",
+                            "LastModified":  "2026-09-28T03:42:36.7623334+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "RD.ai",
+                            "FullPath":  "C:\\RD.ai",
+                            "LastModified":  "2026-09-28T03:42:44.0594060+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "regina",
+                            "FullPath":  "C:\\regina",
+                            "LastModified":  "2026-08-05T10:11:28.5131680+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "REGISTERY_AiAgency101_robdoe_global",
+                            "FullPath":  "C:\\REGISTERY_AiAgency101_robdoe_global",
+                            "LastModified":  "2026-08-27T12:53:55.2295073+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "repo",
+                            "FullPath":  "C:\\repo",
+                            "LastModified":  "2026-09-14T17:31:35.0297823+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "RobclawD",
+                            "FullPath":  "C:\\RobclawD",
+                            "LastModified":  "2026-10-31T12:53:06.8557770+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "robdocs",
+                            "FullPath":  "C:\\robdocs",
+                            "LastModified":  "2026-08-19T16:22:11.2198056+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "RobDoe",
+                            "FullPath":  "C:\\RobDoe",
+                            "LastModified":  "2026-10-23T08:29:35.1486051+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "RobDoe-Merkle-Core",
+                            "FullPath":  "C:\\RobDoe-Merkle-Core",
+                            "LastModified":  "2026-09-16T23:31:11.1679371+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "robdoe.com",
+                            "FullPath":  "C:\\robdoe.com",
+                            "LastModified":  "2026-09-07T01:32:30.2876358+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Robdoe.com-LESSSGO",
+                            "FullPath":  "C:\\Robdoe.com-LESSSGO",
+                            "LastModified":  "2026-09-07T01:32:31.3997607+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Robdoe.com-liteweight-BBY",
+                            "FullPath":  "C:\\Robdoe.com-liteweight-BBY",
+                            "LastModified":  "2026-09-07T01:32:30.9472056+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Robdoe.com-qld-gov-au-ckanext-data-qld",
+                            "FullPath":  "C:\\Robdoe.com-qld-gov-au-ckanext-data-qld",
+                            "LastModified":  "2026-09-07T18:20:04.4269678+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "robdoe.com-v2-lander",
+                            "FullPath":  "C:\\robdoe.com-v2-lander",
+                            "LastModified":  "2026-09-30T05:28:09.7378488+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "robdoeAi",
+                            "FullPath":  "C:\\robdoeAi",
+                            "LastModified":  "2026-10-16T16:30:16.9664202+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "RobdoeDeepSeekN-V3",
+                            "FullPath":  "C:\\RobdoeDeepSeekN-V3",
+                            "LastModified":  "2026-10-23T18:30:25.3568565+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Robdoerootauthority",
+                            "FullPath":  "C:\\Robdoerootauthority",
+                            "LastModified":  "2026-10-29T06:50:10.5050136+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "robdoeSubsystem",
+                            "FullPath":  "C:\\robdoeSubsystem",
+                            "LastModified":  "2026-10-23T18:26:46.5584591+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "robdoe_telemetry",
+                            "FullPath":  "C:\\robdoe_telemetry",
+                            "LastModified":  "2026-10-19T02:27:10.8259011+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "RobustDomain-Robdoe.com",
+                            "FullPath":  "C:\\RobustDomain-Robdoe.com",
+                            "LastModified":  "2026-08-22T07:05:52.0701506+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "ROOT-ENTITY-COCKPIT",
+                            "FullPath":  "C:\\ROOT-ENTITY-COCKPIT",
+                            "LastModified":  "2026-09-09T21:16:04.8907680+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "root-state-engine",
+                            "FullPath":  "C:\\root-state-engine",
+                            "LastModified":  "2026-09-08T15:03:26.2153780+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "satoshi-nakamoto",
+                            "FullPath":  "C:\\satoshi-nakamoto",
+                            "LastModified":  "2026-10-18T21:40:48.4715201+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "satoshint0",
+                            "FullPath":  "C:\\satoshint0",
+                            "LastModified":  "2026-10-18T21:42:28.2453582+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "ScalarOps",
+                            "FullPath":  "C:\\ScalarOps",
+                            "LastModified":  "2026-06-08T08:52:52.6523097+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "scripts",
+                            "FullPath":  "C:\\scripts",
+                            "LastModified":  "2026-09-11T13:14:01.9639970+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "SecLogs",
+                            "FullPath":  "C:\\SecLogs",
+                            "LastModified":  "2026-10-31T12:33:45.3253196+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Selenium",
+                            "FullPath":  "C:\\Selenium",
+                            "LastModified":  "2026-08-15T05:51:19.5105556+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Sovereign",
+                            "FullPath":  "C:\\Sovereign",
+                            "LastModified":  "2026-08-03T20:03:58.9550048+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "SovereignData",
+                            "FullPath":  "C:\\SovereignData",
+                            "LastModified":  "2026-07-22T15:16:11.6788198+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Sovereign_Backups",
+                            "FullPath":  "C:\\Sovereign_Backups",
+                            "LastModified":  "2026-10-16T06:36:15.3378265+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "SPACE",
+                            "FullPath":  "C:\\SPACE",
+                            "LastModified":  "2026-09-17T01:16:31.6377470+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "spaceRobDswarm",
+                            "FullPath":  "C:\\spaceRobDswarm",
+                            "LastModified":  "2026-09-15T02:26:57.8893351+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "splashthat",
+                            "FullPath":  "C:\\splashthat",
+                            "LastModified":  "2026-09-30T02:11:46.7439970+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "SymPyTeNeT",
+                            "FullPath":  "C:\\SymPyTeNeT",
+                            "LastModified":  "2026-09-08T06:16:39.6050144+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "T800-AiGC",
+                            "FullPath":  "C:\\T800-AiGC",
+                            "LastModified":  "2026-06-26T05:42:29.1513661+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Target",
+                            "FullPath":  "C:\\Target",
+                            "LastModified":  "2026-09-04T14:38:04.3435095+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Telegram Desktop",
+                            "FullPath":  "C:\\Telegram Desktop",
+                            "LastModified":  "2026-10-16T20:14:01.3931025+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "temp",
+                            "FullPath":  "C:\\temp",
+                            "LastModified":  "2026-09-04T01:15:33.2664572+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Tenorshare",
+                            "FullPath":  "C:\\Tenorshare",
+                            "LastModified":  "2026-07-08T07:50:13.1881864+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "The-Ai-Whispher",
+                            "FullPath":  "C:\\The-Ai-Whispher",
+                            "LastModified":  "2026-09-01T08:34:05.3130411+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "The_Recursive_Architect",
+                            "FullPath":  "C:\\The_Recursive_Architect",
+                            "LastModified":  "2026-08-04T03:24:04.9323218+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Time",
+                            "FullPath":  "C:\\Time",
+                            "LastModified":  "2026-09-16T10:46:43.3745650+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "tmp",
+                            "FullPath":  "C:\\tmp",
+                            "LastModified":  "2026-08-04T03:28:19.2216064+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Tools",
+                            "FullPath":  "C:\\Tools",
+                            "LastModified":  "2026-06-11T23:44:27.9715511+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Tron-grid",
+                            "FullPath":  "C:\\Tron-grid",
+                            "LastModified":  "2026-08-28T03:57:23.2654361+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Users",
+                            "FullPath":  "C:\\Users",
+                            "LastModified":  "2026-05-26T05:04:50.9921404+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "WeatherCHANNEL",
+                            "FullPath":  "C:\\WeatherCHANNEL",
+                            "LastModified":  "2026-08-25T11:42:04.8215674+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "Windows",
+                            "FullPath":  "C:\\Windows",
+                            "LastModified":  "2026-10-24T14:08:39.5753705+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "witness-generation-1",
+                            "FullPath":  "C:\\witness-generation-1",
+                            "LastModified":  "2026-10-18T21:42:29.3505887+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "witness-generation-2",
+                            "FullPath":  "C:\\witness-generation-2",
+                            "LastModified":  "2026-10-18T21:42:29.8208907+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "zsh-copilot",
+                            "FullPath":  "C:\\zsh-copilot",
+                            "LastModified":  "2026-10-16T04:12:09.1933402+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "zsh-Robllama",
+                            "FullPath":  "C:\\zsh-Robllama",
+                            "LastModified":  "2026-09-18T04:24:06.8672863+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "zsh-Robllama-",
+                            "FullPath":  "C:\\zsh-Robllama-",
+                            "LastModified":  "2026-08-30T16:39:36.2625728+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "zsh-Robllama-copilot-ai",
+                            "FullPath":  "C:\\zsh-Robllama-copilot-ai",
+                            "LastModified":  "2026-10-26T11:59:17.7830614+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "~E14",
+                            "FullPath":  "C:\\~E14",
+                            "LastModified":  "2026-09-03T03:01:08.7092997+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "~E14-",
+                            "FullPath":  "C:\\~E14-",
+                            "LastModified":  "2026-10-13T14:07:07.8580010+11:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        },
+                        {
+                            "Name":  "~E14-MESH",
+                            "FullPath":  "C:\\~E14-MESH",
+                            "LastModified":  "2026-08-27T12:53:55.6010547+10:00",
+                            "State":  "CAPTURED_IN_WEB"
+                        }
+                    ]
+}

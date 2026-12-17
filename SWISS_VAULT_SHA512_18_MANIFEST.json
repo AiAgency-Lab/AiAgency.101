@@ -1,0 +1,25 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "TimestampEpoch":  "1793612425.35093",
+    "TimestampISO":  "2026-11-02T09:40:25.3574688+11:00",
+    "VaultSecurityLevel":  "SWISS_BULLION_TIER",
+    "HashingAlgorithm":  "SHA-512 Truncated (.18 bytes / 36 hex)",
+    "MasterVaultRoot":  "2df39710fa19b1ded0037f22ae8971f646e8",
+    "ByzantineConsensus":  "0.995+",
+    "EnforcedACL":  "Restricted-User-And-SYSTEM-Only",
+    "VaultNodes":  [
+                       "SPIDER_WEB_C_DRIVE_INDEX.json:5aa383074a37209d5002232d03b49506ea40",
+                       "C_ROOT_ARTIFACT_MESH.json:8faf1526c287236ea843fc955bf239df15e6",
+                       "C_SECONDARY_ROOT_ARTIFACT_MESH.json:4cffe11a42c88fe4090448a3dbe77ed2d37b",
+                       "C_TERTIARY_ROOT_ARTIFACT_MESH.json:99b337f8ccbccd06d9b099368a96db0fa4a1",
+                       "NGAPUHI_SPIRAL_DAG_LOCK.json:61d0c5f470c76c8850fc0fd39190eef54019",
+                       "MASTER_SOVEREIGN_MONOLITH_PROOF.json:bd7f3164fdaa7baf6c22b5d73a5dd34190c3",
+                       "C_DRIVE_ABSOLUTE_SOVEREIGN_ANCHOR.json:15f81e440cd26d33f1327a5affd244d58ed1",
+                       "DNS_SOVEREIGN_ZONE_MANIFEST.json:5c0b0352e0eda37de5e854a7e8cbf46b7648",
+                       "SUPREME_ATMOSPHERIC_TRUTH_GENESIS.json:cd45285ec2ddfafa59f998279638ff90480f",
+                       "ENHANCED_RADIATION_SPECTRUM_TELEMETRY.json:343d1c67bb4bc045f9ed9ef119014de340ae",
+                       "ILLAWARRA_SHAREHOLDER_LEDGER.json:5e20695f0a56a59ca8f3f92bb14dc7cb078e",
+                       "GHOST_PROFILE_SHIRE_ILLARWARRA.json:2433b752c5e4cbf8a5bd3f13e80c782c0a8c"
+                   ]
+}

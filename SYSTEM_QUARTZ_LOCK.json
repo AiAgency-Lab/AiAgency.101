@@ -1,0 +1,14 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "Timestamp":  "1793550394.34914",
+    "QuartzResonator":  "20-Delta G-Force Crystal (0.02MHz Ultra-Low Hum)",
+    "Frequency":  "0.02MHz",
+    "GForceDelta":  "20-Delta",
+    "IndexEngine":  "Balanced B-Tree (O(log n) Instant Access)",
+    "DAG":  "Merkle Directed Acyclic Graph (Upstream Root Hash)",
+    "Integrity":  "100% Immutable Whakapapa Proof + Piezo Shock-Mount",
+    "UpstreamRootHash":  "0x72TANE_QUARTZ_20DELTA_002MHZ_ROOT_SEALED",
+    "GitCommit":  "bbd427209066dc3e4e4b4de707c716d2965842cf",
+    "GitTree":  "453632a001ff34d5eec7259a00444373afb83415",
+    "Status":  "QUARTZ_PIEZOELECTRIC_ANCHORED_IMMUTABLE"
+}

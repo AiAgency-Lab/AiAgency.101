@@ -1,0 +1,30 @@
+{
+  "Operator": "RobDoe",
+  "Authority": "Sovereign-Operator",
+  "Namespace": "RobDoe.com",
+  "Chain": "Ethereum-Compatible",
+  "Version": "1.0.0",
+  "Rights": {
+    "Identity": "Operator-Owned",
+    "Brand": "Exclusive-License",
+    "Execution": "Independent-Path",
+    "Revenue": "100%-Operator",
+    "Assets": "Operator-Owned",
+    "Data": "Operator-Controlled",
+    "Territory": "Defined-By-Operator",
+    "Governance": "Operator-Sovereign",
+    "AIOverride": false
+  },
+  "Guarantees": {
+    "Disclosure": true,
+    "CoolingOff": "14-Days",
+    "Support": "As-Agreed",
+    "Transparency": true,
+    "FairDealing": true
+  },
+  "Enforcement": {
+    "Jurisdiction": "AU-Franchising-Code",
+    "ChainProof": true,
+    "UnfairTermsProtection": true
+  }
+}

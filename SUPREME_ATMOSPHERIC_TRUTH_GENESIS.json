@@ -1,0 +1,19 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "TimestampEpoch":  "1793581775.16804",
+    "TimestampISO":  "2026-11-02T01:09:35.1680400+11:00",
+    "SupremeGenesisRoot":  "38859e249078d6d0d228a746a16faf35400dda06392232f00eb1c26da7a4e306",
+    "ByzantineConsensus":  "0.995+",
+    "SystemState":  "SUPREME_ATMOSPHERIC_TRUTH_GENESIS_SEALED",
+    "IngestedComponents":  [
+                               "SPIDER_WEB_C_DRIVE_INDEX.json:5a80ffcb03bb2df1fa83a7643ae21aa60e700ea4d39efc8344821a0ff967d3a4",
+                               "C_ROOT_ARTIFACT_MESH.json:7f34d85e703b9b13a40e3e58dea99cb1dc180337bd859dcc68c3ca956c008a50",
+                               "C_SECONDARY_ROOT_ARTIFACT_MESH.json:d56789a7187327b6e9a5bdcb756ad716c5075748ef1abb8c46c5b78b0b7d45a7",
+                               "C_TERTIARY_ROOT_ARTIFACT_MESH.json:6229fe3aa6511081dcceec2a4c76a15c7ed618b591ab4ed2605c33c72ac19e26",
+                               "NGAPUHI_SPIRAL_DAG_LOCK.json:48bf9e937fd2543847ab5843e4536694c92126763801fdf57fca18a745d2dc55",
+                               "MASTER_SOVEREIGN_MONOLITH_PROOF.json:ad5896a605de0da5b615d4d90565e23e6186ce38dbf386fce71aab0a4f2fe08c",
+                               "C_DRIVE_ABSOLUTE_SOVEREIGN_ANCHOR.json:f94074fb7bbbde2fa4fd9b3ddf7a1fce9dbfce3e07d11356d267629907ecf2d0",
+                               "DNS_SOVEREIGN_ZONE_MANIFEST.json:363106a83072bcb90b7ad7fcc12a85db015f038d116eb0f81fc29a331b2fb78f"
+                           ]
+}

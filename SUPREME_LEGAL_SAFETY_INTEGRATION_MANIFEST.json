@@ -1,0 +1,16 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "TimestampEpoch":  "1793623814.71409",
+    "TimestampISO":  "2026-11-02T12:50:24.6062588+11:00",
+    "IntegrationScope":  "EULA.md + Section 146 Certificate + DualNode Pattern Safety System",
+    "HashingAlgorithm":  "SHA-512 Truncated (.18 bytes / 36 hex)",
+    "SupremeLegalRoot":  "a8c4c7b71b65d02bf6c4ac43574c16163fff",
+    "ByzantineConsensus":  "0.995+",
+    "Status":  "IMMUTABLY_STACKED_AND_BOUND",
+    "IntegratedArtifacts":  [
+                                "EULA.md:a6f24a8ab3a5d855b2a00f4446be58ff1748",
+                                "SECTION_146_EVIDENCE_CERTIFICATE.txt:93b117bd8eddb61822235cf7e7373baa37a1",
+                                "DualNode_Pattern_Safety_System:9091b7459f6df08df89fc1dbb342e702e437"
+                            ]
+}

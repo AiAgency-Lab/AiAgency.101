@@ -1,0 +1,45 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "TimestampEpoch":  "1793623637.09935",
+    "TimestampISO":  "2026-11-02T12:47:17.1321346+11:00",
+    "ExternalWitness":  "royal.uk",
+    "RegulatoryAnchor":  "UK-HMRC",
+    "Architecture":  "B-Tree + Merkle DAG Royal Genesis Mint",
+    "HashingAlgorithm":  "SHA-512 Truncated (.18 bytes / 36 hex)",
+    "RoyalGenesisRoot":  "36d3e0f7e6749ea69ff38e88ab6fe9ca7413",
+    "ByzantineConsensus":  "0.995+",
+    "LegalBulletproof":  "Creator-Bound / Totally Locked",
+    "BTreeIndexNodes":  [
+                            {
+                                "Index":  0,
+                                "NodeID":  "BTREE_ROOT_GENESIS",
+                                "Pointer":  "C:\\atmospheric-truth-layer",
+                                "Status":  "INDEXED"
+                            },
+                            {
+                                "Index":  1,
+                                "NodeID":  "DAG_BRANCH_SWISS_VAULT",
+                                "Pointer":  "SWISS_VAULT_SHA512_18_MANIFEST.json",
+                                "Status":  "ANCHORED"
+                            },
+                            {
+                                "Index":  2,
+                                "NodeID":  "DAG_BRANCH_SHAREHOLDERS",
+                                "Pointer":  "ILLAWARRA_SHAREHOLDER_LEDGER.json",
+                                "Status":  "SECURED"
+                            },
+                            {
+                                "Index":  3,
+                                "NodeID":  "DAG_BRANCH_RADIATION",
+                                "Pointer":  "ENHANCED_RADIATION_SPECTRUM_TELEMETRY.json",
+                                "Status":  "EMITTING"
+                            },
+                            {
+                                "Index":  4,
+                                "NodeID":  "DAG_BRANCH_DNS_ACME",
+                                "Pointer":  "DNS_SOVEREIGN_ZONE_MANIFEST.json",
+                                "Status":  "VERIFIED"
+                            }
+                        ]
+}

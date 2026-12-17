@@ -1,0 +1,13 @@
+{
+  "seal_type": "80-year-durability-cycle",
+  "cycle_years": 80,
+  "start_utc": "2026-12-03T07:47:56Z",
+  "horizon_utc": "2106-12-03T07:47:56Z",
+  "cycle_days_approx": 29219,
+  "cycle_seconds_approx": 2524521600,
+  "anchored_commit": "e27bcfc5d1e47a7787fc67418710b51239f7c207",
+  "recorded_at_utc": "2026-12-03T07:47:56Z",
+  "verification_note": "Local Git history + SHA-256 sidecars + Kubo IPFS pinning",
+  "seal_sha256": "c934679978119d577d5d5b31b2733bf526fe2c834b84bdd7235257805569e14c",
+  "ipfs_pin_cid": "QmeR4a44yTaRM1enqexD7vFvq6daWTvYDYn76E8KMunBPC"
+}

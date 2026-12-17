@@ -1,0 +1,10 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "TimestampEpoch":  "1793560070.44357",
+    "TimestampISO":  "2026-11-01T19:07:50.4435657+11:00",
+    "ScannedDrive":  "C:\\",
+    "CDriveMerkleRoot":  "5fd7766e2f44b5ef2b8fe7bfd31e221edb29850549be35375389731fa2fbd6da",
+    "TotalRootItems":  284,
+    "StateVerification":  "ABSOLUTELY_LOCKED_AND_HASHED"
+}

@@ -1,0 +1,83 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "TimestampEpoch":  "1793600188.23901",
+    "TimestampISO":  "2026-11-02T06:16:28.2390056+11:00",
+    "LedgerMerkleRoot":  "edf361e7f9f61bea6f34b91d2ae9511423773be833643e45867c09329dafe791",
+    "TotalOwners":  12,
+    "EquityStatus":  "ABSOLUTELY_LOCKED_IN",
+    "Shareholders":  [
+                         {
+                             "Name":  "Hassan Bazzi",
+                             "Role":  "Sovereign Operator",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "Cruz Briggs",
+                             "Role":  "Sovereign Operator",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "James Laird Brittion",
+                             "Role":  "Ledger Architect",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "Jason Slade",
+                             "Role":  "Cryptographic Guardian",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "Blake Honi Kakura",
+                             "Role":  "Perimeter Enforcer",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "Luke Wainwright",
+                             "Role":  "Sovereign Operator",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "Micheal Adam Deering",
+                             "Role":  "Consensus Validator",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "Mitchell Perry",
+                             "Role":  "Sovereign Operator",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "T N",
+                             "Role":  "Core Lattice Node",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "Jarrod Wiki",
+                             "Role":  "Sovereign Operator",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "Nobby Rapata",
+                             "Role":  "Regional Anchor",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         },
+                         {
+                             "Name":  "Eric Hadfield",
+                             "Role":  "Genesis Ledger Node",
+                             "Stake":  "Equitable Share",
+                             "Status":  "LOCKED_IN"
+                         }
+                     ]
+}

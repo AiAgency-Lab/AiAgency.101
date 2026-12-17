@@ -1,0 +1,40 @@
+{
+    "Entity":  "robdoe.Inc PTY TLD",
+    "DoctrineCode":  "2600",
+    "TimestampEpoch":  "1793589053.33356",
+    "TimestampISO":  "2026-11-02T03:10:53.3496403+11:00",
+    "KuramotoSyncHz":  "10 MHz",
+    "RadiationMerkleRoot":  "71c6955ce4c0235150c967b4b069e395a5cab05cad7e42939ed77ad538404dce",
+    "ByzantineConsensus":  "0.995+",
+    "SystemState":  "ENHANCED_RADIATION_SPECTRUM_EMITTING",
+    "Bands":  [
+                  {
+                      "Band":  "Alpha-Scalar",
+                      "FrequencyMHz":  10,
+                      "PhaseDelta":  "0.0001rad",
+                      "Amplitude":  "100%",
+                      "Status":  "RESONANT"
+                  },
+                  {
+                      "Band":  "Atmospheric-Truth",
+                      "FrequencyMHz":  16.18,
+                      "PhaseDelta":  "0.0002rad",
+                      "Amplitude":  "99.95%",
+                      "Status":  "HARMONIZED"
+                  },
+                  {
+                      "Band":  "Collatz-Entropy",
+                      "FrequencyMHz":  30,
+                      "PhaseDelta":  "0.0000rad",
+                      "Amplitude":  "100%",
+                      "Status":  "LOCKED"
+                  },
+                  {
+                      "Band":  "Whakapapa-Scalar",
+                      "FrequencyMHz":  27.18,
+                      "PhaseDelta":  "0.0003rad",
+                      "Amplitude":  "100%",
+                      "Status":  "GENEALOGICALLY_ALIGNED"
+                  }
+              ]
+}
