@@ -1,0 +1,116 @@
+{
+    "Protocol":  "BFT-E14-PHASE-72",
+    "PhaseSec":  485020.300707,
+    "HardwareTicks":  4850203007074,
+    "Anchor":  "aiagency101.pty",
+    "Target":  "aiagency101.xyo",
+    "AutoMintDns":  true,
+    "Valid":  true,
+    "Quorum":  "14/14 (req 10)",
+    "Root":  "0xe12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10",
+    "RpcStatus":  "ONLINE(0x7a69)",
+    "SolPath":  "C:\\RobclawD\\foundry-domain-mint\\src\\SovereignDomainBftMinter.sol",
+    "Wallets":  [
+                    {
+                        "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "ResolvesTo":  "aiagency101.xyo",
+                        "AnvilTx":  "0xa1455ed79a989265e21a367015732bac4819a1fa634e4fa0dc7de44c06ba781a"
+                    },
+                    {
+                        "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                        "ResolvesTo":  "aiagency101.xyo",
+                        "AnvilTx":  "0xad1619b42e9a7eddb056cacb8c1033f50998f0dba20249c0f1b78558af9ccd57"
+                    },
+                    {
+                        "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                        "ResolvesTo":  "aiagency101.xyo",
+                        "AnvilTx":  "0xc67ad48f0a930dcd4dc2e33bd8db8ca2b447237ad13b564a904e218521f94b60"
+                    }
+                ],
+    "Nodes":  [
+                  {
+                      "Node":  1,
+                      "Chakra":  "Root",
+                      "Digest":  "223eda985ee5c09698c9b6a4182cb25e8422df6bba83fc7eb6ddafbe839d4380",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  2,
+                      "Chakra":  "Sacral",
+                      "Digest":  "c59fc14a9debaf063cc1d50ae420652e6044417d8b403f567e1fec512972444f",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  3,
+                      "Chakra":  "SolarPlexus",
+                      "Digest":  "c867a64a553bcd7b09464867ad5be6dd3fad786cb84f35f70fbdec5330bac9ac",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  4,
+                      "Chakra":  "Heart",
+                      "Digest":  "26909ba27fb9bcb8a80107a36ac21984c6eafafa579386ff8d8ee46a621c6686",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  5,
+                      "Chakra":  "Throat",
+                      "Digest":  "87e12166e36cb97d00244fec8d09986a912cfd0a3691b45ed3162ba2b41fc935",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  6,
+                      "Chakra":  "ThirdEye",
+                      "Digest":  "7b52b70cdda51fbb683c196e56d5d500747c0ad599b384b974cb94075ae7967b",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  7,
+                      "Chakra":  "Crown",
+                      "Digest":  "3def2629a991af9e0c1f43537f7a1e023902b698d11e3187b4b5bfc794097661",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  8,
+                      "Chakra":  "Root",
+                      "Digest":  "c5502b31ba8ee19c15e9df51755752f98580cba9e5302d93dcec4ee57979144c",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  9,
+                      "Chakra":  "Sacral",
+                      "Digest":  "f4fe434ff5f92384b5eda07b7cc1e92b3f247cda0c97f2b1a69c718afb3af1c9",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  10,
+                      "Chakra":  "SolarPlexus",
+                      "Digest":  "b4a0abefdcf323989539e78eecaf7e2e46dadf3dc7b2f8c907ff4675c2330659",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  11,
+                      "Chakra":  "Heart",
+                      "Digest":  "cd454d2990bac9dbbfadbd5e13f5e1b3592eaa7b5ab55b3fcd8c19741d91d350",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  12,
+                      "Chakra":  "Throat",
+                      "Digest":  "e6cb0330dbf4ba8798593349b848dc83443561cc2bd5d28142728afd931603f2",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  13,
+                      "Chakra":  "ThirdEye",
+                      "Digest":  "e4e05c10dffc7dfe93d7887a87870275a1b55b4a7f32e2b715d77c26d71d0a6a",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  },
+                  {
+                      "Node":  14,
+                      "Chakra":  "Crown",
+                      "Digest":  "a409954dfe4b1aeec6caaf061dcb62c8886df1c2cfffed418062606e042e4588",
+                      "Vote":  "e12695bb7b00efc3dabbeee798b76cebd4755cc709801ce3588b85a2056e5c10"
+                  }
+              ]
+}
