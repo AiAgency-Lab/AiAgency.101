@@ -1,0 +1,16 @@
+{
+    "license":  "MIT-SOVEREIGN-DUAL",
+    "spdx":  "MIT",
+    "holder":  "RobDoe.Inc PTY TLD (Rob Doe / Airwick)",
+    "year":  "2026",
+    "anchor":  "aiagency101.pty",
+    "target":  "aiagency101.xyo",
+    "wallets":  [
+                    "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                    "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                    "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"
+                ],
+    "licenseHash":  "0fc515d18e38e5b861dd0f82fc1d1919555ea7b04a6604977da96f5bce6ab92b",
+    "repo":  "C:\\bitcoin-erc721",
+    "timestamp":  "2026-12-17T13:45:08.5765454Z"
+}
