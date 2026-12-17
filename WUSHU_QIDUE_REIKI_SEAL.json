@@ -1,0 +1,145 @@
+{
+    "name":  "Sovereign Wushu NFT :: aiagency101.pty",
+    "discipline":  "WUSHU + QiDue + REIKI + INTERNAL_CLARITY",
+    "clarity":  0.344684,
+    "anchor":  "aiagency101.pty",
+    "target":  "aiagency101.xyo",
+    "tick":  489558.779741,
+    "hwTicks":  4895587797411,
+    "bftValid":  true,
+    "quorum":  "14/14 (req 10)",
+    "root":  "0xbc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62",
+    "rpc":  "ONLINE(0x7a69)",
+    "solPath":  "C:\\RobclawD\\foundry-domain-mint\\src\\SovereignDomainBftMinter.sol",
+    "wallets":  [
+                    {
+                        "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "ResolvesTo":  "aiagency101.xyo",
+                        "AnvilTx":  "0x279eb409882c41c1749c754901b753eb832a6e124b3b0c6f41b7f705bf948c00"
+                    },
+                    {
+                        "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                        "ResolvesTo":  "aiagency101.xyo",
+                        "AnvilTx":  "0xe661bda0a86631bf6118a87a947203c9da0fa796d5020cdecc0d76875ee3b035"
+                    },
+                    {
+                        "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                        "ResolvesTo":  "aiagency101.xyo",
+                        "AnvilTx":  "0x17229a134bc969cff015f75cfa84a03176ab942e69850190ddb394684b7516fd"
+                    }
+                ],
+    "nodes":  [
+                  {
+                      "Node":  1,
+                      "Chakra":  "Root",
+                      "Polarity":  "Yang",
+                      "Discipline":  "WUSHU",
+                      "Digest":  "c0a4b1b90b36a41f1b6f66f801737a99dc887f3e177fb1c621204e73797cc594",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  2,
+                      "Chakra":  "Sacral",
+                      "Polarity":  "Yin",
+                      "Discipline":  "QiDue",
+                      "Digest":  "b8025cf7174599c71e471a290a1a61e35c5724b2f2356e0d4c4d2e1932dd7941",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  3,
+                      "Chakra":  "SolarPlexus",
+                      "Polarity":  "Yang",
+                      "Discipline":  "REIKI",
+                      "Digest":  "0b872b767347c61c1fbf4c77490efc8c27539aca4128470c1ce77c2f117159b4",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  4,
+                      "Chakra":  "Heart",
+                      "Polarity":  "Yin",
+                      "Discipline":  "INTERNAL_CLARITY",
+                      "Digest":  "bca9df3f691b8db362c31be4c8d7f2eb5adc24990abdc02f82abd54eb232afac",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  5,
+                      "Chakra":  "Throat",
+                      "Polarity":  "Yang",
+                      "Discipline":  "WUSHU",
+                      "Digest":  "863ed45dd5dc14f4ca10eab181a9b04dff2343c3ee71a41c43924798baccf1a4",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  6,
+                      "Chakra":  "ThirdEye",
+                      "Polarity":  "Yin",
+                      "Discipline":  "QiDue",
+                      "Digest":  "1814045ea46431d77786de95aa1906d648d6f1b9dd14419b4b12417f77cd6ee8",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  7,
+                      "Chakra":  "Crown",
+                      "Polarity":  "Yang",
+                      "Discipline":  "REIKI",
+                      "Digest":  "cb176467b58fc9f90b67b6e74ca764f5e4836479f3706bc666deda39c51fc3c9",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  8,
+                      "Chakra":  "Root",
+                      "Polarity":  "Yin",
+                      "Discipline":  "INTERNAL_CLARITY",
+                      "Digest":  "c0c6b1b9ce21a1127f8eb84d7c46949332f7d422ff2384e3dda0f8c7d48c2271",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  9,
+                      "Chakra":  "Sacral",
+                      "Polarity":  "Yang",
+                      "Discipline":  "WUSHU",
+                      "Digest":  "973c43c84b040dd15fb72199e9c3adc931c933c5b19a5212cbfd3273e8c3e146",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  10,
+                      "Chakra":  "SolarPlexus",
+                      "Polarity":  "Yin",
+                      "Discipline":  "QiDue",
+                      "Digest":  "9f00e0b2e4337070b4eac8dc73feb9b7450e8e0685afe5e4efbe0a22bed4279e",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  11,
+                      "Chakra":  "Heart",
+                      "Polarity":  "Yang",
+                      "Discipline":  "REIKI",
+                      "Digest":  "13deb1dc31376c82f3e5fbb77cb49a414d4de797cee58fd3ed3a9772e616abbc",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  12,
+                      "Chakra":  "Throat",
+                      "Polarity":  "Yin",
+                      "Discipline":  "INTERNAL_CLARITY",
+                      "Digest":  "6e802692440da0464abe934890794062800fb200846d88dcf836ddde850d73ed",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  13,
+                      "Chakra":  "ThirdEye",
+                      "Polarity":  "Yang",
+                      "Discipline":  "WUSHU",
+                      "Digest":  "c2d971c357ea6967900bc310b75845ad0de002b53deb2102308260e889040f3e",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  },
+                  {
+                      "Node":  14,
+                      "Chakra":  "Crown",
+                      "Polarity":  "Yin",
+                      "Discipline":  "QiDue",
+                      "Digest":  "81b7efc85eb73b1f1d64a1ae58af05f589439dbedb7dc0d6e8c9cd2d7f9349d1",
+                      "Vote":  "bc45300891c8b74358c3d67a80d9fb99402b5452e5f430472f288447a7620d62"
+                  }
+              ]
+}
