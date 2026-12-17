@@ -1,131 +1,134 @@
 {
     "Protocol":  "BFT-E14-TANGO-TWOSTEP-72",
     "Win32Page":  "0x224F88B0000",
-    "Ticks":  4878873186764,
+    "Ticks":  4880078416171,
     "Multisync":  {
-                      "Zodiac":  "Virgo",
-                      "Circadian":  3,
-                      "Coherence":  0.397275,
+                      "Zodiac":  "Aquarius",
+                      "Circadian":  9,
+                      "Coherence":  -0.539965,
                       "Chakra":  "Sacral",
-                      "Cycle26":  19
+                      "Cycle26":  11
                   },
     "Anchor":  "aiagency101.pty",
     "Target":  "aiagency101.xyo",
     "Valid":  true,
     "Quorum":  "14/14",
-    "VoteHash":  "0x50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24",
-    "MerkleRoot":  "0x92e31083a0ea0d234f4461af71f931bfbccb1cc90796293b2fb8bf5df86c9579",
-    "ModInvariant":  "960786508",
-    "Contract":  "0xA9682aCddb9e60E74A0cE3B1023361aa201Fb078",
+    "VoteHash":  "0x5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1",
+    "Root":  "0xdd3755eff0a8d941af705895bd6cd81db9c42ef177f1a83248129aa970f9d083",
+    "MerkleRoot":  "0xdd3755eff0a8d941af705895bd6cd81db9c42ef177f1a83248129aa970f9d083",
+    "OnChainStored":  "0xdd3755eff0a8d941af705895bd6cd81db9c42ef177f1a83248129aa970f9d083",
+    "OnChainMatch":  true,
+    "ModInvariant":  "649076173",
+    "Contract":  "0x38c85490f925e81B325177f0b782DC33d1f362D4",
     "McpWitness":  {
                        "Endpoint":  "https://layer.ai",
                        "Status":  "ENVELOPE_SEALED",
-                       "Envelope":  "{\"method\":\"tools/call\",\"params\":{\"arguments\":{\"base_model_id\":\"sync-lipsync-v3\",\"batch_size\":1,\"prompt\":\"35mm grindhouse torch-lit dungeon corridor, slow dolly forward, state-root=0x92e31083a0ea0d234f4461af71f931bfbccb1cc90796293b2fb8bf5df86c9579\"},\"name\":\"run_model\"},\"id\":\"bft-4878873186764\",\"jsonrpc\":\"2.0\"}"
+                       "Envelope":  "{\"method\":\"tools/call\",\"params\":{\"arguments\":{\"base_model_id\":\"sync-lipsync-v3\",\"batch_size\":1,\"prompt\":\"35mm grindhouse torch-lit dungeon corridor, slow dolly forward, state-root=0xdd3755eff0a8d941af705895bd6cd81db9c42ef177f1a83248129aa970f9d083\"},\"name\":\"run_model\"},\"id\":\"bft-4880078416171\",\"jsonrpc\":\"2.0\"}"
                    },
     "Wallets":  [
                     {
                         "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
                         "ResolvesTo":  "aiagency101.xyo",
-                        "AnvilTx":  "0x67a9aacf5241905306fe1f56ecc54d5520550fe8c113bf817f901bdf74de2916",
-                        "Contract":  "0xA9682aCddb9e60E74A0cE3B1023361aa201Fb078"
+                        "AnvilTx":  "0x9f6e855cee1f65c871f9a42b3e358654c302950cd7062fa657aca78c4bfa18ff",
+                        "Contract":  "0x38c85490f925e81B325177f0b782DC33d1f362D4"
                     },
                     {
                         "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
                         "ResolvesTo":  "aiagency101.xyo",
-                        "AnvilTx":  "0x38c68a72bc91143f9164cc823578fbd8ce7d4176183c1fc109bd214bfb069feb",
-                        "Contract":  "0xA9682aCddb9e60E74A0cE3B1023361aa201Fb078"
+                        "AnvilTx":  "0x64e403ab422b7daf3b13b0a36e247b0f78573836238b0c242b86cbd2d932b44c",
+                        "Contract":  "0x38c85490f925e81B325177f0b782DC33d1f362D4"
                     },
                     {
                         "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
                         "ResolvesTo":  "aiagency101.xyo",
-                        "AnvilTx":  "0x7195dacb53c225c37d81a36ab9ad8add7be34cb57279041aed2428258d548644",
-                        "Contract":  "0xA9682aCddb9e60E74A0cE3B1023361aa201Fb078"
+                        "AnvilTx":  "0xf0194a7d8235a96ddc3a2a23e4c3a5b6548446c3384948703e1ebb2b290a6f2d",
+                        "Contract":  "0x38c85490f925e81B325177f0b782DC33d1f362D4"
                     }
                 ],
     "Nodes":  [
                   {
                       "Node":  1,
                       "Chakra":  "Root",
-                      "Digest":  "3bdd8f7007f9dc7fd40ed034b2eeedafe05d63abf26b09b42f8cf2435e3de31a",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "1082359b2f5ec5081386c2d4236d968c10b6e218bf57c1c2cef3cc8c1ddca8c5",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  2,
                       "Chakra":  "Sacral",
-                      "Digest":  "091a53905c1022e8d45afde61da28e8584b161b62bb14f3e5f548591e54e89c5",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "e357b93dda648ef77f276d7e1bc50348332df7195388bd98874cd507fa7319cc",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  3,
                       "Chakra":  "SolarPlexus",
-                      "Digest":  "c193440b983458355ab960db3c2bb6101c065765a4e4d1ab04ac647ff71fb07c",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "6379f92076192c237d32ec4a593419a24a20af3b7a4c8053ae70d0c3895c2c0d",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  4,
                       "Chakra":  "Heart",
-                      "Digest":  "dd3f71fec8fab7fce5342873fea8091d941a1bbc5fcccbd11be7e424964c2074",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "93947d37a85e2e947f83b4f38bc7b09ee74d5d47cedf0cbd44c9d125ccd2511c",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  5,
                       "Chakra":  "Throat",
-                      "Digest":  "49d82e6d61015d78b68d686daead577420e996d12bc8ce2bb699856a30fd5d0d",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "3ee2aecbdbbff4478b6b4de0bd77b0b94cb8e94f9b553318f4168e5cc6ae1bb0",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  6,
                       "Chakra":  "ThirdEye",
-                      "Digest":  "96bb64f01726b8fa446e5c34cfb6f5392d3b1f5d3bf30a1199f5ab4e56362a4e",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "38e2649dc0ee6cfc3d645f02bfb1e155b5fce04fa27f9c02c8b001999aaa51c1",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  7,
                       "Chakra":  "Crown",
-                      "Digest":  "0ea3d0d3952964222bebc58808999ccb262dfd1f71177b1db511403e6709748f",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "d8708af9bcc2b3fa11108086abc2404ffde77dce677c57c0694dc719819315c7",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  8,
                       "Chakra":  "Root",
-                      "Digest":  "cac2730a8bc12ceb65740985e99b235c2373961950046faf465ebc8ccc9439b0",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "94055c73e6060c0b0715eb06bfcb8b43ef5d0d754a5f013acee3ca353691391c",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  9,
                       "Chakra":  "Sacral",
-                      "Digest":  "a94282e94b20e4c3792455a98094fcc6e25902c76a547d89f2110e5d29f9f897",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "a3c08f0b150c1ad8a68688d8d8035de4c1555ba19717f733e3948dbdea97c200",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  10,
                       "Chakra":  "SolarPlexus",
-                      "Digest":  "6de042d7b62280df160df48159356ac4ce1e67e88afebe9db6374229cb830a70",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "f2609156e654ba0d81f473dd53969159b85ba0ae3b02753f4d07b59392040db8",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  11,
                       "Chakra":  "Heart",
-                      "Digest":  "994f231ad0e22bd8d7896e488a57ce6b358baab06bff1b841b228e1a81009014",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "f2aad8fe0b700ef33a7999595adb02ffda1ca213b42cc64cd064fea932f47d0d",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  12,
                       "Chakra":  "Throat",
-                      "Digest":  "6ea4b5724cba1865d456ed2bab05fea4c6a539bf6c9361cc19d8d8c21e21eff5",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "c68f4efb71b72da51dc2928a3832313deef9e2c7805cb8e933129d736aff33de",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  13,
                       "Chakra":  "ThirdEye",
-                      "Digest":  "b23909d26d65778b72573b1a11f32478695c3ee4f22bd4854e49ebda1a939876",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "b90bbc6a0fb899fb25e7f7321227aa840a0ce96801f8e5cd6ee76ae8c1285feb",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   },
                   {
                       "Node":  14,
                       "Chakra":  "Crown",
-                      "Digest":  "a439567416cc1429f167ef64b945bc98161341616d16feeb71db9195d55b64bb",
-                      "Vote":  "50ab0f9d9bb2d87b59dfe3904a2eb345f252aedc109ea5d3ae2ab9e4f34cfd24"
+                      "Digest":  "33c4d98dcad949ce6aaa4ce0e6577d822dabf34978b7a5f18323a363a5603db5",
+                      "Vote":  "5e646bfd3b560b601eee7336c4e330c076fe387c2fa0dad19fef0478332e17b1"
                   }
               ]
 }
