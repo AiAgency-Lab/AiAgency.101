@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+GRID_DIR="${1:-/data/data/com.termux/files/home/Tron-grid}"
+
+python3 "$GRID_DIR/verify_ledger_chain.py" --ledger "$GRID_DIR/evm_tx_ledger.jsonl" --from-first-linked > /dev/null
+echo "[CHAIN OK] evm_tx_ledger.jsonl links verified (--from-first-linked)"
+python3 "$GRID_DIR/grid_status.py" --dir "$GRID_DIR" --strict

@@ -1,0 +1,158 @@
+#!/data/data/com.termux/files/usr/bin/env python3
+import concurrent.futures
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+from datetime import datetime
+from pathlib import Path
+
+GRID_DIR = Path("/data/data/com.termux/files/home/Tron-grid")
+HOME_DIR = Path("/data/data/com.termux/files/home")
+BUNDLE_DIR = GRID_DIR / "mirror_bundle"
+
+MIRROR_TARGETS = [
+    GRID_DIR / "mirror_bundle",
+    HOME_DIR / "Tron-grid-mirror-alpha",
+    HOME_DIR / "Tron-grid-mirror-beta",
+]
+
+ARTIFACTS = [
+    "evm_tx_ledger.jsonl",
+    "bft_quorum_state.json",
+    "seven_chakras_state.json",
+    "resonance_resistance_state.json",
+    "eula_entity_license.json",
+    "EULA_ENTITY_LICENSE.md",
+    "merkle_root_state.json",
+    "merkle_root_state.sha256",
+    "eula_entity_license.sha256",
+]
+
+
+def sha256_file(p: Path) -> tuple[str, str, int]:
+    h = hashlib.sha256()
+    total = 0
+    with p.open("rb") as f:
+        while True:
+            chunk = f.read(65536)
+            if not chunk:
+                break
+            total += len(chunk)
+            h.update(chunk)
+    return p.name, h.hexdigest(), total
+
+
+def sync_one_mirror(dst: Path, files_to_copy: list[Path]) -> dict:
+    dst.mkdir(parents=True, exist_ok=True)
+    copied = []
+    for src in files_to_copy:
+        target = dst / src.name
+        if src.resolve() != target.resolve():
+            shutil.copy2(src, target)
+        _, digest, size = sha256_file(target)
+        copied.append({"file": src.name, "sha256": digest, "bytes": size})
+    return {"mirror": str(dst), "status": "synced", "files_count": len(copied), "files": copied}
+
+
+def pin_one_artifact(path: Path) -> dict:
+    try:
+        res = subprocess.run(
+            ["ipfs", "add", "-Q", str(path)],
+            capture_output=True,
+            text=True,
+            timeout=20,
+            check=False,
+        )
+        cid = res.stdout.strip()
+        if res.returncode != 0 or not cid:
+            return {"file": path.name, "pinned": False, "error": res.stderr.strip() or "ipfs_add_failed"}
+        pin_res = subprocess.run(
+            ["ipfs", "pin", "add", cid],
+            capture_output=True,
+            text=True,
+            timeout=20,
+            check=False,
+        )
+        return {
+            "file": path.name,
+            "pinned": pin_res.returncode == 0,
+            "cid": cid,
+        }
+    except Exception as exc:
+        return {"file": path.name, "pinned": False, "error": str(exc)}
+
+
+def main() -> int:
+    ts = datetime.now().astimezone().isoformat()
+    present = [GRID_DIR / name for name in ARTIFACTS if (GRID_DIR / name).exists()]
+    missing = [name for name in ARTIFACTS if not (GRID_DIR / name).exists()]
+
+    workers = min(8, max(2, (os.cpu_count() or 4)))
+
+    # 1. Parallel SHA-256 verification across all present artifacts
+    digests = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+        futs = [pool.submit(sha256_file, p) for p in present]
+        for fut in concurrent.futures.as_completed(futs):
+            name, digest, size = fut.result()
+            digests[name] = {"sha256": digest, "bytes": size}
+
+    # 2. Parallel replication to multiple local mirrors
+    mirror_results = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(len(MIRROR_TARGETS), workers)) as pool:
+        futs = [pool.submit(sync_one_mirror, m, present) for m in MIRROR_TARGETS]
+        for fut in concurrent.futures.as_completed(futs):
+            mirror_results.append(fut.result())
+
+    # 3. Write parallel mirror manifest inside primary bundle & across mirrors
+    manifest = {
+        "timestamp": ts,
+        "entity": "Robdoe Pty Tld",
+        "portfolio_id": "robdoe.com+1.com",
+        "pillars": ["Ben Wolfe", "Hōne Heke", "Ned Kelly"],
+        "matter_ratio": "96% CHON matter / 4%",
+        "workers": workers,
+        "missing_artifacts": missing,
+        "artifacts": digests,
+        "mirrors": [{"mirror": m["mirror"], "status": m["status"], "files_count": m["files_count"]} for m in mirror_results],
+    }
+
+    manifest_path = BUNDLE_DIR / "parallel_mirror_manifest.json"
+    manifest_bytes = (json.dumps(manifest, indent=2) + "\n").encode("utf-8")
+    manifest_path.write_bytes(manifest_bytes)
+    manifest_sha = hashlib.sha256(manifest_bytes).hexdigest()
+
+    for m in MIRROR_TARGETS:
+        dst_manifest = m / "parallel_mirror_manifest.json"
+        if manifest_path.resolve() != dst_manifest.resolve():
+            shutil.copy2(manifest_path, dst_manifest)
+
+    # 4. Parallel IPFS pinning if ipfs binary is available
+    ipfs_pins = []
+    if shutil.which("ipfs"):
+        targets_to_pin = present + [manifest_path]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+            futs = [pool.submit(pin_one_artifact, p) for p in targets_to_pin]
+            for fut in concurrent.futures.as_completed(futs):
+                ipfs_pins.append(fut.result())
+
+    summary = {
+        "ok": len(missing) == 0,
+        "timestamp": ts,
+        "workers": workers,
+        "verified_artifacts": len(present),
+        "missing_artifacts": missing,
+        "mirrors_synced": len(mirror_results),
+        "mirror_paths": [m["mirror"] for m in mirror_results],
+        "manifest_sha256": manifest_sha,
+        "ipfs_pins": ipfs_pins,
+    }
+    print(json.dumps(summary, indent=2))
+    return 0 if len(missing) == 0 else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

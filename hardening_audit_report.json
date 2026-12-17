@@ -1,0 +1,112 @@
+{
+  "timestamp_utc": "2026-12-03T06:22:07.558675+00:00",
+  "entity": "Robdoe Pty Tld",
+  "merkle_root": "afb9e657b544f7074ca7d9e7fbbd56b635a1f498d9b378b4ae5734fcbb6d6d75",
+  "sidecars": {
+    "total": 11,
+    "mismatches": 0,
+    "items": [
+      {
+        "sidecar": "domain_ownership_snapshot.sha256",
+        "file": "domain_ownership_snapshot.json",
+        "status": "MATCH",
+        "sha256": "4e885a0c0ea1e425bd6d7b9075f67dfdd3f3d220bb34f088ae4b584241d0ad66"
+      },
+      {
+        "sidecar": "eula_entity_license.sha256",
+        "file": "eula_entity_license.json",
+        "status": "MATCH",
+        "sha256": "53b1fc7a7da0b2fbcd27431f55fbc8e838e0446d023958709fd1750c38c1f25e"
+      },
+      {
+        "sidecar": "eula_entity_license.sha256",
+        "file": "EULA_ENTITY_LICENSE.md",
+        "status": "MATCH",
+        "sha256": "5d9d126f63d99429cd28fa8d396cff1846074763d909f944f76a476ff9742bf6"
+      },
+      {
+        "sidecar": "grid_master_snapshot.sha256",
+        "file": "grid_master_snapshot.json",
+        "status": "MATCH",
+        "sha256": "0bc1127db30dc12c80ae9292e3fa468f97ec469a56f3fc4b50b9b2e797ac4c9a"
+      },
+      {
+        "sidecar": "kaggle_games_state.sha256",
+        "file": "kaggle_games_state.json",
+        "status": "MATCH",
+        "sha256": "43d04ccdc4b02e03499102bbb2d41d9191b1a7e8ddc8d5c44f776ee3f9859901"
+      },
+      {
+        "sidecar": "live_portfolio_snapshot.sha256",
+        "file": "live_portfolio_snapshot.json",
+        "status": "MATCH",
+        "sha256": "3e82557ed458c428d37001ecc07ae4bb746180b5d51942db2cf7ad8c89b26d89"
+      },
+      {
+        "sidecar": "merkle_root_state.sha256",
+        "file": "merkle_root_state.json",
+        "status": "MATCH",
+        "sha256": "10b99153926e083b2ca2f4a08dce14e708cab3891381c25a1d4e72ab000c40f2"
+      },
+      {
+        "sidecar": "resonance_resistance_state.sha256",
+        "file": "resonance_resistance_state.json",
+        "status": "MATCH",
+        "sha256": "f1be5bf66dff39dd1562f8844f9b7e4b6abc3e7856fc4c2d4b83617fb6b01861"
+      },
+      {
+        "sidecar": "robdoe_scraper_state.sha256",
+        "file": "robdoe_scraper_state.json",
+        "status": "MATCH",
+        "sha256": "10018a308c423bc0797c8c4874af1fb65742269ded16eba1ed114ffab0989f40"
+      },
+      {
+        "sidecar": "seven_chakras_state.sha256",
+        "file": "seven_chakras_state.json",
+        "status": "MATCH",
+        "sha256": "532e213fb19fe3ad445835b076e5dc6653c9bbbc54747d88aa79a3adb2e072fd"
+      },
+      {
+        "sidecar": "seven_stations_state.sha256",
+        "file": "seven_stations_state.json",
+        "status": "MATCH",
+        "sha256": "9db54fe221f475a2bcb3bb8451c5212042fffcc38895253739d10e86195524d6"
+      }
+    ]
+  },
+  "mirrors": {
+    "manifest_found": true,
+    "mirrors": [
+      {
+        "mirror": "/data/data/com.termux/files/home/Tron-grid/mirror_bundle",
+        "exists": true,
+        "matched": 12,
+        "issues": 0
+      },
+      {
+        "mirror": "/data/data/com.termux/files/home/Tron-grid-mirror-alpha",
+        "exists": true,
+        "matched": 12,
+        "issues": 0
+      },
+      {
+        "mirror": "/data/data/com.termux/files/home/Tron-grid-mirror-beta",
+        "exists": true,
+        "matched": 12,
+        "issues": 0
+      }
+    ]
+  },
+  "ledger": {
+    "exists": true,
+    "entries": 212,
+    "parse_errors": 0,
+    "chain_checks": 0,
+    "chain_breaks": 0,
+    "head_raw_sha256": "b89c44507e44e6ae2f165b726995dae1aea7cc8f309c85719cc0fb3b7d21b27b"
+  },
+  "ipfs": {
+    "reachable": true,
+    "peer_id": "12D3KooWE2yAh4qiZBTGtE5J469vrzgScuCQB5N4N3VZj1rsKHZj"
+  }
+}

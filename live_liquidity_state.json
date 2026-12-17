@@ -1,36 +1,35 @@
-{
-  "liquidity_data": {
-    "invariant_base": 932808725,
-    "timestamp": "2026-12-14T23:42:31.581741+00:00",
-    "pools": {
-      "BTC": {
-        "volume": 79.08,
-        "anchor": 76.0,
-        "status": "SECURED_LEDGER"
-      },
-      "HYPE": {
-        "volume": 10600.0,
-        "status": "ACTIVE_YIELD"
-      },
-      "BNB": {
-        "volume": 500.0,
-        "status": "LIQUID_RESERVE"
-      },
-      "CHECK": {
-        "volume": 753.0,
-        "status": "VERIFIED_ATTESTATION"
-      },
-      "GECKO": {
-        "volume": 10000.0,
-        "status": "POOL_SYNC"
-      },
-      "ECHO": {
-        "volume": 500.0,
-        "status": "MOVEVM_STAKED"
-      }
-    },
-    "system_status": "ABSOLUTE_EQUILIBRIUM"
-  },
-  "hyper_seal": "ad86bc29c02b733b5480f66b8a1296677e14f5e5df350eb21b02406e5115310664893fcf96a7a7005ebf3b64a5f4497a412ed85c0c1c4c22d665c7c6daf47dea",
-  "seal_algorithm": "SHA-512-CANONICAL"
+﻿{
+    "liquidity_data":  {
+                           "invariant_base":  932808725,
+                           "timestamp":  "2026-10-31T01:32:30.652801Z",
+                           "pools":  {
+                                         "BTC":  {
+                                                     "volume":  79.08,
+                                                     "anchor":  76,
+                                                     "status":  "SECURED_LEDGER"
+                                                 },
+                                         "HYPE":  {
+                                                      "volume":  10600,
+                                                      "status":  "ACTIVE_YIELD"
+                                                  },
+                                         "BNB":  {
+                                                     "volume":  500,
+                                                     "status":  "LIQUID_RESERVE"
+                                                 },
+                                         "CHECK":  {
+                                                       "volume":  753,
+                                                       "status":  "VERIFIED_ATTESTATION"
+                                                   },
+                                         "GECKO":  {
+                                                       "volume":  10000,
+                                                       "status":  "POOL_SYNC"
+                                                   },
+                                         "ECHO":  {
+                                                      "volume":  500,
+                                                      "status":  "MOVEVM_STAKED"
+                                                  }
+                                     },
+                           "system_status":  "ABSOLUTE_EQUILIBRIUM"
+                       },
+    "hyper_seal":  "9369b347d24be5072bb810eefa582552569be5fa5298e29a685310d084a5660a205847bd58f69d7f9f907762a3738673cae7ead4de4485a992585a76b3cb4801"
 }

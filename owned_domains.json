@@ -1,0 +1,88 @@
+{
+  "owner_entity": "Robdoe Pty Tld",
+  "portfolio_id": "robdoe.com+1.com",
+  "operator_wallet": "0xC21dfD4f3D9726686E25e92048f6963dc9711863",
+  "resolver": "1.1.1.1",
+  "domains": [
+    {
+      "domain": "robdoe.com",
+      "kind": "web2",
+      "role": "primary"
+    },
+    {
+      "domain": "robertdoe.pw",
+      "kind": "web2",
+      "role": "alias"
+    },
+    {
+      "domain": "aiagency101.xyo",
+      "kind": "web3",
+      "role": "agency"
+    },
+    {
+      "domain": "aiagency101.pw",
+      "kind": "web2",
+      "role": "agency"
+    },
+    {
+      "domain": "orchardappletree.com",
+      "kind": "web2",
+      "role": "project"
+    },
+    {
+      "domain": "theonlyio.com",
+      "kind": "web2",
+      "role": "project"
+    },
+    {
+      "domain": "soakdoe.pw",
+      "kind": "web2",
+      "role": "project"
+    },
+    {
+      "domain": "surchargedoe.pw",
+      "kind": "web2",
+      "role": "project"
+    },
+    {
+      "domain": "web3io.pw",
+      "kind": "web2",
+      "role": "web3-gateway"
+    },
+    {
+      "domain": "romanticio.link",
+      "kind": "web2",
+      "role": "project"
+    },
+    {
+      "domain": "bundlco.bio",
+      "kind": "web2",
+      "role": "project"
+    },
+    {
+      "domain": "fleecedoe.pw",
+      "kind": "web2",
+      "role": "project"
+    },
+    {
+      "domain": "robdoe.brave",
+      "kind": "web3",
+      "role": "identity"
+    },
+    {
+      "domain": "fleecedoe.brave",
+      "kind": "web3",
+      "role": "project"
+    },
+    {
+      "domain": "soakdoe.her",
+      "kind": "web3",
+      "role": "project"
+    },
+    {
+      "domain": "surchargedoe.her",
+      "kind": "web3",
+      "role": "project"
+    }
+  ]
+}

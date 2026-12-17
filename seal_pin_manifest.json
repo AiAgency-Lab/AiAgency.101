@@ -1,0 +1,46 @@
+{
+  "kind": "seal_pin_manifest",
+  "generated_utc": "2026-12-03T07:07:39.139577+00:00",
+  "posture": "MORPH_SEAL",
+  "fwd_leg": "blue",
+  "rev_leg": "red",
+  "art": "wushu_taichi_qigong",
+  "agency_margin": "4%",
+  "harmonic_cycle": "80yr_wobble_over_equinox",
+  "wobble": {
+    "cycle_years": 80,
+    "phase_0_to_1": 0.336516,
+    "phase_deg": 121.1459,
+    "equinox_harmonic_sin": 0.855853,
+    "agency_margin": "4%",
+    "agency_steer_delta": 0.034234
+  },
+  "note": "4% agency - Wushu, Tai Chi & Qigong | 80yr wobble over equinox | Mystique x Tenet pincer",
+  "target_log": "evm_anchors.jsonl",
+  "target_file_sha256": "2100a00d2b4296679afb77574da062bfc0dcc701554a7468f653032fb4ca11f4",
+  "record_count": 27,
+  "chain_seal_sha256": "3c610138e93a7e8bc69d95b4ab09a90dc0a8eb8619eace7648f2f97d2b1a0e7c",
+  "merkle_root_sha256": "13b11d1dfcdf1790569f09f5679f7e4b243af6fa653aaac014e78d68be5f6ba7",
+  "seal_document_sha256": "17f3820bb0d4738a2e02aecb3edaaec6371a986b0670181e5f5fee6b8b029211",
+  "archive_file": "tron_grid_evm_anchor_20261203T070309Z.tar.gz",
+  "archive_sha256": "9479cc19394425d9ce50c5781cd05469dbaf7eea581f577899c30004e07bd343",
+  "archive_ipfs_cid": "QmXKkbd2NPw6fjhnYFFz2ef4emvdZdvRkHyyBTVo8DU3ES",
+  "pinned_seal_files": [
+    {
+      "file": "evm_anchors.seal.json",
+      "sha256": "a40a1b7853f67cb2552663148cf1d49e6dcf7ae68c4f6073280281cb10518f02",
+      "ipfs_cid": "QmTEvDRwxQhZ1KknzH2kJFJwcB51Z6TQb3hMhAMtxVm3xL"
+    },
+    {
+      "file": "evm_anchors.seal.sha256",
+      "sha256": "b01cb092dd877011ef6b8bfa4ad7f1f24926b1e3a919db38942c3b9fedd9bfb6",
+      "ipfs_cid": "QmUQdMdigurRUZHNGwvSiPnZRyCZbs6dLLJ9sB1ksFLLQC"
+    },
+    {
+      "file": "merkle_root_state.json",
+      "sha256": "36df747dd58257f1bf7cb2e01a0e6ece5904a06f21c0bf09b194fde2c15c8f24",
+      "ipfs_cid": "QmTsa2qUjbb5Kx21ytZauQf681ef8ejxVpvyTmgiaEwrJo"
+    }
+  ],
+  "manifest_sha256": "342967c6ca5d1acea030d377fa1369591a2839c63282eda586d20b63999ec09d"
+}

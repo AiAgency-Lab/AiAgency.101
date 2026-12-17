@@ -1,0 +1,65 @@
+{
+  "updated_utc": "2026-12-03T05:59:23.216962+00:00",
+  "entity": "Robdoe Pty Tld",
+  "baseline_mode": "0w_zero_momentum_reference",
+  "linked_merkle_root": "4b4dd7e21ec7baa0b044b6bc1a8b2ba176523053ca34ee67c80f4586fb0b76f7",
+  "station_count": 7,
+  "stations": [
+    {
+      "index": 1,
+      "station": "Station_01_Root",
+      "mode": "baseline_standby",
+      "watts_input_ref": 0.0,
+      "momentum_ref": 0.0,
+      "status": "aligned"
+    },
+    {
+      "index": 2,
+      "station": "Station_02_Sacral",
+      "mode": "baseline_standby",
+      "watts_input_ref": 0.0,
+      "momentum_ref": 0.0,
+      "status": "aligned"
+    },
+    {
+      "index": 3,
+      "station": "Station_03_Solar",
+      "mode": "baseline_standby",
+      "watts_input_ref": 0.0,
+      "momentum_ref": 0.0,
+      "status": "aligned"
+    },
+    {
+      "index": 4,
+      "station": "Station_04_Heart",
+      "mode": "baseline_standby",
+      "watts_input_ref": 0.0,
+      "momentum_ref": 0.0,
+      "status": "aligned"
+    },
+    {
+      "index": 5,
+      "station": "Station_05_Throat",
+      "mode": "baseline_standby",
+      "watts_input_ref": 0.0,
+      "momentum_ref": 0.0,
+      "status": "aligned"
+    },
+    {
+      "index": 6,
+      "station": "Station_06_ThirdEye",
+      "mode": "baseline_standby",
+      "watts_input_ref": 0.0,
+      "momentum_ref": 0.0,
+      "status": "aligned"
+    },
+    {
+      "index": 7,
+      "station": "Station_07_Crown",
+      "mode": "baseline_standby",
+      "watts_input_ref": 0.0,
+      "momentum_ref": 0.0,
+      "status": "aligned"
+    }
+  ]
+}

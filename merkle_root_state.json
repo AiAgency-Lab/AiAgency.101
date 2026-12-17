@@ -1,0 +1,17 @@
+{
+  "kind": "merkle_root_state",
+  "generated_utc": "2026-12-03T07:07:38.961021+00:00",
+  "record_count": 27,
+  "merkle_depth": 5,
+  "merkle_root_sha256": "13b11d1dfcdf1790569f09f5679f7e4b243af6fa653aaac014e78d68be5f6ba7",
+  "chain_seal_sha256": "3c610138e93a7e8bc69d95b4ab09a90dc0a8eb8619eace7648f2f97d2b1a0e7c",
+  "wobble": {
+    "cycle_years": 80,
+    "phase_0_to_1": 0.336516,
+    "phase_deg": 121.1459,
+    "equinox_harmonic_sin": 0.855853,
+    "agency_margin": "4%",
+    "agency_steer_delta": 0.034234
+  },
+  "merkle_state_sha256": "930ba7de62405288cea2dff2a2c9d1307819cd80d7fc4a8a73aeb47c8c50335c"
+}

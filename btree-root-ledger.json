@@ -1,0 +1,31 @@
+{
+    "measurement_timestamp":  "2026-11-13T01:53:22Z",
+    "b_tree_depth":  1,
+    "balance_coefficient":  1,
+    "structural_integrity":  "96.33%",
+    "root_node_summary":  {
+                              "tree_type":  "B-Tree Balanced Index",
+                              "degree":  4,
+                              "total_nodes":  3,
+                              "oldest_entry":  "2026-11-13T01:40:17Z",
+                              "newest_entry":  "2026-11-13T01:51:52Z",
+                              "indexed_leaves":  [
+                                                     {
+                                                         "SourceFile":  ".\\atmospheric-entropy-log.json",
+                                                         "Timestamp":  "2026-11-13T01:40:17Z",
+                                                         "Seal":  "b27ff5f40926d3781480a74f04fe21d794caf61233bc760916b690b2043777f9"
+                                                     },
+                                                     {
+                                                         "SourceFile":  ".\\pelvic-force-ledger.json",
+                                                         "Timestamp":  "2026-11-13T01:44:08Z",
+                                                         "Seal":  "2c73abf615b4d70351a4428bbd4c7f057bd0a73c855e64ed0d37504a4c2b8c6d"
+                                                     },
+                                                     {
+                                                         "SourceFile":  ".\\chon-darkmatter-ledger.json",
+                                                         "Timestamp":  "2026-11-13T01:51:52Z",
+                                                         "Seal":  "2f84cc2ffe86383a341ef83089be1b109d78615f299ce00ff9c203847e3092d9"
+                                                     }
+                                                 ]
+                          },
+    "b_tree_root_seal":  "5d7614f4a540d8243fbd1142664ecce3fdea3e4eecab2bbda325c8118c5ee32c"
+}

@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-03T19:02:48.994782+11:00",
+  "entity": "Robdoe Pty Tld",
+  "portfolio_id": "robdoe.com+1.com",
+  "mode": "local_registry_fallback",
+  "cli_installed": false,
+  "auth_configured": false,
+  "tracked_count": 4,
+  "tracked_games_and_competitions": [
+    {
+      "slug": "connectx",
+      "title": "Connect X",
+      "mode": "game-agent",
+      "status": "tracked"
+    },
+    {
+      "slug": "halite",
+      "title": "Halite Simulation",
+      "mode": "multi-agent-game",
+      "status": "tracked"
+    },
+    {
+      "slug": "lux-ai-season-3",
+      "title": "Lux AI Challenge",
+      "mode": "strategy-game",
+      "status": "tracked"
+    },
+    {
+      "slug": "kaggle-llm-science-exam",
+      "title": "Benchmark & Evaluation",
+      "mode": "eval-suite",
+      "status": "tracked"
+    }
+  ],
+  "live_competitions": []
+}

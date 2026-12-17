@@ -1,0 +1,21 @@
+{
+  "Authority": "Robdoe",
+  "MasterLightConstant": 299792458,
+  "GoldGrainMetric": 0.06479891,
+  "CouplingK": 3.141592653589793,
+  "FrequencyBand": "40MHz",
+  "ActiveChannels": 24,
+  "TimestampUtc": "2026-12-02T09:11:01Z",
+  "StateHashHex": "ae609bf40153a37356bf069490a76b36260c3f091d837b2876ba9d655ed593e7",
+  "StateHashBase64": "rmCb9AFTo3NWvwaUkKdrNiYMPwkdg3sodrqdZV7Vk+c=",
+  "updated_at": "2026-12-03T19:03:20.653248+11:00",
+  "workspace": "/data/data/com.termux/files/home/Tron-grid",
+  "concat_stack_sha256": "7aab3794e8a7702da4aadc59fb76b078ab2d87d7caa713d31d33984534f29904",
+  "merkle_root_sha256": "52e53fe2a0cf3c8097fc3e6be975ea0c8b779ebcec3b52e54dd2469f091fe5d5",
+  "latest_witness_sha256": "2115ab1bd847d3d585e17cb869f1e3df18590045149378460c6ed5aebf4e3422",
+  "artifacts": {
+    "licence-stack.erc.json": "8f8add52f0b6bd291b1afa16f91975418b039053218c2f139efeca98705a50ea",
+    "evm_tx_ledger.jsonl": "9fa37c3d0cf5f1ddebda7cc1c941e9b9bb1b453e13fbda8d38bc6582fab69253",
+    "rpc_sink.log": "d59dc52c86186ac02a088a16efeb87285f36cf8131b1a3aef75a59acacc09aa5"
+  }
+}

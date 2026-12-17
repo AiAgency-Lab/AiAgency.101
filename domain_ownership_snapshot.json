@@ -1,0 +1,300 @@
+{
+  "timestamp": "2026-12-03T19:02:35.560950+11:00",
+  "owner_entity": "Robdoe Pty Tld",
+  "portfolio_id": "robdoe.com+1.com",
+  "operator_wallet": "0xC21dfD4f3D9726686E25e92048f6963dc9711863",
+  "prev_history_sha256": "2afd676db88db968c048df5937a95ed613d337ff2ddd807525a53b6bd1cf1b49",
+  "total_tracked_domains": 16,
+  "resolved_count": 16,
+  "domains": [
+    {
+      "domain": "robdoe.com",
+      "kind": "web2",
+      "role": "primary",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [
+        "\"v=spf1 include:_spf.google.com ~all\""
+      ],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "robertdoe.pw",
+      "kind": "web2",
+      "role": "alias",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "aiagency101.xyo",
+      "kind": "web3",
+      "role": "agency",
+      "ns": [],
+      "a": [],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": false,
+      "web3": {
+        "resolved_web3": true,
+        "token_id": "106882524317300097649384631753419054503142916164344132210638454153252329860915",
+        "owner": null,
+        "blockchain": "unstoppable-registry",
+        "ipfs_hash": null
+      },
+      "resolves": true
+    },
+    {
+      "domain": "aiagency101.pw",
+      "kind": "web2",
+      "role": "agency",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [
+        "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+      ],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "orchardappletree.com",
+      "kind": "web2",
+      "role": "project",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "theonlyio.com",
+      "kind": "web2",
+      "role": "project",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "soakdoe.pw",
+      "kind": "web2",
+      "role": "project",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [
+        "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+      ],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "surchargedoe.pw",
+      "kind": "web2",
+      "role": "project",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [
+        "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+      ],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "web3io.pw",
+      "kind": "web2",
+      "role": "web3-gateway",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "romanticio.link",
+      "kind": "web2",
+      "role": "project",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "bundlco.bio",
+      "kind": "web2",
+      "role": "project",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [
+        "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+      ],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "fleecedoe.pw",
+      "kind": "web2",
+      "role": "project",
+      "ns": [
+        "ns1.unstoppabledomains.com.",
+        "ns2.unstoppabledomains.com."
+      ],
+      "a": [
+        "34.68.218.70"
+      ],
+      "aaaa": [],
+      "txt": [
+        "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+      ],
+      "dns_resolves": true,
+      "web3": null,
+      "resolves": true
+    },
+    {
+      "domain": "robdoe.brave",
+      "kind": "web3",
+      "role": "identity",
+      "ns": [],
+      "a": [],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": false,
+      "web3": {
+        "resolved_web3": true,
+        "token_id": "21147661695031608703727238050924248000547021142779313082107278932323025545391",
+        "owner": null,
+        "blockchain": "unstoppable-registry",
+        "ipfs_hash": null
+      },
+      "resolves": true
+    },
+    {
+      "domain": "fleecedoe.brave",
+      "kind": "web3",
+      "role": "project",
+      "ns": [],
+      "a": [],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": false,
+      "web3": {
+        "resolved_web3": true,
+        "token_id": "39935827105087587391650914637669675970408916755056102481483426292473629670573",
+        "owner": null,
+        "blockchain": "unstoppable-registry",
+        "ipfs_hash": null
+      },
+      "resolves": true
+    },
+    {
+      "domain": "soakdoe.her",
+      "kind": "web3",
+      "role": "project",
+      "ns": [],
+      "a": [],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": false,
+      "web3": {
+        "resolved_web3": true,
+        "token_id": "94783688974692694720550030654743164145832093231737412555226349234016725388941",
+        "owner": null,
+        "blockchain": "unstoppable-registry",
+        "ipfs_hash": null
+      },
+      "resolves": true
+    },
+    {
+      "domain": "surchargedoe.her",
+      "kind": "web3",
+      "role": "project",
+      "ns": [],
+      "a": [],
+      "aaaa": [],
+      "txt": [],
+      "dns_resolves": false,
+      "web3": {
+        "resolved_web3": true,
+        "token_id": "105169375993963141564275106841313582477694579785422004424678274628855828408878",
+        "owner": null,
+        "blockchain": "unstoppable-registry",
+        "ipfs_hash": null
+      },
+      "resolves": true
+    }
+  ]
+}

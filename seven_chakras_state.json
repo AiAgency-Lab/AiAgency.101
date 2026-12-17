@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-12-03T19:03:22.339973+11:00",
+  "entity": "Robdoe Pty Tld",
+  "portfolio_id": "robdoe.com+1.com",
+  "chakras_total": 7,
+  "chakras_aligned": 7,
+  "mean_alignment": 0.9625,
+  "balance_index": 0.9362,
+  "all_seven_aligned": true,
+  "chakras": [
+    {
+      "index": 1,
+      "chakra": "Root (Muladhara)",
+      "color_name": "Red",
+      "hex": "#FF1E27",
+      "hz_band": "396 Hz",
+      "alignment": 1.0,
+      "aligned": true
+    },
+    {
+      "index": 2,
+      "chakra": "Sacral (Svadhisthana)",
+      "color_name": "Orange",
+      "hex": "#FF7A00",
+      "hz_band": "417 Hz",
+      "alignment": 0.8245,
+      "aligned": true
+    },
+    {
+      "index": 3,
+      "chakra": "Solar Plexus (Manipura)",
+      "color_name": "Yellow",
+      "hex": "#FFD400",
+      "hz_band": "528 Hz",
+      "alignment": 0.9132,
+      "aligned": true
+    },
+    {
+      "index": 4,
+      "chakra": "Heart (Anahata)",
+      "color_name": "Green",
+      "hex": "#16C75B",
+      "hz_band": "639 Hz",
+      "alignment": 1.0,
+      "aligned": true
+    },
+    {
+      "index": 5,
+      "chakra": "Throat (Vishuddha)",
+      "color_name": "Blue",
+      "hex": "#1E88FF",
+      "hz_band": "741 Hz",
+      "alignment": 1.0,
+      "aligned": true
+    },
+    {
+      "index": 6,
+      "chakra": "Third Eye (Ajna)",
+      "color_name": "Indigo",
+      "hex": "#4B3CFF",
+      "hz_band": "852 Hz",
+      "alignment": 1.0,
+      "aligned": true
+    },
+    {
+      "index": 7,
+      "chakra": "Crown (Sahasrara)",
+      "color_name": "Violet",
+      "hex": "#9B30FF",
+      "hz_band": "963 Hz",
+      "alignment": 1.0,
+      "aligned": true
+    }
+  ]
+}

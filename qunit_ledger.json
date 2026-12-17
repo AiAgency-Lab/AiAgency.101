@@ -1,0 +1,57 @@
+﻿{
+    "Timestamp":  "2026-11-15 15:58:10",
+    "RootHash":  "F1F00A0D1E3DFE652FD1200C5F3170F6D5430516667A68DE170DE5EB597A6712",
+    "QunitState":  "1-Qunit Zero-Loss",
+    "Levels":  72,
+    "Spectrum":  [
+                     {
+                         "Chakra":  "Root",
+                         "Node":  "Muladhara",
+                         "Hz":  396,
+                         "Color":  "#FF0000",
+                         "Vector":  640.74
+                     },
+                     {
+                         "Chakra":  "Sacral",
+                         "Node":  "Svadhisthana",
+                         "Hz":  417,
+                         "Color":  "#FF7F00",
+                         "Vector":  674.72
+                     },
+                     {
+                         "Chakra":  "Solar",
+                         "Node":  "Manipura",
+                         "Hz":  528,
+                         "Color":  "#FFFF00",
+                         "Vector":  854.32
+                     },
+                     {
+                         "Chakra":  "Heart",
+                         "Node":  "Anahata",
+                         "Hz":  639,
+                         "Color":  "#00FF00",
+                         "Vector":  1033.92
+                     },
+                     {
+                         "Chakra":  "Throal",
+                         "Node":  "Vishuddha",
+                         "Hz":  741,
+                         "Color":  "#0000FF",
+                         "Vector":  1198.96
+                     },
+                     {
+                         "Chakra":  "ThirdEye",
+                         "Node":  "Ajna",
+                         "Hz":  852,
+                         "Color":  "#4B0082",
+                         "Vector":  1378.56
+                     },
+                     {
+                         "Chakra":  "Crown",
+                         "Node":  "Sahasrara",
+                         "Hz":  963,
+                         "Color":  "#8F00FF",
+                         "Vector":  1558.17
+                     }
+                 ]
+}

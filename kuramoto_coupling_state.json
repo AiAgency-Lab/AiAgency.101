@@ -1,0 +1,412 @@
+{
+  "model": "kuramoto_rk2_lake_erie_coupling",
+  "timestamp_utc": "2026-12-03T08:04:53Z",
+  "coupling_strength_K": 3.2,
+  "dt_seconds": 0.15,
+  "oscillator_count_N": 44,
+  "order_parameter_r_initial": 0.510801,
+  "mean_phase_psi_initial_rad": 1.125536,
+  "order_parameter_r_post_step": 0.57605,
+  "mean_phase_psi_post_step_rad": 1.078115,
+  "delta_r": 0.065248,
+  "coherent_for_seal": false,
+  "oscillators": [
+    {
+      "source": ".last_root_hex_tag.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 6.211236,
+      "next_theta_rad": 0.16212,
+      "phase_delta_rad": 0.23407
+    },
+    {
+      "source": "80yr_durability_seal.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 6.199716,
+      "next_theta_rad": 0.151994,
+      "phase_delta_rad": 0.235463
+    },
+    {
+      "source": "bio-magnetic-delta-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297366,
+      "next_theta_rad": 1.259393,
+      "phase_delta_rad": -0.037973
+    },
+    {
+      "source": "bioelectric_circadian_ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297366,
+      "next_theta_rad": 1.259393,
+      "phase_delta_rad": -0.037973
+    },
+    {
+      "source": "bonsai_merkle_state.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297366,
+      "next_theta_rad": 1.259393,
+      "phase_delta_rad": -0.037973
+    },
+    {
+      "source": "btree-root-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297366,
+      "next_theta_rad": 1.259393,
+      "phase_delta_rad": -0.037973
+    },
+    {
+      "source": "chain_ledger.jsonl",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297575,
+      "next_theta_rad": 1.259555,
+      "phase_delta_rad": -0.03802
+    },
+    {
+      "source": "chakra-damp-sync-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297575,
+      "next_theta_rad": 1.259555,
+      "phase_delta_rad": -0.03802
+    },
+    {
+      "source": "chon-darkmatter-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297575,
+      "next_theta_rad": 1.259555,
+      "phase_delta_rad": -0.03802
+    },
+    {
+      "source": "chon-river-flow-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297575,
+      "next_theta_rad": 1.259555,
+      "phase_delta_rad": -0.03802
+    },
+    {
+      "source": "domain_ownership_snapshot.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 2.511068,
+      "next_theta_rad": 2.269213,
+      "phase_delta_rad": -0.241854
+    },
+    {
+      "source": "entity-alignment-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297575,
+      "next_theta_rad": 1.259555,
+      "phase_delta_rad": -0.03802
+    },
+    {
+      "source": "evm_anchors.seal.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 5.163829,
+      "next_theta_rad": 5.392895,
+      "phase_delta_rad": 0.229066
+    },
+    {
+      "source": "evm_tx_ledger.jsonl",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 4.331516,
+      "next_theta_rad": 4.36498,
+      "phase_delta_rad": 0.033464
+    },
+    {
+      "source": "fourteen-chakra-unified-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297575,
+      "next_theta_rad": 1.259555,
+      "phase_delta_rad": -0.03802
+    },
+    {
+      "source": "grand-root-chakra-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297785,
+      "next_theta_rad": 1.259717,
+      "phase_delta_rad": -0.038067
+    },
+    {
+      "source": "grid_master_snapshot.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 4.385551,
+      "next_theta_rad": 4.434632,
+      "phase_delta_rad": 0.049081
+    },
+    {
+      "source": "high-entropy-thermodynamics-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297785,
+      "next_theta_rad": 1.259717,
+      "phase_delta_rad": -0.038067
+    },
+    {
+      "source": "internal-clarity-somatic-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297785,
+      "next_theta_rad": 1.259717,
+      "phase_delta_rad": -0.038067
+    },
+    {
+      "source": "ledger_integrity_manifest.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297785,
+      "next_theta_rad": 1.259717,
+      "phase_delta_rad": -0.038067
+    },
+    {
+      "source": "live_ledger_audit.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297785,
+      "next_theta_rad": 1.259717,
+      "phase_delta_rad": -0.038067
+    },
+    {
+      "source": "live_portfolio_snapshot.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 2.551071,
+      "next_theta_rad": 2.306602,
+      "phase_delta_rad": -0.244469
+    },
+    {
+      "source": "master-1qunit-bridge-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.297785,
+      "next_theta_rad": 1.259717,
+      "phase_delta_rad": -0.038067
+    },
+    {
+      "source": "merkle_root_state.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 5.181421,
+      "next_theta_rad": 5.413025,
+      "phase_delta_rad": 0.231604
+    },
+    {
+      "source": "node_distribution_sealed.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.307838,
+      "next_theta_rad": 1.267512,
+      "phase_delta_rad": -0.040326
+    },
+    {
+      "source": "omni_asset_compound_ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.307838,
+      "next_theta_rad": 1.267512,
+      "phase_delta_rad": -0.040326
+    },
+    {
+      "source": "passion_ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.307838,
+      "next_theta_rad": 1.267512,
+      "phase_delta_rad": -0.040326
+    },
+    {
+      "source": "pelvic-force-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.307838,
+      "next_theta_rad": 1.267512,
+      "phase_delta_rad": -0.040326
+    },
+    {
+      "source": "port-niranda-glitch-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.307838,
+      "next_theta_rad": 1.267512,
+      "phase_delta_rad": -0.040326
+    },
+    {
+      "source": "qunit_ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.307838,
+      "next_theta_rad": 1.267512,
+      "phase_delta_rad": -0.040326
+    },
+    {
+      "source": "seal_pin_manifest.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 5.190846,
+      "next_theta_rad": 5.423775,
+      "phase_delta_rad": 0.232929
+    },
+    {
+      "source": "suncorp_spatial_ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.308047,
+      "next_theta_rad": 1.267675,
+      "phase_delta_rad": -0.040373
+    },
+    {
+      "source": "tenet-gravity-ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.308047,
+      "next_theta_rad": 1.267675,
+      "phase_delta_rad": -0.040373
+    },
+    {
+      "source": "unified_energy_ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.308047,
+      "next_theta_rad": 1.267675,
+      "phase_delta_rad": -0.040373
+    },
+    {
+      "source": "wave_yield_ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.308047,
+      "next_theta_rad": 1.267675,
+      "phase_delta_rad": -0.040373
+    },
+    {
+      "source": "wushu_fractal_ledger.json",
+      "type": "file_mtime_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.308047,
+      "next_theta_rad": 1.267675,
+      "phase_delta_rad": -0.040373
+    },
+    {
+      "source": "git_commit_0",
+      "type": "commit_ts_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 6.178466,
+      "next_theta_rad": 0.133244,
+      "phase_delta_rad": 0.237964
+    },
+    {
+      "source": "git_commit_1",
+      "type": "commit_ts_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 6.073746,
+      "next_theta_rad": 0.039514,
+      "phase_delta_rad": 0.248953
+    },
+    {
+      "source": "git_commit_2",
+      "type": "commit_ts_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 1.204277,
+      "next_theta_rad": 1.187343,
+      "phase_delta_rad": -0.016934
+    },
+    {
+      "source": "git_commit_3",
+      "type": "commit_ts_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 6.178466,
+      "next_theta_rad": 0.133244,
+      "phase_delta_rad": 0.237964
+    },
+    {
+      "source": "git_commit_4",
+      "type": "commit_ts_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 4.555309,
+      "next_theta_rad": 4.652116,
+      "phase_delta_rad": 0.096806
+    },
+    {
+      "source": "git_commit_5",
+      "type": "commit_ts_pulse",
+      "period_seconds": 120.0,
+      "omega_rad_per_sec": 0.05235988,
+      "theta_rad": 3.403392,
+      "next_theta_rad": 3.202933,
+      "phase_delta_rad": -0.200459
+    },
+    {
+      "source": "lake_erie_chop",
+      "type": "short_period_wave",
+      "period_seconds": 6.5,
+      "omega_rad_per_sec": 0.96664389,
+      "theta_rad": 4.887791,
+      "next_theta_rad": 5.21677,
+      "phase_delta_rad": 0.328979
+    },
+    {
+      "source": "lake_erie_seiche",
+      "type": "basin_surge_wave",
+      "period_seconds": 50400.0,
+      "omega_rad_per_sec": 0.00012467,
+      "theta_rad": 3.626926,
+      "next_theta_rad": 3.461412,
+      "phase_delta_rad": -0.165514
+    }
+  ],
+  "state_sha256": "ea4e7c0d13160a0e19b065a372a419807cf1be0c44188a2d1976f5d5df70a76a"
+}

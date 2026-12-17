@@ -1,0 +1,108 @@
+{
+  "licence_stack": {
+    "format_version": "2.0",
+    "generated_at": "2026-12-02T21:23:06.614952+11:00",
+    "stack_type": "operator_sovereignty_licences",
+    "stack_root_sha256": "7aab3794e8a7702da4aadc59fb76b078ab2d87d7caa713d31d33984534f29904",
+    "token_bindings": {
+      "standards": [
+        "ERC-20",
+        "ERC-721",
+        "ERC-1155"
+      ],
+      "binding_model": "hybrid_multi_standard_attestation"
+    },
+    "licences": [
+      {
+        "id": "identity-anchor",
+        "variable_name": "$IdentityAnchor",
+        "title": "IDENTITY ANCHOR – ROOT DECLARATION",
+        "sha256": "182ebf6f32e37ef77d04dc2b85019800805aa4c33dfe3ee53fb6ce484e78e951",
+        "token_binding": {
+          "standard": "ERC-721",
+          "role": "non_fungible_root_identity",
+          "token_id": "1",
+          "contract_address": "0x0000000000000000000000000000000000000000",
+          "chain_id": 1,
+          "transferable": false,
+          "metadata_uri": "ipfs://bafkreigjwjzz7bh37euryhe3yxb7xom57wl6xccvmxhipx2wrclnqoz6pe#identity-anchor"
+        },
+        "binds": [
+          "ELUA Entity Licence",
+          "ELUA Binding",
+          "Router Sovereignty Licence",
+          "System Integrity Manifest",
+          "Runtime Shield Profile"
+        ],
+        "raw_text": "IDENTITY ANCHOR – ROOT DECLARATION\n\nThis anchor binds:\n• ELUA Entity Licence\n• ELUA Binding\n• Router Sovereignty Licence\n• System Integrity Manifest\n• Runtime Shield Profile\n\nTogether they form the operator’s identity chain:\na sovereign declaration of control, intent, and protection.\n\nThis anchor may be hashed or integrated into any Merkle-based witness."
+      },
+      {
+        "id": "runtime-shield",
+        "variable_name": "$RuntimeShield",
+        "title": "RUNTIME SHIELD PROFILE",
+        "sha256": "39bf2ae0baf0734e5b1e13a0e9ea1a99b0740607d2e26e23f456d952f2090cbc",
+        "token_binding": {
+          "standard": "ERC-1155",
+          "role": "multi_token_policy_and_capability_set",
+          "contract_address": "0x0000000000000000000000000000000000000000",
+          "chain_id": 1,
+          "token_classes": [
+            {
+              "token_id": "101",
+              "rule": "Reject remote override signals"
+            },
+            {
+              "token_id": "102",
+              "rule": "Reject forced configuration pushes"
+            },
+            {
+              "token_id": "103",
+              "rule": "Reject traffic shaping or throttling"
+            },
+            {
+              "token_id": "104",
+              "rule": "Reject unauthorized inspection"
+            },
+            {
+              "token_id": "105",
+              "rule": "Reject AM-tier management attempts"
+            }
+          ],
+          "metadata_uri": "ipfs://bafkreigjwjzz7bh37euryhe3yxb7xom57wl6xccvmxhipx2wrclnqoz6pe#runtime-shield/{id}"
+        },
+        "rejects": [
+          "Remote override signals",
+          "Forced configuration pushes",
+          "Traffic shaping or throttling",
+          "Unauthorized inspection",
+          "AM-tier management attempts"
+        ],
+        "raw_text": "RUNTIME SHIELD PROFILE\n\nThis system rejects:\n• Remote override signals\n• Forced configuration pushes\n• Traffic shaping or throttling\n• Unauthorized inspection\n• AM-tier management attempts\n\nAll runtime operations must respect operator sovereignty."
+      },
+      {
+        "id": "integrity-manifest",
+        "variable_name": "$IntegrityManifest",
+        "title": "SYSTEM INTEGRITY MANIFEST",
+        "sha256": "47ef5df64f52681aebd35508a536ecccd50bc6e04a9ae25fabd5043180e2fbea",
+        "token_binding": {
+          "standard": "ERC-20",
+          "role": "fungible_attestation_and_witness_quorum",
+          "symbol": "SIM",
+          "decimals": 18,
+          "contract_address": "0x0000000000000000000000000000000000000000",
+          "chain_id": 1,
+          "quorum_policy": "immutable_state_witness",
+          "metadata_uri": "ipfs://bafkreieb6owaf5ktj3d2vpz46sk63y6ku7zqleihx4kk33dmsuhatswaem#integrity-manifest"
+        },
+        "immutable_components": [
+          "Identity engine configuration",
+          "Router sovereignty licence",
+          "ELUA entity licence",
+          "Runtime signal paths",
+          "Ledger and Merkle witness processes"
+        ],
+        "raw_text": "SYSTEM INTEGRITY MANIFEST\n\nThe operator defines the following as immutable:\n• Identity engine configuration\n• Router sovereignty licence\n• ELUA entity licence\n• Runtime signal paths\n• Ledger and Merkle witness processes\n\nNo external tier may alter, override, or impose management on these components.\nThis manifest asserts operational immutability within the runtime."
+      }
+    ]
+  }
+}

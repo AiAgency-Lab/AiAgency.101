@@ -1,0 +1,173 @@
+﻿[
+    {
+        "Domain":  "romanticio.link",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  301,
+        "RedirectTarget":  "https://romanticio.link/",
+        "Timestamp":  "2026-10-28T13:59:50.3001354+11:00"
+    },
+    {
+        "Domain":  "soakdoe.pw",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  200,
+        "RedirectTarget":  "Direct",
+        "Timestamp":  "2026-10-28T13:59:50.5921594+11:00"
+    },
+    {
+        "Domain":  "surchargedoe.pw",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  200,
+        "RedirectTarget":  "Direct",
+        "Timestamp":  "2026-10-28T13:59:51.0110962+11:00"
+    },
+    {
+        "Domain":  "theonlyio.com",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  200,
+        "RedirectTarget":  "Direct",
+        "Timestamp":  "2026-10-28T13:59:51.4558564+11:00"
+    },
+    {
+        "Domain":  "theonlyio.info",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  200,
+        "RedirectTarget":  "Direct",
+        "Timestamp":  "2026-10-28T13:59:51.7488117+11:00"
+    },
+    {
+        "Domain":  "theonlyio.link",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  200,
+        "RedirectTarget":  "Direct",
+        "Timestamp":  "2026-10-28T13:59:52.0359865+11:00"
+    },
+    {
+        "Domain":  "web3io.pw",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  200,
+        "RedirectTarget":  "Direct",
+        "Timestamp":  "2026-10-28T13:59:52.4861591+11:00"
+    },
+    {
+        "Domain":  "aiagency101.pw",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  301,
+        "RedirectTarget":  "https://aiagency101.pw/",
+        "Timestamp":  "2026-10-28T13:59:53.1245433+11:00"
+    },
+    {
+        "Domain":  "bundlco.bio",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  301,
+        "RedirectTarget":  "https://bundlco.bio/",
+        "Timestamp":  "2026-10-28T13:59:53.6139724+11:00"
+    },
+    {
+        "Domain":  "fleecedoe.pw",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  301,
+        "RedirectTarget":  "https://fleecedoe.pw/",
+        "Timestamp":  "2026-10-28T13:59:54.1040613+11:00"
+    },
+    {
+        "Domain":  "orchardappletree.com",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  301,
+        "RedirectTarget":  "https://orchardappletree.com/",
+        "Timestamp":  "2026-10-28T13:59:54.5824235+11:00"
+    },
+    {
+        "Domain":  "orchardappletree.info",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  301,
+        "RedirectTarget":  "https://orchardappletree.info/",
+        "Timestamp":  "2026-10-28T13:59:55.0746646+11:00"
+    },
+    {
+        "Domain":  "orchardappletree.link",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  301,
+        "RedirectTarget":  "https://orchardappletree.link/",
+        "Timestamp":  "2026-10-28T13:59:55.5600111+11:00"
+    },
+    {
+        "Domain":  "RobDoe.com",
+        "AssetClass":  "Tokenized Web2",
+        "PublicIP":  "34.68.218.70",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  301,
+        "RedirectTarget":  "https://robdoe.com/",
+        "Timestamp":  "2026-10-28T13:59:56.0570773+11:00"
+    },
+    {
+        "Domain":  "soakdoe.her",
+        "AssetClass":  "Native Web3 NFT",
+        "PublicIP":  "N/A (Blockchain)",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  0,
+        "RedirectTarget":  "On-Chain Resolution",
+        "Timestamp":  "2026-10-28T13:59:56.0611898+11:00"
+    },
+    {
+        "Domain":  "surchargedoe.her",
+        "AssetClass":  "Native Web3 NFT",
+        "PublicIP":  "N/A (Blockchain)",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  0,
+        "RedirectTarget":  "On-Chain Resolution",
+        "Timestamp":  "2026-10-28T13:59:56.0642230+11:00"
+    },
+    {
+        "Domain":  "aiagency101.xyo",
+        "AssetClass":  "Native Web3 NFT",
+        "PublicIP":  "N/A (Blockchain)",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  0,
+        "RedirectTarget":  "On-Chain Resolution",
+        "Timestamp":  "2026-10-28T13:59:56.0659545+11:00"
+    },
+    {
+        "Domain":  "fleecedoe.brave",
+        "AssetClass":  "Native Web3 NFT",
+        "PublicIP":  "N/A (Blockchain)",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  0,
+        "RedirectTarget":  "On-Chain Resolution",
+        "Timestamp":  "2026-10-28T13:59:56.0694768+11:00"
+    },
+    {
+        "Domain":  "robdoe.brave",
+        "AssetClass":  "Native Web3 NFT",
+        "PublicIP":  "N/A (Blockchain)",
+        "IPMatchedTarget":  true,
+        "HTTPStatusCode":  0,
+        "RedirectTarget":  "On-Chain Resolution",
+        "Timestamp":  "2026-10-28T13:59:56.0725439+11:00"
+    }
+]

@@ -1,0 +1,29 @@
+﻿{
+    "timestamp":  "2026-11-06T22:03:50Z",
+    "ps_version":  "5.1.22621.6060",
+    "total_active_pools":  72,
+    "distribution_variance_percent":  0.02,
+    "equilibrium_status":  "Optimal",
+    "zones":  [
+                  {
+                      "zone_id":  "01-24",
+                      "name":  "Root/SolarPlexus",
+                      "pools_count":  24,
+                      "allocated_nodes":  24108
+                  },
+                  {
+                      "zone_id":  "25-48",
+                      "name":  "Heart/Throat",
+                      "pools_count":  24,
+                      "allocated_nodes":  24092
+                  },
+                  {
+                      "zone_id":  "49-72",
+                      "name":  "Sacral/Crown",
+                      "pools_count":  24,
+                      "allocated_nodes":  24115
+                  }
+              ],
+    "total_allocated_nodes":  72315,
+    "master_seal_status":  "VERIFIED_PS51"
+}

@@ -1,0 +1,12 @@
+﻿{
+    "protocol":  "Robdoe.Inc 72-Pool Sovereign Lattice",
+    "operator":  "robdoe.com",
+    "targetContract":  "0xSovereignRegistryAnchor2035",
+    "function":  "commitStateRoot(bytes32,string)",
+    "parameters":  {
+                       "merkleRoot":  "0x3aaf483fe508ee453d39fa55038fc6ab927f94655dd1b4204d8a148cb94989d4",
+                       "metadataURI":  "ipfs://robdoe-lattice-3aaf483"
+                   },
+    "cycleHorizon":  "26-Year Operational Anchor",
+    "timestamp":  "2026-10-31T15:01:07.033+11:00"
+}

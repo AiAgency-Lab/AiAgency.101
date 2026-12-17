@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-03T06:11:41.301541+00:00",
+  "entity": "Robdoe Pty Tld",
+  "merkle_root": "3f6b597dc450ec605648991ddcb6482e494c7d59cb58cada5ad4c8ce806849dc",
+  "ledger_entries": 195,
+  "ledger_head_prefix": "095ea615ad2fedc6",
+  "sidecars_matched": "11/11",
+  "mirrors_matched": "12/12 across mirror_bundle, Tron-grid-mirror-alpha, Tron-grid-mirror-beta",
+  "ipfs_pins_verified": "13/13",
+  "seal": {
+    "prev_seal_hash": "548e0a2e6cc583e69ab7b0c6464d9b922a496855fc657597dc81fcbc42ed0d88",
+    "seal_hash": "1461c1cb37ac441be452e777ad71b4c8c529363db4a634f4251844732c9ef7ef"
+  },
+  "merkle_root_state_sha256": "10b99153926e083b2ca2f4a08dce14e708cab3891381c25a1d4e72ab000c40f2"
+}

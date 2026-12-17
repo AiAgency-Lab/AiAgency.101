@@ -1,0 +1,39 @@
+{
+  "kind": "sovereign_witness_bundle",
+  "generated_utc": "2026-12-03T07:07:39.302125+00:00",
+  "entity": "Robdoe Pty Tld",
+  "primary_deed_key": "robdoe.com",
+  "registry_sha256": "87f18df159159eaa6bd01e6486405365d40d12eeefe7048c91c2b17ee3ce6c4a",
+  "domains": [
+    "robdoe.com",
+    "robdoe.com+1.com",
+    "robertdoe.pw",
+    "aiagency101.xyo",
+    "aiagency101.pw",
+    "orchardappletree.com",
+    "theonlyio.com",
+    "soakdoe.pw",
+    "surchargedoe.pw",
+    "web3io.pw"
+  ],
+  "record_count": 27,
+  "latest_block_number": 26548014,
+  "latest_block_hash": "0x388681854ed98a51e6804bee4782af6786f2fe82657bd4aae8a03cc353345a6e",
+  "chain_seal_sha256": "3c610138e93a7e8bc69d95b4ab09a90dc0a8eb8619eace7648f2f97d2b1a0e7c",
+  "merkle_root_sha256": "13b11d1dfcdf1790569f09f5679f7e4b243af6fa653aaac014e78d68be5f6ba7",
+  "merkle_depth": 5,
+  "archive_file": "tron_grid_evm_anchor_20261203T070309Z.tar.gz",
+  "archive_sha256": "9479cc19394425d9ce50c5781cd05469dbaf7eea581f577899c30004e07bd343",
+  "archive_ipfs_cid": "QmXKkbd2NPw6fjhnYFFz2ef4emvdZdvRkHyyBTVo8DU3ES",
+  "manifest_sha256": "342967c6ca5d1acea030d377fa1369591a2839c63282eda586d20b63999ec09d",
+  "manifest_ipfs_cid": "QmcQVE9TRnVb7MtLxuwpN7qncDW1YJS2Z3ikDXGGnUyv2R",
+  "wobble": {
+    "cycle_years": 80,
+    "phase_0_to_1": 0.336516,
+    "phase_deg": 121.1459,
+    "equinox_harmonic_sin": 0.855853,
+    "agency_margin": "4%",
+    "agency_steer_delta": 0.034234
+  },
+  "witness_sha256": "053cbc4cbc1dbb5111d6161e2a38a160675908fcac42c906252fe27f10113e62"
+}

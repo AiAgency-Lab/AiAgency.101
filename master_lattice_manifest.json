@@ -1,0 +1,887 @@
+﻿{
+    "Timestamp":  "2026-11-15 18:07:29",
+    "MasterMerkleRoot":  "CD2E7C5856CAB397F566F9B175A57392B5011E54D728B572737884E856264696",
+    "TotalFiles":  176,
+    "Leaves":  [
+                   {
+                       "Path":  ".env.lock",
+                       "Length":  490,
+                       "Hash":  "D6604E1ED5B717EB07E44D5A4598A0C54756D3205EE80608E3578FA455DBE4AC"
+                   },
+                   {
+                       "Path":  ".merkle_anchor.csv",
+                       "Length":  230,
+                       "Hash":  "DC542384EDDAC3A70D9E599F6F3F9A1D890A204E506D7942D70BCBA77F4543C9"
+                   },
+                   {
+                       "Path":  "ANCHOR.json",
+                       "Length":  895,
+                       "Hash":  "F49014D7C67485F8589FAAF63BFCACEA8F7DC92D38ADCE6197E19F1BD5D52FBE"
+                   },
+                   {
+                       "Path":  "ARCHITECTURE.md",
+                       "Length":  28362,
+                       "Hash":  "E58AD549F4022B0CC5B3FB8C672FFC708676A4086DC273A7ED0D7D1802CD630A"
+                   },
+                   {
+                       "Path":  "atmospheric-entropy-log.json",
+                       "Length":  298,
+                       "Hash":  "DEA43F453EA45378EFB081AD34788D5E461BF2E9CADACF9F13F8026A3C2D3C03"
+                   },
+                   {
+                       "Path":  "atmospheric_entity_manifest.json",
+                       "Length":  767,
+                       "Hash":  "0F8716390CAFB2A060F76DC74797A840BB535E77292F20A99F7A8EF26DF8595F"
+                   },
+                   {
+                       "Path":  "ATMOSPHERIC_TRUTH_STATE.json",
+                       "Length":  352,
+                       "Hash":  "2B1BAEAFCB78DBE249A0C36354852D5E8C84170569743B8ABD5D7DEB7F9231BF"
+                   },
+                   {
+                       "Path":  "AU_ATO_COMPLIANCE_LEDGER.md",
+                       "Length":  1581,
+                       "Hash":  "F4CE8DA68D9C023F9C4F8B2D835C82F43EA62A503830CE1821F11D7A1BB3BE39"
+                   },
+                   {
+                       "Path":  "BFT_CONVERSION_MANIFEST.md",
+                       "Length":  1228,
+                       "Hash":  "01AA67D9292D69266E46B1595CEE48053D17A4B111DC7D60984117B20A4CBA5F"
+                   },
+                   {
+                       "Path":  "bio-magnetic-delta-ledger.json",
+                       "Length":  441,
+                       "Hash":  "6814034D671405DBA34AC7E014B17AB332F185C99BC57E80B6FAFB4849B0C038"
+                   },
+                   {
+                       "Path":  "bioelectric_circadian_ledger.json",
+                       "Length":  323,
+                       "Hash":  "91B62BCC72548A6C446B5EC2358181EAD1E15F2A3D9E312E663C41F0F1DA6BE0"
+                   },
+                   {
+                       "Path":  "bonsai_merkle_state.json",
+                       "Length":  278,
+                       "Hash":  "7416F8A9261AD350436A2936FE207AEE56211860943CBC3100E8CF9CF6723EA7"
+                   },
+                   {
+                       "Path":  "btree-root-ledger.json",
+                       "Length":  2070,
+                       "Hash":  "99898B8C9B4639023E3FBBF5A91E2DE139D02830389232D960D5F2A32C97673C"
+                   },
+                   {
+                       "Path":  "CAPITAL_POSITIONS_LEDGER.md",
+                       "Length":  1522,
+                       "Hash":  "20A4B3E14DABA29551B16C0551E16A9DD920098CC29D6D8CD9FF66AEC7B57B1B"
+                   },
+                   {
+                       "Path":  "chain.truth",
+                       "Length":  1565,
+                       "Hash":  "3A75055CC4DF62893451D84C83DDFDC436D2FC0AFE4403D3C7DB752D271D5A69"
+                   },
+                   {
+                       "Path":  "chain_ledger.jsonl",
+                       "Length":  300861,
+                       "Hash":  "1407AAD37D7E588B3CFDA20F32411E74DB0603B3768CBCE762B44EA11DDDA66D"
+                   },
+                   {
+                       "Path":  "chakra-damp-sync-ledger.json",
+                       "Length":  4571,
+                       "Hash":  "B0FBAB10AE6903EB8B0C86CA1E07CD116BE2CF9CB415FA5CD88EA945058F2A6B"
+                   },
+                   {
+                       "Path":  "chakra_mesh_audit.log",
+                       "Length":  140,
+                       "Hash":  "8C94EDCF8AFC26E5C555B03AE88B95CEF1CA64E6F50ECFA3D424C3F5B8C9B3C4"
+                   },
+                   {
+                       "Path":  "CHANGELOG.md",
+                       "Length":  4279,
+                       "Hash":  "1BF9790AD2F4DFD07E7BB00A01C6140A7E8D68E519DFDABA9B7FA2EB61CDFE1E"
+                   },
+                   {
+                       "Path":  "chon-darkmatter-ledger.json",
+                       "Length":  368,
+                       "Hash":  "EB4AAB27B5DACE47FAE9DB3FF619933A1E6913D7424CD6A25B60BCB8447F53C4"
+                   },
+                   {
+                       "Path":  "chon-river-flow-ledger.json",
+                       "Length":  424,
+                       "Hash":  "258DEDF1B8C94BC739296BF2BF094C7336112ED637CE30E07637809B2C63A498"
+                   },
+                   {
+                       "Path":  "CODE_OF_CONDUCT.md",
+                       "Length":  1189,
+                       "Hash":  "0A1B2EE49C0DF6D04B00B223A97724999C0C0BEB88889990056339E0CA21F980"
+                   },
+                   {
+                       "Path":  "CONTRIBUTING.md",
+                       "Length":  2827,
+                       "Hash":  "9415EC92CB23330C75A42E49A5C061354CEBA3ED8EFB40AE6983875C93C72E6C"
+                   },
+                   {
+                       "Path":  "C_DRIVE_ABSOLUTE_SOVEREIGN_ANCHOR.json",
+                       "Length":  388,
+                       "Hash":  "F94074FB7BBBDE2FA4FD9B3DDF7A1FCE9DBFCE3E07D11356D267629907ECF2D0"
+                   },
+                   {
+                       "Path":  "C_ROOT_ARTIFACT_MESH.json",
+                       "Length":  2361,
+                       "Hash":  "7F34D85E703B9B13A40E3E58DEA99CB1DC180337BD859DCC68C3CA956C008A50"
+                   },
+                   {
+                       "Path":  "C_SECONDARY_ROOT_ARTIFACT_MESH.json",
+                       "Length":  2520,
+                       "Hash":  "D56789A7187327B6E9A5BDCB756AD716C5075748EF1ABB8C46C5B78B0B7D45A7"
+                   },
+                   {
+                       "Path":  "C_TERTIARY_ROOT_ARTIFACT_MESH.json",
+                       "Length":  1361,
+                       "Hash":  "6229FE3AA6511081DCCEEC2A4C76A15C7ED618B591AB4ED2605C33C72AC19E26"
+                   },
+                   {
+                       "Path":  "dns_monitor.ps1",
+                       "Length":  1462,
+                       "Hash":  "9394B9BA13FD82FF1A84A4AAE75E9DFA53A48EBC860B453D7E6DFD85456480BC"
+                   },
+                   {
+                       "Path":  "DNS_SOVEREIGN_ZONE_MANIFEST.json",
+                       "Length":  1849,
+                       "Hash":  "363106A83072BCB90B7AD7FCC12A85DB015F038D116EB0F81FC29A331B2FB78F"
+                   },
+                   {
+                       "Path":  "docker-compose.yml",
+                       "Length":  5749,
+                       "Hash":  "5E02068E8CA85B64727EA342058D60D05213C48A080ACB3FCDE7667A812B469F"
+                   },
+                   {
+                       "Path":  "engine-365-days-anchor.json",
+                       "Length":  1219,
+                       "Hash":  "E4A0C0E655AC3F0C216A86EF187B6429A2EAF6BEC7863EE2E90279A176553A86"
+                   },
+                   {
+                       "Path":  "ENHANCED_BTREE_DAG_LOCK.json",
+                       "Length":  1178,
+                       "Hash":  "8B73EF79CBE973DB1676040C59BC43E5761892FA3DE59EA2EA7080A5A0174F51"
+                   },
+                   {
+                       "Path":  "ENHANCED_RADIATION_SPECTRUM_TELEMETRY.json",
+                       "Length":  1578,
+                       "Hash":  "01F5F8BAD21C15873EB22653DBF8E43808E20AECB282076FDCE4C05D7285C5CE"
+                   },
+                   {
+                       "Path":  "ENTERPRISE_SYSTEM_MANIFEST.md",
+                       "Length":  1821,
+                       "Hash":  "E692A0C174C2035E7C6D8EB8115B53D0135DD24AE45B1268B393BD64455EA82C"
+                   },
+                   {
+                       "Path":  "entity-alignment-ledger.json",
+                       "Length":  830,
+                       "Hash":  "1B6EA52C3DB424D981953CE39011802D09672A7A87CE0DE6AA53500C92B95B4F"
+                   },
+                   {
+                       "Path":  "ERC721_SOVEREIGN_DOMAINS.md",
+                       "Length":  1425,
+                       "Hash":  "3205EF320163912CA561228EFAE3A05C8411C298984309B2628B17C626AA63A7"
+                   },
+                   {
+                       "Path":  "fourteen-chakra-unified-ledger.json",
+                       "Length":  4903,
+                       "Hash":  "F716D0B844F65B2209BAB946135FCC1BE3E553738A7043B5E23A7EC99C51DEC7"
+                   },
+                   {
+                       "Path":  "fractal_merkle_seal.log",
+                       "Length":  1447,
+                       "Hash":  "83A2CA6444B9662CE3AB246B49F0AAAED1D8ED4E6113FA9DD332CC53B65B87E4"
+                   },
+                   {
+                       "Path":  "GENESIS_ANCHOR.json",
+                       "Length":  587,
+                       "Hash":  "4D5D3D80312AF38FABBAD59BFCEB96410EA2A954D653AB41FF67680F558A02CC"
+                   },
+                   {
+                       "Path":  "GENESIS_BTREE_INDEX.json",
+                       "Length":  7865,
+                       "Hash":  "15DDC787A5334A22102F23897BE050D37180D8C612927E93EF55020F51D745E7"
+                   },
+                   {
+                       "Path":  "GENESIS_MINT_RECORD.json",
+                       "Length":  415,
+                       "Hash":  "26A7FF3B02C91D900BE287114FFDABF31D0018EA2B77AE7F033D0B1612FF3ACA"
+                   },
+                   {
+                       "Path":  "GHOST_PROFILE_SHIRE_ILLARWARRA.json",
+                       "Length":  404,
+                       "Hash":  "8D8F9A7F74A48931AE8BC3B9992B2BEFD9F79D8619F61B17E3BE9289E8DC31CE"
+                   },
+                   {
+                       "Path":  "git-tag-verification-report.json",
+                       "Length":  8917,
+                       "Hash":  "3E9335C39414E347DA04D40D0FC4F5118A6423D0F05058A1C827C8286CCB418A"
+                   },
+                   {
+                       "Path":  "grand-root-chakra-ledger.json",
+                       "Length":  4807,
+                       "Hash":  "E75A1A919F54C2539C612FE925674F7F035F0C5E531EA26F694F43C2E39D10C5"
+                   },
+                   {
+                       "Path":  "high-entropy-thermodynamics-ledger.json",
+                       "Length":  485,
+                       "Hash":  "C8A888013F07DAFB2CBE77D83271C159D1A21C0BA9C2DEFD7C4AF49CEA1DCFE3"
+                   },
+                   {
+                       "Path":  "ICANN_ROOT_ZONE_TLD.md",
+                       "Length":  1578,
+                       "Hash":  "CD2D797429FB08477F57E5CA28D606CEA1B3101DBD1A1E449AB02912F20F1B57"
+                   },
+                   {
+                       "Path":  "ILLAWARRA_SHAREHOLDER_LEDGER.json",
+                       "Length":  3824,
+                       "Hash":  "D4E7FB1F5B5F063EEAE27EE4F548060A674610EEB307F7BEF8BB222D8EDAEA4D"
+                   },
+                   {
+                       "Path":  "internal-clarity-somatic-ledger.json",
+                       "Length":  415,
+                       "Hash":  "B33EC6370C2C2F8628915CB842AC730BCCFF47487D10B7831B0E39F3594CE268"
+                   },
+                   {
+                       "Path":  "kinetic_friction_matrix.json",
+                       "Length":  532,
+                       "Hash":  "3F2F8993F16DCCF53597F2665F8ECA990A9B7BF14523917D659D37189F4BFA84"
+                   },
+                   {
+                       "Path":  "LICENSE",
+                       "Length":  1071,
+                       "Hash":  "06E69B52D52E35B8D4C0D303FF83C23D8B8C14C7D97A8978778AEFB37FA984D8"
+                   },
+                   {
+                       "Path":  "liquidity_manifest.json",
+                       "Length":  126,
+                       "Hash":  "0A4725F9F14BD9C02D37B28A8B6A0B1CAB3BAD26ED4225BA3964EB779C2FC6F1"
+                   },
+                   {
+                       "Path":  "live_ledger_audit.json",
+                       "Length":  301,
+                       "Hash":  "2167E15D0E4B058A41A6336A5CDB083F4AA716961BAEE964F3FFDD122ABA09E6"
+                   },
+                   {
+                       "Path":  "live_liquidity_state.json",
+                       "Length":  2132,
+                       "Hash":  "AA78B07CA25FE3B4362FAAE5A47621CD76C926C31E3F40485A7E6B2462F6E8E1"
+                   },
+                   {
+                       "Path":  "LOCAL_CONTRACT_INITIALIZATION.md",
+                       "Length":  1074,
+                       "Hash":  "12E71CDF53F97CF410D628B0017F83A4516153E3DDBA9F7EC4A0B48A147225F5"
+                   },
+                   {
+                       "Path":  "mach10-pelvic-sync.json",
+                       "Length":  446,
+                       "Hash":  "88A33C9BBC87D567E4BF2DD3A5F4070BD61BD35670F82679499028E2DF5EA93D"
+                   },
+                   {
+                       "Path":  "mana_sovereign_anchor.json",
+                       "Length":  322,
+                       "Hash":  "2384DED98A6445B54B84691AEA11E6B0BA340F5C875FC68BB8965EC7CB3C3EF2"
+                   },
+                   {
+                       "Path":  "master-1qunit-bridge-ledger.json",
+                       "Length":  782,
+                       "Hash":  "0085DAD6D9971889872BFDB3BA34A52801B45084D212B55C54EA8965BABF5E9C"
+                   },
+                   {
+                       "Path":  "master_lattice_manifest.json",
+                       "Length":  45348,
+                       "Hash":  "DA409E0E24A35080AF1EC058F7366931A6DD576415138008B6EB52C7E644D2AF"
+                   },
+                   {
+                       "Path":  "MASTER_SOVEREIGN_MONOLITH_PROOF.json",
+                       "Length":  1064,
+                       "Hash":  "AD5896A605DE0DA5B615D4D90565E23E6186CE38DBF386FCE71AAB0A4F2FE08C"
+                   },
+                   {
+                       "Path":  "merkle_dag_state.log",
+                       "Length":  71561,
+                       "Hash":  "7A641C81D1C679D3110BE6F435CCD493DB5A8CFCC2FEBC19A5BFCEB07CA19422"
+                   },
+                   {
+                       "Path":  "MINTED.md",
+                       "Length":  10043,
+                       "Hash":  "219A5E83DBBA529856A30BB07F5CFC8D72C33DCEB68E0550CCCC328A53BACBA4"
+                   },
+                   {
+                       "Path":  "nexus-sync.js",
+                       "Length":  5008,
+                       "Hash":  "BEE76D6325E04FD234917402ED74F60DE2B74D1C2058C37471A179B0D99D2D0B"
+                   },
+                   {
+                       "Path":  "NGAPUHI_SPIRAL_DAG_LOCK.json",
+                       "Length":  628,
+                       "Hash":  "48BF9E937FD2543847AB5843E4536694C92126763801FDF57FCA18A745D2DC55"
+                   },
+                   {
+                       "Path":  "node_daemon_state.json",
+                       "Length":  317,
+                       "Hash":  "743BC59C94FE424FD4FC6A85CD0FF80326B91F9B248C9196A8612E766E171C66"
+                   },
+                   {
+                       "Path":  "node_distribution_map.json",
+                       "Length":  922,
+                       "Hash":  "534C5E630A702C9A66C2463168BD66C81C212C83CB35D09DFA0BB954C66B7BAE"
+                   },
+                   {
+                       "Path":  "node_distribution_sealed.json",
+                       "Length":  1005,
+                       "Hash":  "CA6569C95DE2C5CBF76903593D9D7E44657145F6D190C43D85248061246D6CBD"
+                   },
+                   {
+                       "Path":  "node_manifest.json",
+                       "Length":  145,
+                       "Hash":  "57D9F40B638E43AB851177EA927805D8E6087E0ED4E23AB91B7AB97A05DBAE16"
+                   },
+                   {
+                       "Path":  "OLLAMA_ORCHESTRATION_PROOF.md",
+                       "Length":  1139,
+                       "Hash":  "559CBF4DA0A17DCCA3D30CD33EAB51C0FF05ECDC4172604B277C1F0AB34672FB"
+                   },
+                   {
+                       "Path":  "omni_asset_compound_ledger.json",
+                       "Length":  312,
+                       "Hash":  "6D73275001F9D37C2A4EE2C59F58A90381353E971B65B891BAA649EC5FFECA32"
+                   },
+                   {
+                       "Path":  "OMNI_COMBINED_ENGINE_SOVEREIGN_MANIFEST.md",
+                       "Length":  2233,
+                       "Hash":  "4456991479DF3E74D354E059470FEC7AB1E9ECE3D3E292C9ECD14ED011A265A9"
+                   },
+                   {
+                       "Path":  "onchain_anchor_payload_3aaf483.json",
+                       "Length":  538,
+                       "Hash":  "CE8B918343289CC9D5CBCBCE3B94678180D19E78F3F409BAFD912674272515EA"
+                   },
+                   {
+                       "Path":  "ownership.meta",
+                       "Length":  737,
+                       "Hash":  "CF7F741A54B5EA1C7CEC997EFC01789E002C01CD24CF8AC53FAD90095705ADB4"
+                   },
+                   {
+                       "Path":  "package.json",
+                       "Length":  23,
+                       "Hash":  "63939CF76324A99C6426D76AC86A31037D92792D15330E49554BC9B4791CF4A2"
+                   },
+                   {
+                       "Path":  "partnership.ledger",
+                       "Length":  172,
+                       "Hash":  "EB7A080E6E90D55249B4B71088498F1870FE7D29AFB1C958ABD0C2F65BCE563E"
+                   },
+                   {
+                       "Path":  "passion_ledger.json",
+                       "Length":  297,
+                       "Hash":  "E5C9A9F953EF97BA1D5E4EE6FDBD1AA7DBEF3AF8102669E3A31E4E413DE887B9"
+                   },
+                   {
+                       "Path":  "pelvic-force-ledger.json",
+                       "Length":  296,
+                       "Hash":  "2B435954333C27D6292A627C6AB99477AEA3FF3553B4A59ACBC12E1638C3389C"
+                   },
+                   {
+                       "Path":  "port-niranda-glitch-ledger.json",
+                       "Length":  320,
+                       "Hash":  "DA325D43D6E2D7A6E6E43514CC91B01BFC931E7D0A2D26C328C5DD6203CB460F"
+                   },
+                   {
+                       "Path":  "portfolio_audit.json",
+                       "Length":  5900,
+                       "Hash":  "7E7C49C7CD09A7E2D6DA787AACC10D0B6A5E23E608E2C4F71F05F42837C20F1E"
+                   },
+                   {
+                       "Path":  "PORTFOLIO_LEDGER.json",
+                       "Length":  2704,
+                       "Hash":  "3D914A8696A113BA0A3162CE5CC9D36450012D4DC6E5C5ADD9FB517F921EE5EF"
+                   },
+                   {
+                       "Path":  "PROFILE_README.md",
+                       "Length":  11473,
+                       "Hash":  "9E21036E6BCDBE3B2C9A16862C39A5E21B1BAF4C43F49FBE5EB6941491F4260C"
+                   },
+                   {
+                       "Path":  "qunit_ledger.json",
+                       "Length":  2144,
+                       "Hash":  "3C385E3C34FC6136C12E17A5799449A3027CA06804B3EE03CEE61B87E746FEC8"
+                   },
+                   {
+                       "Path":  "README.md",
+                       "Length":  20102,
+                       "Hash":  "2FA1A3C4DFB44CB47A3031B0BC21E0657C4D7DF9E4D66C6F8C26514447A473ED"
+                   },
+                   {
+                       "Path":  "REALITY_BOUNDARY_AUDIT.md",
+                       "Length":  1494,
+                       "Hash":  "B44AEFB6072CFA9B20EDF93259EBE86B0383FC622CFED4CED20706A8E21D2F6E"
+                   },
+                   {
+                       "Path":  "requirements.engine365.txt",
+                       "Length":  63,
+                       "Hash":  "1CA72711C40F4F962E81F08255DBF9CFC865A15C4F1664F0EB876FAFE3B107BC"
+                   },
+                   {
+                       "Path":  "requirements.gateway.txt",
+                       "Length":  79,
+                       "Hash":  "A5002FAE886CEAF12753D5D9A2AE151C6D59AC7627EE1F95FC3F0DD89E6A8343"
+                   },
+                   {
+                       "Path":  "requirements.tenet.txt",
+                       "Length":  49,
+                       "Hash":  "424931D95323D05CCB2B6C7F561F97FC2400FA98E5C37AA4B312BD9A4BCC47C2"
+                   },
+                   {
+                       "Path":  "requirements.ultimate.txt",
+                       "Length":  49,
+                       "Hash":  "424931D95323D05CCB2B6C7F561F97FC2400FA98E5C37AA4B312BD9A4BCC47C2"
+                   },
+                   {
+                       "Path":  "requirements.xyo.txt",
+                       "Length":  98,
+                       "Hash":  "F41112974294B095F5A11044FE8DE13EE047FF799A8261D9252159B384F79E0F"
+                   },
+                   {
+                       "Path":  "RobDoe.Franchise.json",
+                       "Length":  756,
+                       "Hash":  "8FE08D2090B70C5391F9BC8B9A55A968CAE466EB1B729B209569B26DC14E2A76"
+                   },
+                   {
+                       "Path":  "ROYAL_BTREE_MERKLE_DAG_GENESIS.json",
+                       "Length":  2174,
+                       "Hash":  "A2DCF56D53F6D00C01889D063D94449111C80161C9D47E1BF93D8390CE050C5C"
+                   },
+                   {
+                       "Path":  "SECTION_146_EVIDENCE_CERTIFICATE.txt",
+                       "Length":  1406,
+                       "Hash":  "0304A9D81D2110CE3F77B010A633529AAB453FBD8FECD92A27E4F5D5886930D5"
+                   },
+                   {
+                       "Path":  "SECURITY.md",
+                       "Length":  3844,
+                       "Hash":  "FCAA5983213AD207F278BFA218CD25C30F99FC38DDA6C39772AF3B6BC8F4E194"
+                   },
+                   {
+                       "Path":  "SERIES_A_PITCH.md",
+                       "Length":  15828,
+                       "Hash":  "7C7B5BC48C705F39041C4F1CE60B2E730F5D2CCAD5624EDA6C21B616F2FEE731"
+                   },
+                   {
+                       "Path":  "SETTLEMENT_LEDGER.json",
+                       "Length":  2800,
+                       "Hash":  "847C8F0D9293EF2CDACA9B2E763D37747B19661BC65697258CEE8FC085453B28"
+                   },
+                   {
+                       "Path":  "SOVEREIGN_AUDIT_LEDGER.md",
+                       "Length":  1002,
+                       "Hash":  "65C9FFA722B755F650CA9BE379137D792201455C33B9E9BCB544C76E9C99B3D5"
+                   },
+                   {
+                       "Path":  "SOVEREIGN_FREQUENCY_ATTAL.md",
+                       "Length":  1510,
+                       "Hash":  "A8C4BC34089560FD9A58B5753715E3EF4E8DFAF4A939FC8367D08622B396084E"
+                   },
+                   {
+                       "Path":  "SOVEREIGN_HYBRID_OMNI_MANIFEST.md",
+                       "Length":  1033,
+                       "Hash":  "E2878032B7BA6BAB9669A263EB067030B4B85D820A3B082B36EB50A413B781BA"
+                   },
+                   {
+                       "Path":  "SOVEREIGN_MASTER_MANIFEST.md",
+                       "Length":  1801,
+                       "Hash":  "451C4ECD4DF23423B3DFE4A11F3B9582AE4F1CAD1495B69E9F85A71D298FC1E4"
+                   },
+                   {
+                       "Path":  "sovereign_state.thuth",
+                       "Length":  464,
+                       "Hash":  "D145994820A5B1953107300EEE16DDFCCF151037520F3B7DC0BAEF832BD3B253"
+                   },
+                   {
+                       "Path":  "SPIDER_WEB_C_DRIVE_INDEX.json",
+                       "Length":  60482,
+                       "Hash":  "5A80FFCB03BB2DF1FA83A7643AE21AA60E700EA4D39EFC8344821A0FF967D3A4"
+                   },
+                   {
+                       "Path":  "suncorp_spatial_ledger.json",
+                       "Length":  316,
+                       "Hash":  "458F73DD22303E7A251B89812FE4D5A9B7A3B506EC44C08128C4CC86FCA0E3F3"
+                   },
+                   {
+                       "Path":  "SUPREME_ATMOSPHERIC_TRUTH_GENESIS.json",
+                       "Length":  1500,
+                       "Hash":  "F2A670DD2B823D7F4A70D175C8A541FA51AAAB785508171BD13F4D2854959A11"
+                   },
+                   {
+                       "Path":  "SUPREME_LEGAL_SAFETY_INTEGRATION_MANIFEST.json",
+                       "Length":  848,
+                       "Hash":  "421432BFF3BFDE3E452FE442365F6D3B57EF5264CDA2890534865E58135AA741"
+                   },
+                   {
+                       "Path":  "SWISS_VAULT_SHA512_18_MANIFEST.json",
+                       "Length":  1682,
+                       "Hash":  "26E4092D4C2A6AEDDB6E9541A870D439612530A7103A7BA4E948914D85234DA1"
+                   },
+                   {
+                       "Path":  "SYDNEY_WORKSPACE_INDEX.md",
+                       "Length":  1459,
+                       "Hash":  "48FD200BE4FD1D9B2F7C59E2D564F184EE33B15D6A14623C64D0D5C156C82011"
+                   },
+                   {
+                       "Path":  "SYSTEM_BTREE_LOCK.json",
+                       "Length":  521,
+                       "Hash":  "22E092FD2C4D6DE17B0C15827608C7DE93BE345066EDDDFBB1FE03101EB3EC32"
+                   },
+                   {
+                       "Path":  "SYSTEM_QUARTZ_LOCK.json",
+                       "Length":  683,
+                       "Hash":  "D339F7532929699FAC831078354E16ED6BD9DAFA1535A05D2D6F44EF4DA36287"
+                   },
+                   {
+                       "Path":  "tenet-gravity-ledger.json",
+                       "Length":  299,
+                       "Hash":  "998C548557E04978AB7D1E004220EBB810A08958C6AE74C51C5C2BE062161EAF"
+                   },
+                   {
+                       "Path":  "tenetaiagency-101-anchor.json",
+                       "Length":  913,
+                       "Hash":  "700F80FDC6E8AFA7D2EEFF60204CE47D5423238A83DEB606B94B55E3297719E3"
+                   },
+                   {
+                       "Path":  "TENET_MASTER_SEAL.md",
+                       "Length":  1697,
+                       "Hash":  "24107BA3652AD3F4B1154CD2EE4CCD2BE24E4C72BC5933A0817E5A30A433DF93"
+                   },
+                   {
+                       "Path":  "TOKENIZED_WEB3_LEDGER.json",
+                       "Length":  10997,
+                       "Hash":  "C7F0E0EA90D06DF0C81C6FC53812C8567FD16B513E353ADB542B7BBFB12CD5AF"
+                   },
+                   {
+                       "Path":  "ultimate-engine-anchor.json",
+                       "Length":  951,
+                       "Hash":  "8F06D3F17F358E0AABCFBCEE0CE7C043A0BADE52CAA43A5D0AD48EB452054FAC"
+                   },
+                   {
+                       "Path":  "unified_energy_ledger.json",
+                       "Length":  268,
+                       "Hash":  "6552732A08D365DBEEC19CE004D721DB57414B35563C6003311A4D8D0ACDE300"
+                   },
+                   {
+                       "Path":  "WALLETS.json",
+                       "Length":  849,
+                       "Hash":  "618FC807CBF29635EE63E1FE4D03B26BBB68D4F1DC104C4BA7A350637F4DCBFD"
+                   },
+                   {
+                       "Path":  "wave_yield_ledger.json",
+                       "Length":  251,
+                       "Hash":  "91ADDFD16BE059BD18809CAA00D67E658C477194C0312C3F6029135EC0562ABB"
+                   },
+                   {
+                       "Path":  "WITNESS-ANCHORS.md",
+                       "Length":  1990,
+                       "Hash":  "FDFB185C73DA281FCBF66A2CF4C375F1B222AFA4436C403A5EBD9C74B37E1380"
+                   },
+                   {
+                       "Path":  "wushu_fractal_ledger.json",
+                       "Length":  274,
+                       "Hash":  "69332F37FA840CFB63588F7452817D788684FB675C645587507A494DB3238B77"
+                   },
+                   {
+                       "Path":  ".github\\workflows\\lattice-ci.yml",
+                       "Length":  931,
+                       "Hash":  "92E89AE999B67D04ABF96E29892666361E5AB9BC48066381024A2E495F8A0D78"
+                   },
+                   {
+                       "Path":  "config\\postgres\\init.sql",
+                       "Length":  6357,
+                       "Hash":  "E90B010622625328D387836D06D54DBA33468CDF4D7A848FC3A70FD33D52CB31"
+                   },
+                   {
+                       "Path":  "erc721_domains\\blake-kakura.truth.json",
+                       "Length":  203,
+                       "Hash":  "D3BDD7F0D2CB1554AB3934084359CF10FA2C4FF6DFBB1901DCC7F1616BB8321F"
+                   },
+                   {
+                       "Path":  "erc721_domains\\eric-hadfield.truth.json",
+                       "Length":  205,
+                       "Hash":  "9C5C436E6988C81A00B97CDE51BDC62BB5C4A1E5717B1BDECA99B1C658A7EE83"
+                   },
+                   {
+                       "Path":  "erc721_domains\\james-britton.truth.json",
+                       "Length":  205,
+                       "Hash":  "FF9A3185A430C4E53C9C66A3A35DB32591FD41CFB4C1100E8B4FAA259CBAF8AD"
+                   },
+                   {
+                       "Path":  "erc721_domains\\jason-slade.truth.json",
+                       "Length":  201,
+                       "Hash":  "209875AB75DCFBB8B19B8447C52625B8EAEC15C571F11526299513954831D668"
+                   },
+                   {
+                       "Path":  "erc721_domains\\michael-deering.truth.json",
+                       "Length":  209,
+                       "Hash":  "9B6778A292A0DF849C772EA2DEBD216A4C1025C16AD9A873483551786C081BA6"
+                   },
+                   {
+                       "Path":  "Nodes\\AU-EAST-02\\node_manifest.json",
+                       "Length":  318,
+                       "Hash":  "D682CDFFDA98FCDCBDDC98B608086A8739D2771B0E4EDA9B25030E84C66D190E"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\backyard_wushu_swarm_attestation.json",
+                       "Length":  288,
+                       "Hash":  "8522C9D7E09EEA83D67684937DCD180DC5345B2EBB54BDAFF2A9DD55E2DCFFD6"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ehf_complete_convergence_attestation.json",
+                       "Length":  409,
+                       "Hash":  "79156A7ED35FE0F50119759DF945E6839E5986CB9BCE56ADA12389289371AC50"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ehf_convergence_attestation.json",
+                       "Length":  466,
+                       "Hash":  "71A48544C2DFF9637A81D8043333B0B167A1862292891907344BB8E6CBE94525"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\fiji_7s_kuramoto_attestation.json",
+                       "Length":  312,
+                       "Hash":  "977C1D4B437657954D073E8373B6AB1E7C19C66AD002CFE4D2EBD0005FF4A970"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\footy_collision_attestation.json",
+                       "Length":  288,
+                       "Hash":  "719FD936A53093C95D56910093EF4C384E21F572F56B1D66D2CE6BE8A9843D3C"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\lymph_doctrine_72_attestation.json",
+                       "Length":  311,
+                       "Hash":  "9C7B9F67F09BAF0FB29DC78B8C128424FE8A5248D3A25179C97C91610A051338"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\lymph_polyglot_rematch_attestation.json",
+                       "Length":  425,
+                       "Hash":  "53F48F2567786656E2F141E94580E576D72CE39B8AD7B1FF1BBD67B79D9EA6EB"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\omerly_cremed_attestation.json",
+                       "Length":  286,
+                       "Hash":  "E40A6A4CD47A0DFFC4A6E280FF8D914B67E499A98EDF0849A45E0A1EA359799E"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\web_orb_telemetry.json",
+                       "Length":  249,
+                       "Hash":  "75CAB40710EFC2B586C2382E3B34ED62224C5E62C9EE5C5469129C6767EB8AAA"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\xyo_sydney_hustle_attestation.json",
+                       "Length":  515,
+                       "Hash":  "B1ACB45E1E3A12424209D6B5A552C04BEFEE3BC2A493E1BEE6C38A5B27A15460"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\zha_tron_convergence_attestation.json",
+                       "Length":  449,
+                       "Hash":  "0032B39301FDE6859C2126B6BBC020C187CBED92D3ED91427F271AC0FB7F6597"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\zha_unified_convergence_attestation.json",
+                       "Length":  469,
+                       "Hash":  "42E9D710E43A36DD95BEA7403829706FC0A4787879011727376098B6C230FFB8"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\.github\\workflows\\lattice-ci.yml",
+                       "Length":  931,
+                       "Hash":  "92E89AE999B67D04ABF96E29892666361E5AB9BC48066381024A2E495F8A0D78"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\go.mod",
+                       "Length":  417,
+                       "Hash":  "5A368F6A77A9448622D8174FB16E315FFA38BA941C97A3CF40759310CB1A6235"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\go.sum",
+                       "Length":  2852,
+                       "Hash":  "81E0A515CBAF00DA83EBC105C3E2BF33962CD31119FDA96CF2ABE90C386B3FC0"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\main.json",
+                       "Length":  710,
+                       "Hash":  "DE5300278CFD5C6092ED6B7B670051FDD00E21DB4AA7AE63162A76E5EABDBF5D"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\README.md",
+                       "Length":  23838,
+                       "Hash":  "B70BA5A1223290400E5C6C34212B23068BA4B62AAD74ED76502A2A013DEA1DFC"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\ScareCrow.go",
+                       "Length":  12996,
+                       "Hash":  "0BBBEA2A1ED67053F4298B50F30C7524DC9DB5A745C42E11AE41C20838F14AB3"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\Cryptor\\Cryptor.go",
+                       "Length":  3759,
+                       "Hash":  "1231F5E20E4BD2B29EA94749216B4902CEA17E2E7267009F3B39B8ED0020F9D2"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\limelighter\\limelighter.go",
+                       "Length":  52990,
+                       "Hash":  "0508E018405E1C34D3CE488F9FCBA4530BB78481BF77076FEAADD9BECFB58244"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\Loader\\Loader.go",
+                       "Length":  55338,
+                       "Hash":  "03C759C105D3941734F38A75470BAAF6CC550BD3C18CA1C4A17CD8279FBBBD0E"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\Screenshots\\File_Attributes.png",
+                       "Length":  185931,
+                       "Hash":  "90006487AF9E1D406E1BC82139FB8D6AF747F999F4C14A9C7BA0E4DAAB59783C"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\Screenshots\\PreRefreshed_Dlls.png",
+                       "Length":  206491,
+                       "Hash":  "D8F9E3AB8DA00D530EDC1BE94E8364F66AC9D974C71AB8A6B45D4E570E2CFE95"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\Screenshots\\Refreshed_Dlls.png",
+                       "Length":  266831,
+                       "Hash":  "DD63522920198E47A7179534C73C3F30E4B171251FE96CF79F51152283616D4A"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\Screenshots\\ScareCrow.png",
+                       "Length":  112196,
+                       "Hash":  "041D655184308FE0C04AB095427BD46059DC2D1E17143A515EB846E93B4138B8"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\Struct\\Struct.go",
+                       "Length":  45616,
+                       "Hash":  "52FD7DB4F564935A56D1D5C9626F3CECAE3D0DCB8885C0B097357F63A675BD58"
+                   },
+                   {
+                       "Path":  "ProvMark3-robdoe\\ScareCrow\\Utils\\Utils.go",
+                       "Length":  73024,
+                       "Hash":  "E12DDBE012E642EF666E44EE9708E140C38588926D44C73459637A514515D8D4"
+                   },
+                   {
+                       "Path":  "robdoerootauthority\\.github\\workflows\\lattice-ci.yml",
+                       "Length":  931,
+                       "Hash":  "92E89AE999B67D04ABF96E29892666361E5AB9BC48066381024A2E495F8A0D78"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\chain_ledger_atmospheric.jsonl",
+                       "Length":  745,
+                       "Hash":  "7F6A2502C716EB35E02BA571D437BF9DEE2E29DAF9FC04D78D3EAEC7F21EAFEB"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\erc721_master_dag_20261031_122600.json",
+                       "Length":  744,
+                       "Hash":  "D3A6FC949BF3A0A5947D8BF50AFA7D1160FE44E4B0DB9674F038B37935F70DA5"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\GenesisMintTaneLedger_20261031_120212.json",
+                       "Length":  21874,
+                       "Hash":  "AE0F6D3A610E4231F078E52848E1D13BB0486CD367F3B335ED73D5C813E56CFD"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\mana_ingestion.log",
+                       "Length":  132,
+                       "Hash":  "E62FDF065257F749A924DAFF4E75F0BA20DB525AEA79C03FC54CB34659AFFD4E"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\monolithic_btree_dag_20261031_131303.json",
+                       "Length":  11077,
+                       "Hash":  "452675AE94DDDEE49F893C2B9AA4C2DA1D0145729511FAC01C8BC9E3945A0587"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\npp_sealed_manifest_20261031_151237.json",
+                       "Length":  1007,
+                       "Hash":  "72BF9224C5B5A8F2B46FBB980BE08C6F2AF03129761C0701F51CBBF4135E6731"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\robdoe_grounded_manifest_20261031_150107.json",
+                       "Length":  9528,
+                       "Hash":  "D3FAAA86E82F5C71A495F34E0B6CA33395D2A6A770A0ACC02E992B20E815445F"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\SovereignBridge_96_4_TrueRatio_20261031_021456.log",
+                       "Length":  1420,
+                       "Hash":  "707638D5D6AACAE95203AB02687D5A26B9D5544BCD30638053E95D0BF91BEEC6"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\SovereignBridge_DualGitHub_RootHashes_20261031_021037.log",
+                       "Length":  2058,
+                       "Hash":  "DD18E70AA0DCDA1B1623BF927EC9F60D8E836D9328488AAE8C4979B5AF3CD5D5"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\SovereignBridge_ThanosSnap_MasterBalance_20261031_021154.log",
+                       "Length":  2999,
+                       "Hash":  "B4CA35F75AA82A7084FEF93E2E1020D0A324A9AFFA800FF0D8934DE673F22BCE"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\TaneMerkleLedger_20261031_123920.json",
+                       "Length":  21819,
+                       "Hash":  "B9D20A01E7CE9054CEA24B2EBC79AB993A2755DEE0275EA7A301DE88A2959F40"
+                   },
+                   {
+                       "Path":  "SovereignLedgerLogs\\WholeDriveVaultLedger_20261031_125808.json",
+                       "Length":  1688329,
+                       "Hash":  "628A37D34969B7819D2637BBCA87922AE56C2F8C0A8FA932E82C2713809C23CD"
+                   },
+                   {
+                       "Path":  "src\\api\\main.py",
+                       "Length":  13132,
+                       "Hash":  "FCA2C8765FB128709E4663C79E4098FF340639E7A49FB4CD03614A6A57BAD577"
+                   },
+                   {
+                       "Path":  "src\\engines\\Dockerfile.engine365",
+                       "Length":  698,
+                       "Hash":  "37E77F2FCA8A282A207FFFD12F9D10DAEA5E57929F93E023E9DC9AE7599426F5"
+                   },
+                   {
+                       "Path":  "src\\engines\\Dockerfile.tenet",
+                       "Length":  523,
+                       "Hash":  "95779B90178707EA19612AFEC0C2CF0951D0E5272341964026E0876700819D1D"
+                   },
+                   {
+                       "Path":  "src\\engines\\Dockerfile.ultimate",
+                       "Length":  548,
+                       "Hash":  "2B0A49086ADAF6B947C6C271D85B9BEFAA560373B48381DC339FF77891250703"
+                   },
+                   {
+                       "Path":  "src\\engines\\engine_365_days.py",
+                       "Length":  16051,
+                       "Hash":  "1E0298009F6FA0C5D99D0384F76BA33DD4E41C109BC6205A2593D391F26BCF95"
+                   },
+                   {
+                       "Path":  "src\\engines\\tenet_agency_101.py",
+                       "Length":  5407,
+                       "Hash":  "297EA70A62BFDDFD959ED34DFBB28284328B52336B5B03F9EFD74085DE318EE9"
+                   },
+                   {
+                       "Path":  "src\\engines\\ultimate_engine.py",
+                       "Length":  6963,
+                       "Hash":  "1C14F4D757E6764EF34A53F2057EABC4782FE82600CC387C988E3DC1839A93E8"
+                   },
+                   {
+                       "Path":  "src\\witness\\Dockerfile",
+                       "Length":  877,
+                       "Hash":  "ECD0F664FDD4830E60E082D8BE2DD7E594A3706509AA341F44050F5B0B7C4F90"
+                   },
+                   {
+                       "Path":  "src\\witness\\xyo_sympy.py",
+                       "Length":  12317,
+                       "Hash":  "F639C1238E31F35EE0169091E2D134AF012C8AAED940B87C8E3AB08C6F8DA3B5"
+                   },
+                   {
+                       "Path":  "tools\\Build-MonolithicBTreeMerkleDag.ps1",
+                       "Length":  5174,
+                       "Hash":  "12BC14A089D763A72CB8E8F21316843BEBA6EC7E14DAFF75EAB9CCE02D511194"
+                   },
+                   {
+                       "Path":  "tools\\RobDoe.Franchise.psm1",
+                       "Length":  993,
+                       "Hash":  "379312D7E9E1D87001D64DB7093CBBF9FAA4E151A0C2D3A7B5774817790255F9"
+                   }
+               ]
+}

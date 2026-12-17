@@ -1,0 +1,48 @@
+{
+  "document_type": "ENTITY_END_USER_LICENSE_AGREEMENT",
+  "version": "1.1.0",
+  "issued_at": "2026-12-03T16:34:32.500537+11:00",
+  "licensor_entity": "Robdoe Pty Tld",
+  "primary_deed_key": "robdoe.com",
+  "portfolio_id": "robdoe.com+1.com",
+  "jurisdiction": "New South Wales, Australia",
+  "matter_composition_ratio": {
+    "chon_matter_percent": 96.0,
+    "chon_elements": [
+      "Carbon (C)",
+      "Hydrogen (H)",
+      "Oxygen (O)",
+      "Nitrogen (N)"
+    ],
+    "non_chon_or_trace_percent": 4.0,
+    "ratio_string": "96% CHON matter / 4% non-CHON & trace"
+  },
+  "historical_lineage_pillars": [
+    {
+      "name": "Ben Wolfe",
+      "alias_note": "Sovereign lineage pillar",
+      "archetype": "Sharp precision, zero amateur drift & decisive execution"
+    },
+    {
+      "name": "H\u014dne Heke",
+      "alias_note": "Ng\u0101puhi chief, Bay of Islands (1807/1808\u20131850)",
+      "archetype": "Sovereignty, rangatiratanga & flagstaff challenge"
+    },
+    {
+      "name": "Ned Kelly",
+      "alias_note": "Victorian bushranger & Glenrowan stand (1854/1855\u20131880)",
+      "archetype": "Forged plate armour, defiance & Jerilderie manifesto"
+    }
+  ],
+  "ledger_anchor": {
+    "ledger_file": "evm_tx_ledger.jsonl",
+    "entries_count": 125,
+    "head_raw_sha256": "a0cd403b4056e6c9e87e62f8ba9e823bd6f06a98f0c348da0ee49c519aa606c1"
+  },
+  "terms": {
+    "ownership_and_sovereignty": "All scripts, manifests, domain registries, BFT attestations, and ledger records under Robdoe Pty Tld remain sovereign to the entity unless expressly licensed in writing.",
+    "permitted_use": "Local execution, audit verification, telemetry logging, and IPFS content pinning within authorized operator environments.",
+    "prohibited_use": "Unauthorized commercial resale, spoofing of state digests or BFT attestations, or stripping license/hash provenance.",
+    "no_warranty_and_as_is": "Provided AS-IS with deterministic cryptographic verification via SHA-256 and hash-linked ledger records."
+  }
+}

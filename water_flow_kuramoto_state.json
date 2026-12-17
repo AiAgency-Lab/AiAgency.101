@@ -1,0 +1,59 @@
+{
+  "model": "water_flow_kuramoto_rk2",
+  "timestamp_utc": "2026-12-03T08:04:03Z",
+  "coupling_strength_K": 3.6,
+  "dt_seconds": 0.15,
+  "order_parameter_r_initial": 0.029605,
+  "mean_phase_psi_initial_rad": 2.507304,
+  "order_parameter_r_post_step": 0.07655,
+  "mean_phase_psi_post_step_rad": 2.617972,
+  "phase_lock_engaged": false,
+  "flow_oscillators": [
+    {
+      "node": "hoover_hydro_head",
+      "mode": "potential_to_turbine_flow",
+      "period_seconds": 60.0,
+      "omega_rad_per_sec": 0.10471976,
+      "theta_rad": 0.319734,
+      "next_theta_rad": 0.356234,
+      "delta_theta_rad": 0.036501
+    },
+    {
+      "node": "surf_ranch_wave",
+      "mode": "engineered_basin_wave",
+      "period_seconds": 90.0,
+      "omega_rad_per_sec": 0.06981317,
+      "theta_rad": 4.401946,
+      "next_theta_rad": 4.386317,
+      "delta_theta_rad": -0.015629
+    },
+    {
+      "node": "domke_skim_slab",
+      "mode": "finless_high_speed_line",
+      "period_seconds": 8.0,
+      "omega_rad_per_sec": 0.78539816,
+      "theta_rad": 2.398002,
+      "next_theta_rad": 2.519364,
+      "delta_theta_rad": 0.121362
+    },
+    {
+      "node": "lake_erie_chop",
+      "mode": "short_period_chop",
+      "period_seconds": 6.5,
+      "omega_rad_per_sec": 0.96664389,
+      "theta_rad": 0.534777,
+      "next_theta_rad": 0.704462,
+      "delta_theta_rad": 0.169684
+    },
+    {
+      "node": "lake_erie_seiche",
+      "mode": "basin_long_seiche",
+      "period_seconds": 50400.0,
+      "omega_rad_per_sec": 0.00012467,
+      "theta_rad": 3.620692,
+      "next_theta_rad": 3.597779,
+      "delta_theta_rad": -0.022913
+    }
+  ],
+  "flow_sha256": "a52743af04fa8385c17c7213d9da2374ae0126ac86fb6fa3635763d57b685f04"
+}
