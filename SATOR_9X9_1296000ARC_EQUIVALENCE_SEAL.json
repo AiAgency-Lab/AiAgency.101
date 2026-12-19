@@ -1,0 +1,579 @@
+﻿{
+    "schema":  "ROBDOENET-9X9-636406-1296000ARC-V1",
+    "timestamp_utc":  "2026-12-19T17:04:24Z",
+    "arc_9x9_root":  "0x71a03e6531d6e649e45507bb74da639e4b6ffc8f7110ea17275f0a95c1c3293b",
+    "identity_equation":  "9x9(635 + 0.052 + 0.072 + 0.032 + 1.25) = 1,296,000 ARCs",
+    "composite_k":  636.406,
+    "arc_scale_factor":  2036.4358601270,
+    "line_arc_sum":  144000,
+    "total_circle_arcs":  1296000.0000,
+    "cells":  [
+                  {
+                      "cell":  "R1C1",
+                      "magic_weight":  47,
+                      "arc_seconds":  18341.463415,
+                      "z_magnitude":  0.20108588,
+                      "cell_hash":  "0x38a830e6a10157d3d4b9f1f89f8c684937920f6876428415d69ea89e883d4cc9"
+                  },
+                  {
+                      "cell":  "R1C2",
+                      "magic_weight":  58,
+                      "arc_seconds":  22634.146341,
+                      "z_magnitude":  0.16523062,
+                      "cell_hash":  "0xdafb7e109920254edd05bb2ec4b590c80e1a74d4f0f3ce019f2b830d79d5748f"
+                  },
+                  {
+                      "cell":  "R1C3",
+                      "magic_weight":  69,
+                      "arc_seconds":  26926.829268,
+                      "z_magnitude":  0.17459046,
+                      "cell_hash":  "0xa1451fa1b8ca38a9cd9ebeeb426fd8e1a9f106dcf74c4bb6632a36845bb931ec"
+                  },
+                  {
+                      "cell":  "R1C4",
+                      "magic_weight":  80,
+                      "arc_seconds":  31219.512195,
+                      "z_magnitude":  0.17291083,
+                      "cell_hash":  "0x2fd9598f140e27d05692984d4a04b6be3b02794ab47b8de87ef8a6fb658942b4"
+                  },
+                  {
+                      "cell":  "R1C5",
+                      "magic_weight":  1,
+                      "arc_seconds":  390.243902,
+                      "z_magnitude":  0.17282212,
+                      "cell_hash":  "0x57c3914fa5be2be5949c16a14567165dafea3e01646a4c8a76de9f53a0fd81cb"
+                  },
+                  {
+                      "cell":  "R1C6",
+                      "magic_weight":  12,
+                      "arc_seconds":  4682.926829,
+                      "z_magnitude":  0.17306923,
+                      "cell_hash":  "0x52ad2b336953c2e00f14af026e9b402e7c72d895f3ea6d063c31213ab37844dd"
+                  },
+                  {
+                      "cell":  "R1C7",
+                      "magic_weight":  23,
+                      "arc_seconds":  8975.609756,
+                      "z_magnitude":  0.17291934,
+                      "cell_hash":  "0xaf0dca02b7ce9f40f713187f2066d3083c58b8c62b04da741cd14137a22e3626"
+                  },
+                  {
+                      "cell":  "R1C8",
+                      "magic_weight":  34,
+                      "arc_seconds":  13268.292683,
+                      "z_magnitude":  0.17298606,
+                      "cell_hash":  "0x4f9dd6c0cff1d38278cbcd885e686eb0158f9cdc1014938817965d55641e5250"
+                  },
+                  {
+                      "cell":  "R1C9",
+                      "magic_weight":  45,
+                      "arc_seconds":  17560.975610,
+                      "z_magnitude":  0.17296108,
+                      "cell_hash":  "0x431ddab694979159a630b17dd56650714d079a8ca01b5e0a0851144fe7687a50"
+                  },
+                  {
+                      "cell":  "R2C1",
+                      "magic_weight":  57,
+                      "arc_seconds":  22243.902439,
+                      "z_magnitude":  0.17296916,
+                      "cell_hash":  "0x6d03192c7c9fbbb3ba8eba08554efe01445ba6663119e370aec10399f224e92d"
+                  },
+                  {
+                      "cell":  "R2C2",
+                      "magic_weight":  68,
+                      "arc_seconds":  26536.585366,
+                      "z_magnitude":  0.17296695,
+                      "cell_hash":  "0xcf902477504f2865e4c27873babf9d451abe273487ba639906a0e256e4d0e2eb"
+                  },
+                  {
+                      "cell":  "R2C3",
+                      "magic_weight":  79,
+                      "arc_seconds":  30829.268293,
+                      "z_magnitude":  0.17296741,
+                      "cell_hash":  "0xfdcced6c635726e0e474740dfbc9c8b27b7df8157401d3a3cd7817e9e420cfaf"
+                  },
+                  {
+                      "cell":  "R2C4",
+                      "magic_weight":  9,
+                      "arc_seconds":  3512.195122,
+                      "z_magnitude":  0.17296738,
+                      "cell_hash":  "0x190ba50ee6b1855166681b2dc9d07abb0f083c89d7f8e53c5fad6695b425a341"
+                  },
+                  {
+                      "cell":  "R2C5",
+                      "magic_weight":  11,
+                      "arc_seconds":  4292.682927,
+                      "z_magnitude":  0.17296734,
+                      "cell_hash":  "0xb056eca9b92607f5567faa94583cb7552b6e37cb690eaf05aac9cfbaac9239c9"
+                  },
+                  {
+                      "cell":  "R2C6",
+                      "magic_weight":  22,
+                      "arc_seconds":  8585.365854,
+                      "z_magnitude":  0.17296737,
+                      "cell_hash":  "0x58611822cb3141d5f36f114dca1c6da8ceb10f66b256cc13d0f1f1b31798cd41"
+                  },
+                  {
+                      "cell":  "R2C7",
+                      "magic_weight":  33,
+                      "arc_seconds":  12878.048780,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x7c85bbb49eabe5998046564b84ef303cf7292642a983b64e1a655780c7606d1e"
+                  },
+                  {
+                      "cell":  "R2C8",
+                      "magic_weight":  44,
+                      "arc_seconds":  17170.731707,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xf7bd988d5381c127200f70c49d51ad3cbe6edee43d5cb86cd32ba12bc02e8623"
+                  },
+                  {
+                      "cell":  "R2C9",
+                      "magic_weight":  46,
+                      "arc_seconds":  17951.219512,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xcbb40f97b3379a07f84449b45eec8c6f1693cc86889134f0a66baf7961f45d6e"
+                  },
+                  {
+                      "cell":  "R3C1",
+                      "magic_weight":  67,
+                      "arc_seconds":  26146.341463,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xde084b09ac5922ed8a431ff8459fa5e2474909ad8cb1fabaf7afac927b603029"
+                  },
+                  {
+                      "cell":  "R3C2",
+                      "magic_weight":  78,
+                      "arc_seconds":  30439.024390,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x311c3c8bedf3cac6889ea634c58b2d1b470c970921ffe56baeeea11a26e179bd"
+                  },
+                  {
+                      "cell":  "R3C3",
+                      "magic_weight":  8,
+                      "arc_seconds":  3121.951220,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x31c50baf2aba8eb0a157650acb80bd1d1cbf1a30c7df8ce699181acf21e11c50"
+                  },
+                  {
+                      "cell":  "R3C4",
+                      "magic_weight":  10,
+                      "arc_seconds":  3902.439024,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x8d7bcd8222ba549f1c96f65ca84b1afedcae347b700a8e296259321eeec4e99d"
+                  },
+                  {
+                      "cell":  "R3C5",
+                      "magic_weight":  21,
+                      "arc_seconds":  8195.121951,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xfc781daf429f2dfee964d7d8782473b78ad29a06a35c449824b38ead6bdd39ed"
+                  },
+                  {
+                      "cell":  "R3C6",
+                      "magic_weight":  32,
+                      "arc_seconds":  12487.804878,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x4f1cdc981c059afd83bc56232c184d14616f7029fb329846f2d31ad12d700f96"
+                  },
+                  {
+                      "cell":  "R3C7",
+                      "magic_weight":  43,
+                      "arc_seconds":  16780.487805,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xa0914ba0547f3e2fd7ceb2043e9a9cd9a510c0610cdd392c041739610dadaf90"
+                  },
+                  {
+                      "cell":  "R3C8",
+                      "magic_weight":  54,
+                      "arc_seconds":  21073.170732,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x7654abf80606a08547ba562258aa1276052f898ed24f4f650c244b4416bb7e3c"
+                  },
+                  {
+                      "cell":  "R3C9",
+                      "magic_weight":  56,
+                      "arc_seconds":  21853.658537,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x0578c32e17f2183cc9aeaeca54f89a55333ae68dd0ae1974df911111d6dae461"
+                  },
+                  {
+                      "cell":  "R4C1",
+                      "magic_weight":  77,
+                      "arc_seconds":  30048.780488,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x55f66c249b498f5078ac93568a81b2d6c7df27ff43a966cb7448b3d43b8ebcb7"
+                  },
+                  {
+                      "cell":  "R4C2",
+                      "magic_weight":  7,
+                      "arc_seconds":  2731.707317,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x18711704661aa6ceaf1a03dd857c43b0052446c52ce128d27c771f4a64a728cf"
+                  },
+                  {
+                      "cell":  "R4C3",
+                      "magic_weight":  18,
+                      "arc_seconds":  7024.390244,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x543824590273bea07dcf6d0296e268c7c1c40aff7f8d17dd6ca99f5c35e22088"
+                  },
+                  {
+                      "cell":  "R4C4",
+                      "magic_weight":  20,
+                      "arc_seconds":  7804.878049,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xd67ff359ea5af24a7477537de2fe8857e9e96c70ff52252c1dba4e2a562d7f80"
+                  },
+                  {
+                      "cell":  "R4C5",
+                      "magic_weight":  31,
+                      "arc_seconds":  12097.560976,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x77156cd56776c0d0956b521831ed8a6f4eb7f80fd8b4661b32ebb8ad7d8a97f0"
+                  },
+                  {
+                      "cell":  "R4C6",
+                      "magic_weight":  42,
+                      "arc_seconds":  16390.243902,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xe7adafec830d10d9f653f0a74292ee1eb72e2c4015918c65362e28f8bf57a399"
+                  },
+                  {
+                      "cell":  "R4C7",
+                      "magic_weight":  53,
+                      "arc_seconds":  20682.926829,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x63a5ab28c5fe5d2b43f41fd5738652e63aabbe8f1ef0f9b3d9672247adab0bdc"
+                  },
+                  {
+                      "cell":  "R4C8",
+                      "magic_weight":  55,
+                      "arc_seconds":  21463.414634,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x7f7f2618c1237091a1c10727a267a9be31affdaba1a974f713faff8ae388c643"
+                  },
+                  {
+                      "cell":  "R4C9",
+                      "magic_weight":  66,
+                      "arc_seconds":  25756.097561,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x7ee53eeb7f7e941cd2a0824c8f8b47ffa0af5c84dfb208fe441f740d3094a909"
+                  },
+                  {
+                      "cell":  "R5C1",
+                      "magic_weight":  6,
+                      "arc_seconds":  2341.463415,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x0aa9db66e80a720ce2b5335577365e4defa724855565541031e8b38838d341b2"
+                  },
+                  {
+                      "cell":  "R5C2",
+                      "magic_weight":  17,
+                      "arc_seconds":  6634.146341,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x74ff04e9906651b9f6f86405fd4b8c6736de5e5672232b5faf378efe407f972c"
+                  },
+                  {
+                      "cell":  "R5C3",
+                      "magic_weight":  19,
+                      "arc_seconds":  7414.634146,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x7f28747a274abb31a56009cf094e50cd55753070882308f9962b57427b96baa8"
+                  },
+                  {
+                      "cell":  "R5C4",
+                      "magic_weight":  30,
+                      "arc_seconds":  11707.317073,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xd71a465ea21ee7de2d2498762e52926d06eb9140837a45dc2356a1dcaa6da824"
+                  },
+                  {
+                      "cell":  "R5C5",
+                      "magic_weight":  41,
+                      "arc_seconds":  16000,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x151e2be15c14f145975eced7fa58d6348e6e75d6a43d04e979740e765ad87254"
+                  },
+                  {
+                      "cell":  "R5C6",
+                      "magic_weight":  52,
+                      "arc_seconds":  20292.682927,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xd363813fe8629cb5ca86856e897ad58592724c3720a8324e0e1111feab40ea92"
+                  },
+                  {
+                      "cell":  "R5C7",
+                      "magic_weight":  63,
+                      "arc_seconds":  24585.365854,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xe18291e36ca7f165d10190413bc6db648ff82aa9ec4eb9db00c979de31c7f28d"
+                  },
+                  {
+                      "cell":  "R5C8",
+                      "magic_weight":  65,
+                      "arc_seconds":  25365.853659,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xc2ca3a0d76f3fe7f7de1ef3750ad7e0ed7528c5f37ec6b9fd87cc2f897c2b77b"
+                  },
+                  {
+                      "cell":  "R5C9",
+                      "magic_weight":  76,
+                      "arc_seconds":  29658.536585,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x661b5f10a2ddbb6fff4248206b513d7084e750c13e3ae6a248f621236b846aba"
+                  },
+                  {
+                      "cell":  "R6C1",
+                      "magic_weight":  16,
+                      "arc_seconds":  6243.902439,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x3201eb16119ad9ce5d22bf82901d3f873b417f30d892dbde70a7ce39e6cbeb0d"
+                  },
+                  {
+                      "cell":  "R6C2",
+                      "magic_weight":  27,
+                      "arc_seconds":  10536.585366,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x18578b87a979bbe806f732b09e07bea7b3ee854f800f0f0cb54d18bd07d4e540"
+                  },
+                  {
+                      "cell":  "R6C3",
+                      "magic_weight":  29,
+                      "arc_seconds":  11317.073171,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xa63799b13bac0e9f44dea9a23b98606547cebecd8e622d43dd2d6b98f7e7c850"
+                  },
+                  {
+                      "cell":  "R6C4",
+                      "magic_weight":  40,
+                      "arc_seconds":  15609.756098,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x700632e301a2edbf97cc4de38163c426d949ac88a16eb367dc789a36e194d6ff"
+                  },
+                  {
+                      "cell":  "R6C5",
+                      "magic_weight":  51,
+                      "arc_seconds":  19902.439024,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x4fb153bf1083ce9d7a89081faa66f6be16196bb34de31230a00dd5edb4c14b40"
+                  },
+                  {
+                      "cell":  "R6C6",
+                      "magic_weight":  62,
+                      "arc_seconds":  24195.121951,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xf0fd556298e30d429d4d6137befe04c89b0ac770cbea9fa8c1b31904a7d5b780"
+                  },
+                  {
+                      "cell":  "R6C7",
+                      "magic_weight":  64,
+                      "arc_seconds":  24975.609756,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x2ea08a66a57cfff1e52e5e795be3585fca2e207c3e9b4b08ef3cc39a8f1afb09"
+                  },
+                  {
+                      "cell":  "R6C8",
+                      "magic_weight":  75,
+                      "arc_seconds":  29268.292683,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x891813bc9cb24005cee1a80d985c90bfc496fd800b3c246b4a9dcb962c91145e"
+                  },
+                  {
+                      "cell":  "R6C9",
+                      "magic_weight":  5,
+                      "arc_seconds":  1951.219512,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x9231fe3b305a4b23fdcf89fd18022bd51b84b8654b498f4857acc2d1a857f6bd"
+                  },
+                  {
+                      "cell":  "R7C1",
+                      "magic_weight":  26,
+                      "arc_seconds":  10146.341463,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x917730304f18344dc89a7063f71b6e6269062e035caa873987aff3c9cd2c8c59"
+                  },
+                  {
+                      "cell":  "R7C2",
+                      "magic_weight":  28,
+                      "arc_seconds":  10926.829268,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x589b9ad5f2be6a4d653e971dbac60709b3a9289734f356936a9ca92aef41e7b3"
+                  },
+                  {
+                      "cell":  "R7C3",
+                      "magic_weight":  39,
+                      "arc_seconds":  15219.512195,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x30bdd148df9fb7fa8dff80cd7cbeed7b0954cef1e7e9629cf1185052755dd097"
+                  },
+                  {
+                      "cell":  "R7C4",
+                      "magic_weight":  50,
+                      "arc_seconds":  19512.195122,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x4c52f786514db0c85cba4351c00de44f900c1ae6a92647304b01e5d698f8e35f"
+                  },
+                  {
+                      "cell":  "R7C5",
+                      "magic_weight":  61,
+                      "arc_seconds":  23804.878049,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xc2cac62ffda82eeec3bc1d83082c715469819f5e7d1b7cef1e1be550c32d6ace"
+                  },
+                  {
+                      "cell":  "R7C6",
+                      "magic_weight":  72,
+                      "arc_seconds":  28097.560976,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xbdb912dedc9a3f35abd94380fc3921ab166279d6fd0a2bd9d29ee05bd158c53e"
+                  },
+                  {
+                      "cell":  "R7C7",
+                      "magic_weight":  74,
+                      "arc_seconds":  28878.048780,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x8376960352388e716920747fc1ea1752aacc51221ef95731246a26da3dc38c86"
+                  },
+                  {
+                      "cell":  "R7C8",
+                      "magic_weight":  4,
+                      "arc_seconds":  1560.975610,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x7922935f4ebcf0e2f4cf0ce1765a2118d96e750c34ecdb155299d49b24e8b6d9"
+                  },
+                  {
+                      "cell":  "R7C9",
+                      "magic_weight":  15,
+                      "arc_seconds":  5853.658537,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x450e6619c17b5e71dc499b0ae8f12b78b6916b276853d869026924b659ddc11c"
+                  },
+                  {
+                      "cell":  "R8C1",
+                      "magic_weight":  36,
+                      "arc_seconds":  14048.780488,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x959e007861748afc425531eba83b4cd91cee23c978108a50ade9bb69f1dcadad"
+                  },
+                  {
+                      "cell":  "R8C2",
+                      "magic_weight":  38,
+                      "arc_seconds":  14829.268293,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x6edd6ca12f7f58baf86fe2aaa5eb918bed3bb456f89b15ed2c0cfd4d1e487ce5"
+                  },
+                  {
+                      "cell":  "R8C3",
+                      "magic_weight":  49,
+                      "arc_seconds":  19121.951220,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x174a18a70fd269733321d0a7ce38633cda8b86fac68bfacfd7ff87c410ccf327"
+                  },
+                  {
+                      "cell":  "R8C4",
+                      "magic_weight":  60,
+                      "arc_seconds":  23414.634146,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xfef89f03b2b6ba601afc59d44e454a6200beefaaf5c49730a231fefd7cd98e5e"
+                  },
+                  {
+                      "cell":  "R8C5",
+                      "magic_weight":  71,
+                      "arc_seconds":  27707.317073,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x1a8aa0a79bae90ae8f21eacf5bf1d0295ba857f68b41c4e94667713af4292ac4"
+                  },
+                  {
+                      "cell":  "R8C6",
+                      "magic_weight":  73,
+                      "arc_seconds":  28487.804878,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x46a7ad3f1888f846340aef0ef064f891b018a2d30a2da3f46c5a30eaa1d8a798"
+                  },
+                  {
+                      "cell":  "R8C7",
+                      "magic_weight":  3,
+                      "arc_seconds":  1170.731707,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xf669d67689219fecc0d10943aca10f9fb0937864d9db56713188d6e44230a1e5"
+                  },
+                  {
+                      "cell":  "R8C8",
+                      "magic_weight":  14,
+                      "arc_seconds":  5463.414634,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xe6ffce4792bb64e658ee6b98fccd002b4f465de05d919f7ba87aca383f6a080a"
+                  },
+                  {
+                      "cell":  "R8C9",
+                      "magic_weight":  25,
+                      "arc_seconds":  9756.097561,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x6e0968fb846a12326d1a321a5d1e6e65a42a66da635c8076b60b009574208f59"
+                  },
+                  {
+                      "cell":  "R9C1",
+                      "magic_weight":  37,
+                      "arc_seconds":  14439.024390,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x2fdd7f4119e6a5b48d383fa9f3ed19918c8e845a6ae4df830ad55dc0dd4cbf3e"
+                  },
+                  {
+                      "cell":  "R9C2",
+                      "magic_weight":  48,
+                      "arc_seconds":  18731.707317,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xed32a6c505e4817ef41bd83b0ae0fbdefad02c1943d34375783b0b2e6d247037"
+                  },
+                  {
+                      "cell":  "R9C3",
+                      "magic_weight":  59,
+                      "arc_seconds":  23024.390244,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x9a9269dcdbb2cc958ba2b140eef97541e4c4430eacc4a6564e3f2e3e64e45ee8"
+                  },
+                  {
+                      "cell":  "R9C4",
+                      "magic_weight":  70,
+                      "arc_seconds":  27317.073171,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x4eb63726284605f1032edfc4b4a75174416c5be4b5414f6b02d6b76fb1529733"
+                  },
+                  {
+                      "cell":  "R9C5",
+                      "magic_weight":  81,
+                      "arc_seconds":  31609.756098,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x89263045a064c6ddbfbe8a2e68809e687c6c75c5e58587d0706722923b699c39"
+                  },
+                  {
+                      "cell":  "R9C6",
+                      "magic_weight":  2,
+                      "arc_seconds":  780.487805,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x2408680689e097265416f0a66bba5ceff383db58a603216068975cfe009bf5b4"
+                  },
+                  {
+                      "cell":  "R9C7",
+                      "magic_weight":  13,
+                      "arc_seconds":  5073.170732,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xab08f7e1acb6c9a1f32fa6af66d4794c6c7f6cb25e8d72056d0d7b98fefd8c81"
+                  },
+                  {
+                      "cell":  "R9C8",
+                      "magic_weight":  24,
+                      "arc_seconds":  9365.853659,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0xcd15c457d542590fa06dd714fb667243628997ccf5c1c4e0f40b458bb494f25d"
+                  },
+                  {
+                      "cell":  "R9C9",
+                      "magic_weight":  35,
+                      "arc_seconds":  13658.536585,
+                      "z_magnitude":  0.17296736,
+                      "cell_hash":  "0x85485959787d2bc83c1d7cc8e2dbdba94e229dc46602368e3d9723082c2d563e"
+                  }
+              ]
+}

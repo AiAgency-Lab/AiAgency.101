@@ -1,0 +1,72 @@
+﻿{
+    "schema":  "ROBDOENET-BFT-CHRONO-72DAY-ORACLE-V1",
+    "timestamp_utc":  "2026-12-19T16:22:17Z",
+    "timestamp_local":  "2026-12-20T03:22:17 +11:00",
+    "chrono_root":  "0x4b8a6adbd61512782a18f7783d326a6a0fe24c63bc31bafa55f49171c64c3494",
+    "gregorian_cycle":  {
+                            "year":  2026,
+                            "day_of_year":  353.682149,
+                            "year_pct":  96.834883
+                        },
+    "split_cycle_72d":  {
+                            "epoch_number":  "5 / 5",
+                            "day_in_epoch":  65.682149,
+                            "split_ratio":  0.912252,
+                            "arcsec_1296000":  1273255.74
+                        },
+    "circadian_cycle":  {
+                            "phase_ratio":  0.140483,
+                            "band":  "DEEP_NOCTURNAL_CONSOLIDATION"
+                        },
+    "bft_oracle":  {
+                       "quorum_finalized":  true,
+                       "quorum_votes":  "3 / 3",
+                       "validators":  [
+                                          {
+                                              "Engine":  "HotStuffChainedBFT",
+                                              "Signature":  "0x02e023fa945695ffe377b4332bc51d6c4fe9e25a4fccb300713051f564bc8eb1",
+                                              "Approved":  true
+                                          },
+                                          {
+                                              "Engine":  "PBFTQuorumEngine",
+                                              "Signature":  "0xae5b9fc7578cb32ff53f6489fe464553a41daf5e3a2b9b8db058ad983c10e314",
+                                              "Approved":  true
+                                          },
+                                          {
+                                              "Engine":  "TendermintLockedBFT",
+                                              "Signature":  "0x608f34fc2ffec1d665c5c8ba316d2444aa8ae1756fc9d7fd87a6e37e7c5a9743",
+                                              "Approved":  true
+                                          }
+                                      ]
+                   },
+    "chains_attested":  [
+                            {
+                                "chain_id":  "8545",
+                                "block_num":  1,
+                                "block_hash":  "0xc2e1d3b94a206255335101703868ec5ecad809cff22da6f47f07b6b5b0313596",
+                                "state_root":  "0x0edf6d9f79f932e9a153a918174575f83abca8959baf501e11f607c59b65ffd4",
+                                "attested":  true
+                            },
+                            {
+                                "chain_id":  "8485",
+                                "block_num":  1,
+                                "block_hash":  "0x13400bd334b630ff7ef5cd31781f5e9232e402c169a61249203f3dc3c71311c9",
+                                "state_root":  "0xaee8954edc5f41714eb1b2ebcb1f16aab6d1599292584a808168270040e83023",
+                                "attested":  true
+                            },
+                            {
+                                "chain_id":  "31337",
+                                "block_num":  1,
+                                "block_hash":  "0xa4f27342208900583a50078e1af6641e4521b7fcae7841b409e67b0272e05780",
+                                "state_root":  "0x62b498c281ae2a66f42bab15ac8ee1c5ab340ab026dd0a77a06fd8d0538722cb",
+                                "attested":  true
+                            },
+                            {
+                                "chain_id":  "31334",
+                                "block_num":  1,
+                                "block_hash":  "0xa4f27342208900583a50078e1af6641e4521b7fcae7841b409e67b0272e05780",
+                                "state_root":  "0x62b498c281ae2a66f42bab15ac8ee1c5ab340ab026dd0a77a06fd8d0538722cb",
+                                "attested":  true
+                            }
+                        ]
+}

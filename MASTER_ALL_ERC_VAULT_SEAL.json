@@ -1,0 +1,62 @@
+{
+    "Protocol":  "ROBDOENET-MASTER-ALL-ERC-20-721-1155-VAULT",
+    "TimestampUTC":  "2026-12-17T21:26:57Z",
+    "Ticks":  5193936489240,
+    "MasterRoot":  "0xcb17665c87b728d93b9343f32d4fb2afb13229ea21726a509f097088f80bebbd",
+    "Contract":  "0x4770B171ddBa3db43a32b95f8E294816487a3CA3",
+    "EcosystemRoots":  {
+                           "C:\\Tron-grid":  "26087021ad7f6746219530499807de7005c2ea5287e97a003109c117a4e34e19",
+                           "C:\\SPACE":  "58134af9a3cd3a9a31227a33e4550e3cd8da5dceabb6116e4f16ad39eae5df12",
+                           "C:\\bitcoin-erc721":  "3f423394ab1616b718ef9c0a755c7395cb21dcda16337cf29199bbfa4cf84f4c",
+                           "C:\\RobclawD":  "1d6e78d5573f41027c0f0c062fdbe621417ee2aa1d46a91c0c085dbe53a44c40",
+                           "C:\\diamond-gh":  "41da4399bdafacdcf0786b667b96d2743d3ce30d0e082d93b8b61944059863ff",
+                           "C:\\Users\\xyoai\\BioMerkleOracle":  "56f9bc2e5fe18495a6dd0f2c69702f451aed36f6084e7c26daa2eb502346b842"
+                       },
+    "MintedBundles":  [
+                          {
+                              "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                              "Label":  "Node_1_Primary",
+                              "ERC20_RGEO":  "3000000000000000000000000",
+                              "ERC721_Deeds":  [
+                                                   1,
+                                                   2,
+                                                   3,
+                                                   4,
+                                                   5,
+                                                   6
+                                               ],
+                              "ERC1155_Tiers":  "101x101, 625x625, 777x777, 1296x1296",
+                              "TxHash":  "0x61a6c81e883c06036d444f155283a351688e16cc1499750a9aafa18e09848ee5"
+                          },
+                          {
+                              "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                              "Label":  "Node_2_Secondary",
+                              "ERC20_RGEO":  "3000000000000000000000000",
+                              "ERC721_Deeds":  [
+                                                   7,
+                                                   8,
+                                                   9,
+                                                   10,
+                                                   11,
+                                                   12
+                                               ],
+                              "ERC1155_Tiers":  "101x101, 625x625, 777x777, 1296x1296",
+                              "TxHash":  "0x80cb1d1f22b8d9341f074be3ebfe5ce923297e7c4af125ff4945950b90495fa2"
+                          },
+                          {
+                              "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                              "Label":  "Node_3_Tertiary",
+                              "ERC20_RGEO":  "3000000000000000000000000",
+                              "ERC721_Deeds":  [
+                                                   13,
+                                                   14,
+                                                   15,
+                                                   16,
+                                                   17,
+                                                   18
+                                               ],
+                              "ERC1155_Tiers":  "101x101, 625x625, 777x777, 1296x1296",
+                              "TxHash":  "0x330b0543ecfdeb999c3e217f5238cf51b4e0fa2108c9ec94ef93a5e3f9a849e7"
+                          }
+                      ]
+}

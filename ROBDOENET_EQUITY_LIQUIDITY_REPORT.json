@@ -1,0 +1,160 @@
+﻿{
+    "timestamp_utc":  "2026-12-19T16:42:21Z",
+    "jurisdiction_currency":  "AUD",
+    "reference_spot_eth_aud":  2419.11,
+    "reference_spot_eth_usd":  1562.05,
+    "summary":  {
+                    "treasury_equity_units":  21000.000000000000000000,
+                    "pool_share_percent":  25.00,
+                    "external_fiat_liquid_aud":  0,
+                    "notional_parity_aud":  67735080.00,
+                    "total_ecosystem_units":  28000.000000000000000000,
+                    "pool_liquidity_units":  7000.000000000000000000,
+                    "notional_parity_usd":  43737400.00,
+                    "treasury_share_percent":  75.00
+                },
+    "pools":  [
+                  {
+                      "ChainId":  "31337",
+                      "Role":  "1of1-Root",
+                      "Contract":  "RobDoe-1of1-Root",
+                      "Address":  "0x68cAd734a0ff70C35bEB2B6D76aB329B82BE8A30",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31337",
+                      "Role":  "1of1-COM",
+                      "Contract":  "RobDoe-COM-1of1",
+                      "Address":  "0x848DEfD2C16C90562D0BDFc0b41492455b9a178c",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31337",
+                      "Role":  "Protocol-Liquidity",
+                      "Contract":  "SovereignToken20",
+                      "Address":  "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31337",
+                      "Role":  "Registry-Reserve",
+                      "Contract":  "SovereignDomainRegV2",
+                      "Address":  "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31337",
+                      "Role":  "NFT-Vault",
+                      "Contract":  "RobDoeNFT",
+                      "Address":  "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31337",
+                      "Role":  "Lattice-Pool",
+                      "Contract":  "SovereignLattice1155",
+                      "Address":  "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31337",
+                      "Role":  "Archive-Vault",
+                      "Contract":  "SovereignFullArchive",
+                      "Address":  "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31337",
+                      "Role":  "Equilibrium-Engine",
+                      "Contract":  "SovereignEquilibrium",
+                      "Address":  "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31334",
+                      "Role":  "Protocol-Liquidity",
+                      "Contract":  "SovereignToken20",
+                      "Address":  "0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31334",
+                      "Role":  "Registry-Reserve",
+                      "Contract":  "SovereignDomainRegV2",
+                      "Address":  "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31334",
+                      "Role":  "NFT-Vault",
+                      "Contract":  "RobDoeNFT",
+                      "Address":  "0x0DCd1Bf9A1b36cE34237eEaFef220932846BCD82",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31334",
+                      "Role":  "Lattice-Pool",
+                      "Contract":  "SovereignLattice1155",
+                      "Address":  "0x9A676e781A523b5d0C0e43731313A708CB607508",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31334",
+                      "Role":  "Archive-Vault",
+                      "Contract":  "SovereignFullArchive",
+                      "Address":  "0x0B306BF915C4d645ff596e518fAf3F9669b97016",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  },
+                  {
+                      "ChainId":  "31334",
+                      "Role":  "Equilibrium-Engine",
+                      "Contract":  "SovereignEquilibrium",
+                      "Address":  "0x959922bE3CAee4b8Cd9a407cc3ac1C251C2007B1",
+                      "NativeUnits":  500.000000000000000000,
+                      "NotionalAUD":  1209555.00
+                  }
+              ],
+    "wallets":  [
+                    {
+                        "ChainId":  "31337",
+                        "WalletRole":  "Treasury-Custody",
+                        "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "NativeUnits":  500.000000000000000000,
+                        "NotionalAUD":  1209555.00
+                    },
+                    {
+                        "ChainId":  "31337",
+                        "WalletRole":  "Deployer-Reserve",
+                        "Address":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                        "NativeUnits":  10000.000000000000000000,
+                        "NotionalAUD":  24191100.00
+                    },
+                    {
+                        "ChainId":  "31334",
+                        "WalletRole":  "Treasury-Custody",
+                        "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "NativeUnits":  500.000000000000000000,
+                        "NotionalAUD":  1209555.00
+                    },
+                    {
+                        "ChainId":  "31334",
+                        "WalletRole":  "Deployer-Reserve",
+                        "Address":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                        "NativeUnits":  10000.000000000000000000,
+                        "NotionalAUD":  24191100.00
+                    }
+                ]
+}

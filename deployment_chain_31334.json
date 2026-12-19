@@ -1,6 +1,6 @@
-{
+﻿{
     "chain_id":  31334,
-    "rpc_url":  "http://127.0.0.1:8546",
+    "rpc_url":  "http://127.0.0.1:31334",
     "deployer":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
     "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
     "master_root":  "0xeab510b0203cf21ae6029e95d7a4475b604a57838f0d9d0666fc6f31f6807e1e",

@@ -1,0 +1,166 @@
+﻿{
+    "Protocol":  "ROBDOENET-GEO-EVEN-TRI-TOKEN-V1",
+    "TimestampUTC":  "2026-12-17T21:12:20Z",
+    "Ticks":  5185166522977,
+    "GeoEcosystemDirs":  [
+                             "C:\\Tron-grid",
+                             "C:\\SPACE",
+                             "C:\\bitcoin-erc721",
+                             "C:\\Users\\xyoai\\BioMerkleOracle"
+                         ],
+    "IngestedAudits":  {
+                           "biomerkle_sha256_audit.json":  "16a1f99f82afd4c6278500782a7f3a794f1aae6fae422122b41f599a8fb9e308",
+                           "wushu_taichi_sidecar_posture.json":  "1a0408c989b86b4afdc5c257e48e202dca789415f74dcdd2f7cf210ae837c62c"
+                       },
+    "GeoProofRoot":  "0xe06aed00cb72c74a155a191bff51b9e690da3b1c18cb931e11623d19d76ab872",
+    "Contract":  "0xA55c4f9C94F74d8902D78F15E7F2790e6EbA8AC6",
+    "EvenDistribution":  [
+                             {
+                                 "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                 "Role":  "Node_1_Primary",
+                                 "ShareRatio":  "1/3 (33.333%)",
+                                 "ERC20_RGEO":  "1000000000000000000000000",
+                                 "ERC721_Deed":  1,
+                                 "ERC1155_625":  {
+                                                     "Amount":  625,
+                                                     "TokenId":  625
+                                                 },
+                                 "GeoProofRoot":  "0xe06aed00cb72c74a155a191bff51b9e690da3b1c18cb931e11623d19d76ab872",
+                                 "TxHash":  "0x17d876c12493be6558c1f81042a385b7330edceee4a66db48e96acffa7d7cf39"
+                             },
+                             {
+                                 "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                 "Role":  "Node_2_Secondary",
+                                 "ShareRatio":  "1/3 (33.333%)",
+                                 "ERC20_RGEO":  "1000000000000000000000000",
+                                 "ERC721_Deed":  2,
+                                 "ERC1155_625":  {
+                                                     "Amount":  625,
+                                                     "TokenId":  625
+                                                 },
+                                 "GeoProofRoot":  "0xe06aed00cb72c74a155a191bff51b9e690da3b1c18cb931e11623d19d76ab872",
+                                 "TxHash":  "0x9a05887b28cee91dc7d45933ec921efa5b51d79b601dbf03ae52c6b16948cd4a"
+                             },
+                             {
+                                 "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                 "Role":  "Node_3_Tertiary",
+                                 "ShareRatio":  "1/3 (33.333%)",
+                                 "ERC20_RGEO":  "1000000000000000000000000",
+                                 "ERC721_Deed":  3,
+                                 "ERC1155_625":  {
+                                                     "Amount":  625,
+                                                     "TokenId":  625
+                                                 },
+                                 "GeoProofRoot":  "0xe06aed00cb72c74a155a191bff51b9e690da3b1c18cb931e11623d19d76ab872",
+                                 "TxHash":  "0xb3108719bc61f44fd2490bb714036862a99dd485ddaeda338272c7d47696613a"
+                             }
+                         ],
+    "yinyang_bft_dag":  {
+                            "schema":  "ROBDOENET-YINYANG-BFT-BTREE-DAG-V1",
+                            "taijitu_root":  "0x2508f4c060d9452b1974051d456acca5d8b974880727404e2128a05bd26f4568",
+                            "yin_dag_root":  "0xf6fe312ce9ced8b2bb8de953f7c51bc36df6dfb831439a0be884478512a7e64a",
+                            "yang_dag_root":  "0xee26e1b7fde276b24822a4fe066e330e0c1221eeae02bd67cf2657b97345aac1",
+                            "btree_root":  "0x3a31be89b7604f5d72818180c16fba013c7d050aaeda6841a9b15595cf18454c",
+                            "bft_quorum":  "100 / 100 (Threshold \u003e= 67)",
+                            "bound_utc":  "2026-12-19T15:19:10Z"
+                        },
+    "web3_gateway_uns":  {
+                             "gateway_ip":  "34.68.218.70",
+                             "http_status":  "301",
+                             "https_status":  "000",
+                             "unstoppable_domains":  {
+                                                         "standard":  "UNS-ERC721 (Polygon / Ethereum Mainnet)",
+                                                         "resolver_api":  "https://unstoppabledomains.com",
+                                                         "dns_a_target":  "34.68.218.70",
+                                                         "api_reachable":  true
+                                                     },
+                             "multi_token_matrix":  {
+                                                        "erc20":  "Sovereign21DomainRegistry / Treasury Fungible Layer",
+                                                        "erc721":  "SovereignCom1of1 / SovereignDotComRegistry / SovereignOneOfOne / UNS Domains",
+                                                        "erc1155":  "GeoMultiVault Semi-Fungible Batch \u0026 Spatial Coordinate Layer"
+                                                    },
+                             "sealed_utc":  "2026-12-19T16:19:06Z"
+                         },
+    "multi_chain_quorum":  [
+                               {
+                                   "chain_id":  "8545",
+                                   "rpc":  "http://127.0.0.1:8545",
+                                   "label":  "Standard EVM / Hardhat / Anvil Primary",
+                                   "state_root":  "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+                                   "lock_file":  "anvil_8545_locked.json",
+                                   "lock_sha256":  "d5899598ab645442f0ceb601a2a5305777946ae643ce929f8034a016d36c2f75"
+                               },
+                               {
+                                   "chain_id":  "8485",
+                                   "rpc":  "http://127.0.0.1:8485",
+                                   "label":  "Custom EVM Sidechain / Bridge Node",
+                                   "state_root":  "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+                                   "lock_file":  "anvil_8485_locked.json",
+                                   "lock_sha256":  "25b3500ee940bfcba6dace0d46be9cf6917ffd24d5f09bb8c1b52039294fb548"
+                               },
+                               {
+                                   "chain_id":  "31337",
+                                   "rpc":  "http://127.0.0.1:31337",
+                                   "label":  "Foundry Sovereign Primary (1of1 / Registry)",
+                                   "state_root":  "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+                                   "lock_file":  "anvil_31337_locked.json",
+                                   "lock_sha256":  "47f446bb62ebf51e8dd69aa7585fac6a4d64b7e4089eb12e8d865f6c68369e9c"
+                               },
+                               {
+                                   "chain_id":  "31334",
+                                   "rpc":  "http://127.0.0.1:31334",
+                                   "label":  "Foundry BFT Quorum \u0026 Treasury Chain",
+                                   "state_root":  "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+                                   "lock_file":  "anvil_31334_locked.json",
+                                   "lock_sha256":  "a98d142ebbbcc6c9ea9a1e26dc2434816d0e7e918ab01acf5ae0af28853dfb84"
+                               }
+                           ],
+    "bft_chrono_oracle":  {
+                              "chrono_root":  "0x4b8a6adbd61512782a18f7783d326a6a0fe24c63bc31bafa55f49171c64c3494",
+                              "epoch_72d":  "5 / 5 (Ratio=0.912252)",
+                              "circadian_phase":  "0.140483 (DEEP_NOCTURNAL_CONSOLIDATION)",
+                              "arcsec_pos":  1273255.74,
+                              "chains_live":  "4 / 4",
+                              "updated_utc":  "2026-12-19T16:22:17Z"
+                          },
+    "bft_oracle_1of1_shuffle":  {
+                                    "shuffle_root":  "0xdd5b340630c23d619efa8ab5eda2e30c06694687a3790e0c14fc7d6054672627",
+                                    "erc721_1of1_seal":  "0x98a069032197094ab6eb96330017d047305bce2a76dde3f3280ea17e27604b7a",
+                                    "units_shuffled":  28000,
+                                    "engines_count":  4,
+                                    "sealed_utc":  "2026-12-19T16:48:30Z"
+                                },
+    "sator_9x9_1296000arc":  {
+                                 "arc_9x9_root":  "0x71a03e6531d6e649e45507bb74da639e4b6ffc8f7110ea17275f0a95c1c3293b",
+                                 "identity_equation":  "9x9(636.406) = 1,296,000 ARCs",
+                                 "line_arc_sum":  "144,000 ARCs (40 deg per row/col/diag)",
+                                 "total_circle_arcs":  "1,296,000 ARCs (360 deg)",
+                                 "sealed_utc":  "2026-12-19T17:04:24Z"
+                             },
+    "master_btree_rollup":  {
+                                "schema":  "ROBDOENET-MASTER-BTREE-ROOTHASH-V3",
+                                "btree_roothash":  "0xb2cb097e338a2f087aa201ef5dfb0677da32edfe3e23e006326a380a08b34efc",
+                                "consensus_bind_256":  "0x6f26a3b441b9cfe84822248344f58319e72c5e618138a7f3d18a33c805994498",
+                                "signature_engine":  "PURE-PS5.1-SECP256K1-RFC6979",
+                                "secp256k1_signature":  "0x626b4417af672ac8a4750f7c48d05d60e382870e2c74f550962ff7ed9a2331a022a036ec0fdac6a6e7f15347cec0a093a3842b8e511bd5095cc2217c5a960d3b1c",
+                                "order_t":  4,
+                                "total_indexed_keys":  5969,
+                                "leaf_bucket_nodes":  853,
+                                "leaf_fill_pct":  99.97,
+                                "tree_height":  5,
+                                "live_chains_bound":  4,
+                                "sealed_utc":  "2026-12-19T17:33:21Z"
+                            },
+    "merkle_dag_seal":  {
+                            "schema":  "ROBDOENET.COM-MERKLE-DAG-17SAT-ROYALUK-SEAL-V2",
+                            "merkle_dag_roothash":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90",
+                            "secp256k1_signature":  "0x9e9608a1b4904d8468505e138fe6437488e3c61b79faf51747c35ee8d626d8b269328148484ea5484f5378df8b77ff498bbaaf51abfc8e9024ca1aaa8e22399e1b",
+                            "btree_roothash":  "0xb2cb097e338a2f087aa201ef5dfb0677da32edfe3e23e006326a380a08b34efc",
+                            "satellites_attested":  17,
+                            "satellites_live":  10,
+                            "royal_uk_tls_thumb":  "067A2A609C2FCF6DCF2C3E7A101084877E74FE34",
+                            "dag_vertices":  21,
+                            "dag_edges":  38,
+                            "sealed_utc":  "2026-12-19T17:42:29Z"
+                        }
+}

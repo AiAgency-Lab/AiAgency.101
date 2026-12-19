@@ -1,0 +1,658 @@
+﻿{
+    "schema":  "ROBDOENET.COM-MERKLE-DAG-17SAT-ROYALUK-SEAL-V2",
+    "domain":  "robdoenet.com",
+    "timestamp_utc":  "2026-12-19T17:42:29Z",
+    "merkle_dag_roothash":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90",
+    "secp256k1_signature":  "0x9e9608a1b4904d8468505e138fe6437488e3c61b79faf51747c35ee8d626d8b269328148484ea5484f5378df8b77ff498bbaaf51abfc8e9024ca1aaa8e22399e1b",
+    "signer_authority":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "btree_roothash":  "0xb2cb097e338a2f087aa201ef5dfb0677da32edfe3e23e006326a380a08b34efc",
+    "consensus_binding_256":  "0x6f26a3b441b9cfe84822248344f58319e72c5e618138a7f3d18a33c805994498",
+    "total_indexed_keys":  5969,
+    "satellite_witness_count":  17,
+    "satellite_live_count":  10,
+    "royal_uk_witness":  {
+                             "domain":  "royal.uk",
+                             "url":  "https://royal.uk",
+                             "status":  "LIVE",
+                             "body_sha":  "0x116c08da26b475e2958671369c0a6dd5b3a6b389c112082d65e235ded008911f",
+                             "bytes":  64607,
+                             "http_date":  "Sat, 19 Dec 2026 17:42:37 GMT",
+                             "tls_thumb":  "067A2A609C2FCF6DCF2C3E7A101084877E74FE34",
+                             "tls_subject":  "CN=royal.uk, O=Royal Household, L=London, C=GB",
+                             "dag_cid":  "0x972bdd8c4eca585385d9dc9835e8c02ce8fc2e5da22bc294cfabca6477afe483"
+                         },
+    "satellite_witnesses":  [
+                                {
+                                    "id":  "sat_01_goes_xray",
+                                    "name":  "NOAA GOES X-Ray Flux",
+                                    "url":  "https://noaa.gov",
+                                    "status":  "FALLBACK_ANCHOR",
+                                    "body_sha":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                                    "bytes":  0,
+                                    "cert_thumb":  "NONE",
+                                    "dag_cid":  "0x73059d02bf61c6fe7a76375d42846b841a94e38abe3cdcbce7efde1f94c88ae1"
+                                },
+                                {
+                                    "id":  "sat_02_goes_mag",
+                                    "name":  "NOAA GOES Magnetometer",
+                                    "url":  "https://noaa.gov",
+                                    "status":  "FALLBACK_ANCHOR",
+                                    "body_sha":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                                    "bytes":  0,
+                                    "cert_thumb":  "NONE",
+                                    "dag_cid":  "0x592426933ac8be567e0c9b1830af47e1b04b38349a228f8ee31d083e2aea9479"
+                                },
+                                {
+                                    "id":  "sat_03_goes_protons",
+                                    "name":  "NOAA GOES Integral Protons",
+                                    "url":  "https://noaa.gov",
+                                    "status":  "FALLBACK_ANCHOR",
+                                    "body_sha":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                                    "bytes":  0,
+                                    "cert_thumb":  "NONE",
+                                    "dag_cid":  "0xc708ac2524922b781702c6dbc67ccadf99d79f6d84c2c2767e68815a3725f201"
+                                },
+                                {
+                                    "id":  "sat_04_goes_electrons",
+                                    "name":  "NOAA GOES Integral Electrons",
+                                    "url":  "https://noaa.gov",
+                                    "status":  "FALLBACK_ANCHOR",
+                                    "body_sha":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                                    "bytes":  0,
+                                    "cert_thumb":  "NONE",
+                                    "dag_cid":  "0x6dd47cb1b463327d458be9ac99947bf8670296ebc811516e8c4fa14b1b8fd57c"
+                                },
+                                {
+                                    "id":  "sat_05_dscovr_plasma",
+                                    "name":  "DSCOVR L1 Solar Wind Plasma",
+                                    "url":  "https://noaa.gov",
+                                    "status":  "FALLBACK_ANCHOR",
+                                    "body_sha":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                                    "bytes":  0,
+                                    "cert_thumb":  "NONE",
+                                    "dag_cid":  "0x44e224d670b795699a7b7bbb491a827d162f9942e26b2934a6d4ddf19dd2e77e"
+                                },
+                                {
+                                    "id":  "sat_06_dscovr_mag",
+                                    "name":  "DSCOVR L1 Solar Wind Mag",
+                                    "url":  "https://noaa.gov",
+                                    "status":  "FALLBACK_ANCHOR",
+                                    "body_sha":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                                    "bytes":  0,
+                                    "cert_thumb":  "NONE",
+                                    "dag_cid":  "0xc8a3c5659a645d843360ba4c141f39839048fb19a1cae14ba6abc0953c3fcf37"
+                                },
+                                {
+                                    "id":  "sat_07_planetary_kp",
+                                    "name":  "NOAA Planetary K-Index",
+                                    "url":  "https://noaa.gov",
+                                    "status":  "FALLBACK_ANCHOR",
+                                    "body_sha":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                                    "bytes":  0,
+                                    "cert_thumb":  "NONE",
+                                    "dag_cid":  "0x3b41246b80daa0509beeec36d2fbe0bf39de8f24acbf94eb0c70b953ed0b56ec"
+                                },
+                                {
+                                    "id":  "sat_08_tle_stations",
+                                    "name":  "CelesTrak Space Stations",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0xd5c186286dc624a69677baf9d4b634d08605b8c0520681878bceccb2c7e8c6bd",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0x6f3ca6287ad625f5cc97f93693e5a7e31c01414e014747aabc9cbfa88b6e9170"
+                                },
+                                {
+                                    "id":  "sat_09_tle_gps",
+                                    "name":  "CelesTrak GPS Operational",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0xde836c986e0be6c523d2bd63f5215c18f06bfdb096a1a17341d4ebd67cdb7993",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0xa8bd68cd773a68a4021f8fd6790b9e6787b61f60fc5742316eae148ff6922439"
+                                },
+                                {
+                                    "id":  "sat_10_tle_galileo",
+                                    "name":  "CelesTrak Galileo GNSS",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0x0808071c91c46112c3b57de0f2f62ae98cb6f289f32f31b96e4d69a489a9d00c",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0x9d6ce891966cbd9e85d7302422c4d245f13c8d473e8d3609ab24b10f97edb327"
+                                },
+                                {
+                                    "id":  "sat_11_tle_glonass",
+                                    "name":  "CelesTrak GLONASS GNSS",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0x0936783f42abbb7eb21025c4db64ea072b383d049a4b100de7d8768e0db02424",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0xbf15cb7b842ceb2de39c21a4d79717dee09bdec177636328540cf6d1f3cbad9e"
+                                },
+                                {
+                                    "id":  "sat_12_tle_beidou",
+                                    "name":  "CelesTrak BeiDou GNSS",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0xbc12fefa3fa5e62504132f814e98cf4d26aea1c3363fbd1201db25538b1942d7",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0xe64b74a15052fc7686826f869d9530a03f46dd0d7e7973cb26d0b972a562fb2c"
+                                },
+                                {
+                                    "id":  "sat_13_tle_starlink",
+                                    "name":  "CelesTrak Starlink LEO",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0xef4785af199e98f480285951ee8a0fa4d15d8b7d0fce49d2492d4d926f5185eb",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0x3331e3a9cefa147c462367ab6d2be688b97ce927bb7a1d4db49c3b2d24d4f937"
+                                },
+                                {
+                                    "id":  "sat_14_tle_iridium",
+                                    "name":  "CelesTrak Iridium-NEXT LEO",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0x6be130ff797b7b53b74fa6af0b5d709d6f0d540891a14a629c35e3737a81049a",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0x1f42d02fea4d2a1d814a09eb688b917e4361d97b6c56a144a31a36619a4b2a48"
+                                },
+                                {
+                                    "id":  "sat_15_tle_goes",
+                                    "name":  "CelesTrak GOES Geostationary",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0x1b70fb408fa2bfb1d31ce7252bbebc9188ad2738936d7dbc08abc86b553b74fc",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0x540b94582344bf3817ee860f7b4efb7aa56b77ffe7001f8be047b00caab6d7e9"
+                                },
+                                {
+                                    "id":  "sat_16_tle_noaa",
+                                    "name":  "CelesTrak NOAA Polar Orbit",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0x6e3c5a9407be6c67e50aa8ba735781928fa618ddf94d37a9209897f3541ee3c1",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0x9426b362ea5678c2dfc5871b1b9af31d232be2ab1b37f61da613deda32b8a28c"
+                                },
+                                {
+                                    "id":  "sat_17_tle_weather",
+                                    "name":  "CelesTrak Weather Satellites",
+                                    "url":  "https://celestrak.org",
+                                    "status":  "LIVE",
+                                    "body_sha":  "0x3f46fdcf74dec7cd9f1c11bda4abfc255f1c2611b0067163f659307e9c83f38f",
+                                    "bytes":  9452,
+                                    "cert_thumb":  "B6FDCABBB223B02B22B29AC631F01F420273DAD0",
+                                    "dag_cid":  "0xee6a3669ed48da8a59ce61bef4b56ec8f1989d3d6d65056ec948a396c4dca08b"
+                                }
+                            ],
+    "dag_vertex_count":  21,
+    "dag_edge_count":  38,
+    "vertices":  [
+                     {
+                         "node_id":  "dag_genesis",
+                         "layer":  0,
+                         "cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                         "parents":  [
+
+                                     ],
+                         "payload_hash":  "0x293ce18a24d1cd6ad79c22d22eeec3ef359caf215c55234b370c921b6b2826ce",
+                         "summary":  "robdoenet.com Sovereign Authority Genesis"
+                     },
+                     {
+                         "node_id":  "dag_btree_v3",
+                         "layer":  1,
+                         "cid":  "0xedf5a1c83708b10901fd0480b0ca80932814209297083997121b68f6aac93ce5",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x4e912ec10be321e1219a7f797872f4a2cfcd5946ab8e37218f6d2df1e81e60e9",
+                         "summary":  "Order t=4 B-Tree (5969 keys)"
+                     },
+                     {
+                         "node_id":  "sat_01_goes_xray",
+                         "layer":  1,
+                         "cid":  "0x73059d02bf61c6fe7a76375d42846b841a94e38abe3cdcbce7efde1f94c88ae1",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                         "summary":  "NOAA GOES X-Ray Flux [FALLBACK_ANCHOR | 0 B]"
+                     },
+                     {
+                         "node_id":  "sat_02_goes_mag",
+                         "layer":  1,
+                         "cid":  "0x592426933ac8be567e0c9b1830af47e1b04b38349a228f8ee31d083e2aea9479",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                         "summary":  "NOAA GOES Magnetometer [FALLBACK_ANCHOR | 0 B]"
+                     },
+                     {
+                         "node_id":  "sat_03_goes_protons",
+                         "layer":  1,
+                         "cid":  "0xc708ac2524922b781702c6dbc67ccadf99d79f6d84c2c2767e68815a3725f201",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                         "summary":  "NOAA GOES Integral Protons [FALLBACK_ANCHOR | 0 B]"
+                     },
+                     {
+                         "node_id":  "sat_04_goes_electrons",
+                         "layer":  1,
+                         "cid":  "0x6dd47cb1b463327d458be9ac99947bf8670296ebc811516e8c4fa14b1b8fd57c",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                         "summary":  "NOAA GOES Integral Electrons [FALLBACK_ANCHOR | 0 B]"
+                     },
+                     {
+                         "node_id":  "sat_05_dscovr_plasma",
+                         "layer":  1,
+                         "cid":  "0x44e224d670b795699a7b7bbb491a827d162f9942e26b2934a6d4ddf19dd2e77e",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                         "summary":  "DSCOVR L1 Solar Wind Plasma [FALLBACK_ANCHOR | 0 B]"
+                     },
+                     {
+                         "node_id":  "sat_06_dscovr_mag",
+                         "layer":  1,
+                         "cid":  "0xc8a3c5659a645d843360ba4c141f39839048fb19a1cae14ba6abc0953c3fcf37",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                         "summary":  "DSCOVR L1 Solar Wind Mag [FALLBACK_ANCHOR | 0 B]"
+                     },
+                     {
+                         "node_id":  "sat_07_planetary_kp",
+                         "layer":  1,
+                         "cid":  "0x3b41246b80daa0509beeec36d2fbe0bf39de8f24acbf94eb0c70b953ed0b56ec",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x4d8be1dbc36bd842f7680936df66fa6b139ff4456ecccc5c2a84812201a44842",
+                         "summary":  "NOAA Planetary K-Index [FALLBACK_ANCHOR | 0 B]"
+                     },
+                     {
+                         "node_id":  "sat_08_tle_stations",
+                         "layer":  1,
+                         "cid":  "0x6f3ca6287ad625f5cc97f93693e5a7e31c01414e014747aabc9cbfa88b6e9170",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0xd5c186286dc624a69677baf9d4b634d08605b8c0520681878bceccb2c7e8c6bd",
+                         "summary":  "CelesTrak Space Stations [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "sat_09_tle_gps",
+                         "layer":  1,
+                         "cid":  "0xa8bd68cd773a68a4021f8fd6790b9e6787b61f60fc5742316eae148ff6922439",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0xde836c986e0be6c523d2bd63f5215c18f06bfdb096a1a17341d4ebd67cdb7993",
+                         "summary":  "CelesTrak GPS Operational [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "sat_10_tle_galileo",
+                         "layer":  1,
+                         "cid":  "0x9d6ce891966cbd9e85d7302422c4d245f13c8d473e8d3609ab24b10f97edb327",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x0808071c91c46112c3b57de0f2f62ae98cb6f289f32f31b96e4d69a489a9d00c",
+                         "summary":  "CelesTrak Galileo GNSS [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "sat_11_tle_glonass",
+                         "layer":  1,
+                         "cid":  "0xbf15cb7b842ceb2de39c21a4d79717dee09bdec177636328540cf6d1f3cbad9e",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x0936783f42abbb7eb21025c4db64ea072b383d049a4b100de7d8768e0db02424",
+                         "summary":  "CelesTrak GLONASS GNSS [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "sat_12_tle_beidou",
+                         "layer":  1,
+                         "cid":  "0xe64b74a15052fc7686826f869d9530a03f46dd0d7e7973cb26d0b972a562fb2c",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0xbc12fefa3fa5e62504132f814e98cf4d26aea1c3363fbd1201db25538b1942d7",
+                         "summary":  "CelesTrak BeiDou GNSS [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "sat_13_tle_starlink",
+                         "layer":  1,
+                         "cid":  "0x3331e3a9cefa147c462367ab6d2be688b97ce927bb7a1d4db49c3b2d24d4f937",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0xef4785af199e98f480285951ee8a0fa4d15d8b7d0fce49d2492d4d926f5185eb",
+                         "summary":  "CelesTrak Starlink LEO [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "sat_14_tle_iridium",
+                         "layer":  1,
+                         "cid":  "0x1f42d02fea4d2a1d814a09eb688b917e4361d97b6c56a144a31a36619a4b2a48",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x6be130ff797b7b53b74fa6af0b5d709d6f0d540891a14a629c35e3737a81049a",
+                         "summary":  "CelesTrak Iridium-NEXT LEO [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "sat_15_tle_goes",
+                         "layer":  1,
+                         "cid":  "0x540b94582344bf3817ee860f7b4efb7aa56b77ffe7001f8be047b00caab6d7e9",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x1b70fb408fa2bfb1d31ce7252bbebc9188ad2738936d7dbc08abc86b553b74fc",
+                         "summary":  "CelesTrak GOES Geostationary [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "sat_16_tle_noaa",
+                         "layer":  1,
+                         "cid":  "0x9426b362ea5678c2dfc5871b1b9af31d232be2ab1b37f61da613deda32b8a28c",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x6e3c5a9407be6c67e50aa8ba735781928fa618ddf94d37a9209897f3541ee3c1",
+                         "summary":  "CelesTrak NOAA Polar Orbit [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "sat_17_tle_weather",
+                         "layer":  1,
+                         "cid":  "0xee6a3669ed48da8a59ce61bef4b56ec8f1989d3d6d65056ec948a396c4dca08b",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x3f46fdcf74dec7cd9f1c11bda4abfc255f1c2611b0067163f659307e9c83f38f",
+                         "summary":  "CelesTrak Weather Satellites [LIVE | 9452 B]"
+                     },
+                     {
+                         "node_id":  "dag_witness_royal_uk",
+                         "layer":  1,
+                         "cid":  "0x972bdd8c4eca585385d9dc9835e8c02ce8fc2e5da22bc294cfabca6477afe483",
+                         "parents":  [
+                                         "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca"
+                                     ],
+                         "payload_hash":  "0x116c08da26b475e2958671369c0a6dd5b3a6b389c112082d65e235ded008911f",
+                         "summary":  "royal.uk TLS Witness [LIVE | Cert=067A2A609C2FCF6DCF2C3E7A101084877E74FE34]"
+                     },
+                     {
+                         "node_id":  "dag_frontier_root",
+                         "layer":  2,
+                         "cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90",
+                         "parents":  [
+                                         "0x1f42d02fea4d2a1d814a09eb688b917e4361d97b6c56a144a31a36619a4b2a48",
+                                         "0x3331e3a9cefa147c462367ab6d2be688b97ce927bb7a1d4db49c3b2d24d4f937",
+                                         "0x3b41246b80daa0509beeec36d2fbe0bf39de8f24acbf94eb0c70b953ed0b56ec",
+                                         "0x44e224d670b795699a7b7bbb491a827d162f9942e26b2934a6d4ddf19dd2e77e",
+                                         "0x540b94582344bf3817ee860f7b4efb7aa56b77ffe7001f8be047b00caab6d7e9",
+                                         "0x592426933ac8be567e0c9b1830af47e1b04b38349a228f8ee31d083e2aea9479",
+                                         "0x6dd47cb1b463327d458be9ac99947bf8670296ebc811516e8c4fa14b1b8fd57c",
+                                         "0x6f3ca6287ad625f5cc97f93693e5a7e31c01414e014747aabc9cbfa88b6e9170",
+                                         "0x73059d02bf61c6fe7a76375d42846b841a94e38abe3cdcbce7efde1f94c88ae1",
+                                         "0x9426b362ea5678c2dfc5871b1b9af31d232be2ab1b37f61da613deda32b8a28c",
+                                         "0x972bdd8c4eca585385d9dc9835e8c02ce8fc2e5da22bc294cfabca6477afe483",
+                                         "0x9d6ce891966cbd9e85d7302422c4d245f13c8d473e8d3609ab24b10f97edb327",
+                                         "0xa8bd68cd773a68a4021f8fd6790b9e6787b61f60fc5742316eae148ff6922439",
+                                         "0xbf15cb7b842ceb2de39c21a4d79717dee09bdec177636328540cf6d1f3cbad9e",
+                                         "0xc708ac2524922b781702c6dbc67ccadf99d79f6d84c2c2767e68815a3725f201",
+                                         "0xc8a3c5659a645d843360ba4c141f39839048fb19a1cae14ba6abc0953c3fcf37",
+                                         "0xe64b74a15052fc7686826f869d9530a03f46dd0d7e7973cb26d0b972a562fb2c",
+                                         "0xedf5a1c83708b10901fd0480b0ca80932814209297083997121b68f6aac93ce5",
+                                         "0xee6a3669ed48da8a59ce61bef4b56ec8f1989d3d6d65056ec948a396c4dca08b"
+                                     ],
+                         "payload_hash":  "0x03ecffd2b12251cea71d9389e30cf51007053371fea0186a4742722779e4ea50",
+                         "summary":  "Canonical Multi-Chain + B-Tree + 17 Satellites + royal.uk Frontier Root"
+                     }
+                 ],
+    "edges":  [
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "dag_btree_v3",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0xedf5a1c83708b10901fd0480b0ca80932814209297083997121b68f6aac93ce5"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_01_goes_xray",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x73059d02bf61c6fe7a76375d42846b841a94e38abe3cdcbce7efde1f94c88ae1"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_02_goes_mag",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x592426933ac8be567e0c9b1830af47e1b04b38349a228f8ee31d083e2aea9479"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_03_goes_protons",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0xc708ac2524922b781702c6dbc67ccadf99d79f6d84c2c2767e68815a3725f201"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_04_goes_electrons",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x6dd47cb1b463327d458be9ac99947bf8670296ebc811516e8c4fa14b1b8fd57c"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_05_dscovr_plasma",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x44e224d670b795699a7b7bbb491a827d162f9942e26b2934a6d4ddf19dd2e77e"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_06_dscovr_mag",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0xc8a3c5659a645d843360ba4c141f39839048fb19a1cae14ba6abc0953c3fcf37"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_07_planetary_kp",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x3b41246b80daa0509beeec36d2fbe0bf39de8f24acbf94eb0c70b953ed0b56ec"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_08_tle_stations",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x6f3ca6287ad625f5cc97f93693e5a7e31c01414e014747aabc9cbfa88b6e9170"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_09_tle_gps",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0xa8bd68cd773a68a4021f8fd6790b9e6787b61f60fc5742316eae148ff6922439"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_10_tle_galileo",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x9d6ce891966cbd9e85d7302422c4d245f13c8d473e8d3609ab24b10f97edb327"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_11_tle_glonass",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0xbf15cb7b842ceb2de39c21a4d79717dee09bdec177636328540cf6d1f3cbad9e"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_12_tle_beidou",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0xe64b74a15052fc7686826f869d9530a03f46dd0d7e7973cb26d0b972a562fb2c"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_13_tle_starlink",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x3331e3a9cefa147c462367ab6d2be688b97ce927bb7a1d4db49c3b2d24d4f937"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_14_tle_iridium",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x1f42d02fea4d2a1d814a09eb688b917e4361d97b6c56a144a31a36619a4b2a48"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_15_tle_goes",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x540b94582344bf3817ee860f7b4efb7aa56b77ffe7001f8be047b00caab6d7e9"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_16_tle_noaa",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x9426b362ea5678c2dfc5871b1b9af31d232be2ab1b37f61da613deda32b8a28c"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "sat_17_tle_weather",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0xee6a3669ed48da8a59ce61bef4b56ec8f1989d3d6d65056ec948a396c4dca08b"
+                  },
+                  {
+                      "from":  "dag_genesis",
+                      "to":  "dag_witness_royal_uk",
+                      "parent_cid":  "0xb1e449c1c470cee11a4e702739f829754db4e9d25e2e4d26394ba7ccdb5a38ca",
+                      "child_cid":  "0x972bdd8c4eca585385d9dc9835e8c02ce8fc2e5da22bc294cfabca6477afe483"
+                  },
+                  {
+                      "from":  "dag_btree_v3",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0xedf5a1c83708b10901fd0480b0ca80932814209297083997121b68f6aac93ce5",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_01_goes_xray",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x73059d02bf61c6fe7a76375d42846b841a94e38abe3cdcbce7efde1f94c88ae1",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_02_goes_mag",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x592426933ac8be567e0c9b1830af47e1b04b38349a228f8ee31d083e2aea9479",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_03_goes_protons",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0xc708ac2524922b781702c6dbc67ccadf99d79f6d84c2c2767e68815a3725f201",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_04_goes_electrons",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x6dd47cb1b463327d458be9ac99947bf8670296ebc811516e8c4fa14b1b8fd57c",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_05_dscovr_plasma",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x44e224d670b795699a7b7bbb491a827d162f9942e26b2934a6d4ddf19dd2e77e",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_06_dscovr_mag",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0xc8a3c5659a645d843360ba4c141f39839048fb19a1cae14ba6abc0953c3fcf37",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_07_planetary_kp",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x3b41246b80daa0509beeec36d2fbe0bf39de8f24acbf94eb0c70b953ed0b56ec",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_08_tle_stations",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x6f3ca6287ad625f5cc97f93693e5a7e31c01414e014747aabc9cbfa88b6e9170",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_09_tle_gps",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0xa8bd68cd773a68a4021f8fd6790b9e6787b61f60fc5742316eae148ff6922439",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_10_tle_galileo",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x9d6ce891966cbd9e85d7302422c4d245f13c8d473e8d3609ab24b10f97edb327",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_11_tle_glonass",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0xbf15cb7b842ceb2de39c21a4d79717dee09bdec177636328540cf6d1f3cbad9e",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_12_tle_beidou",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0xe64b74a15052fc7686826f869d9530a03f46dd0d7e7973cb26d0b972a562fb2c",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_13_tle_starlink",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x3331e3a9cefa147c462367ab6d2be688b97ce927bb7a1d4db49c3b2d24d4f937",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_14_tle_iridium",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x1f42d02fea4d2a1d814a09eb688b917e4361d97b6c56a144a31a36619a4b2a48",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_15_tle_goes",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x540b94582344bf3817ee860f7b4efb7aa56b77ffe7001f8be047b00caab6d7e9",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_16_tle_noaa",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x9426b362ea5678c2dfc5871b1b9af31d232be2ab1b37f61da613deda32b8a28c",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "sat_17_tle_weather",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0xee6a3669ed48da8a59ce61bef4b56ec8f1989d3d6d65056ec948a396c4dca08b",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  },
+                  {
+                      "from":  "dag_witness_royal_uk",
+                      "to":  "dag_frontier_root",
+                      "parent_cid":  "0x972bdd8c4eca585385d9dc9835e8c02ce8fc2e5da22bc294cfabca6477afe483",
+                      "child_cid":  "0x6d13ca742f4fb6ed3ff2a5783286640c08850c208c2d5fc17af795f36fc22b90"
+                  }
+              ]
+}

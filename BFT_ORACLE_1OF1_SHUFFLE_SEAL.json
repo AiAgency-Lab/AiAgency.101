@@ -1,0 +1,59 @@
+﻿{
+    "schema":  "ROBDOENET-BFT-ORACLE-1OF1-SHUFFLE-V1",
+    "timestamp_utc":  "2026-12-19T16:48:30Z",
+    "total_units_shuffled":  28000,
+    "erc721_1of1_seal":  "0x98a069032197094ab6eb96330017d047305bce2a76dde3f3280ea17e27604b7a",
+    "bft_shuffle_root":  "0xdd5b340630c23d619efa8ab5eda2e30c06694687a3790e0c14fc7d6054672627",
+    "chain_attestations":  [
+                               {
+                                   "chain_id":  "31337",
+                                   "block_num":  2,
+                                   "block_hash":  "0x6566d886f8b8cefb21f628977554745a6f307597975dc07725a425e28e48a97b",
+                                   "state_root":  "0xffecc28c39db6361b6981d0a8e6bf78511bbc660ad2a0e36d8e097a7a58ad215"
+                               },
+                               {
+                                   "chain_id":  "31334",
+                                   "block_num":  2,
+                                   "block_hash":  "0xc9720190940e3d7e118f02eb7d3faaf3fac589eb0dcd6685e37fd751af7a7e8a",
+                                   "state_root":  "0x0e9e997b9cbb923017e179bc330c944044abe9cb63115e36c37b04aa9093bb45"
+                               }
+                           ],
+    "oracle_allocations":  [
+                               {
+                                   "oracle_engine":  "HotStuffChainedBFT",
+                                   "weight_pct":  34,
+                                   "allocated_units":  9520.00,
+                                   "parity_aud":  23029927.20,
+                                   "parity_usd":  14870716.00,
+                                   "erc721_anchor":  "RobDoe-1of1-Root (Chain 31337)",
+                                   "bft_seal_digest":  "0xa2eab65aadd6e349915cd22fed30774ff4afe3c3b33e73fd6784134e4b5b835a"
+                               },
+                               {
+                                   "oracle_engine":  "PBFTQuorumEngine",
+                                   "weight_pct":  33,
+                                   "allocated_units":  9240.00,
+                                   "parity_aud":  22352576.40,
+                                   "parity_usd":  14433342.00,
+                                   "erc721_anchor":  "RobDoe-COM-1of1 (Chain 31337)",
+                                   "bft_seal_digest":  "0x592f2d232e471e1520cef7f35d88bd555ade15d8090c8f74771423b7e2e2c9cc"
+                               },
+                               {
+                                   "oracle_engine":  "TendermintLockedBFT",
+                                   "weight_pct":  18,
+                                   "allocated_units":  5040.00,
+                                   "parity_aud":  12192314.40,
+                                   "parity_usd":  7872732.00,
+                                   "erc721_anchor":  "SovereignDotComRegistry (Chain 31334)",
+                                   "bft_seal_digest":  "0x1a9494a77897d5a79dc74f137535ac8d38c647e58a1d8bc36099c9222043b7bd"
+                               },
+                               {
+                                   "oracle_engine":  "SovereignBftMerkleOracle",
+                                   "weight_pct":  15,
+                                   "allocated_units":  4200.00,
+                                   "parity_aud":  10160262.00,
+                                   "parity_usd":  6560610.00,
+                                   "erc721_anchor":  "SovereignOneOfOne (Vyper Oracle)",
+                                   "bft_seal_digest":  "0x74cb12771d3ecbfea586cc18ab26c305db33578e992abb2f88667d54f3468ef4"
+                               }
+                           ]
+}

@@ -1,0 +1,16 @@
+﻿{
+    "timestamp_utc":  "2026-12-19T15:07:25Z",
+    "chains":  [
+
+               ],
+    "bytecode_fingerprint":  {
+                                 "size_bytes":  2079,
+                                 "keccak256":  "0x0b278e108021476417d1c02d8fe03c3bb961c73ed6d5844cf665b9aaf257ca50",
+                                 "opcode_count":  1246
+                             },
+    "liquidity_summary_eth":  {
+                                  "wallets_total":  21000.000000000000000000,
+                                  "combined_total":  28000.000000000000000000,
+                                  "contract_pools_total":  7000.000000000000000000
+                              }
+}

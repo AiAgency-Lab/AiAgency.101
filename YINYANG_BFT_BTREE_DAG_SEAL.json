@@ -1,0 +1,45 @@
+﻿{
+    "schema":  "ROBDOENET-YINYANG-BFT-BTREE-DAG-V1",
+    "timestamp_utc":  "2026-12-19T15:17:13Z",
+    "taijitu_root":  "0x2508f4c060d9452b1974051d456acca5d8b974880727404e2128a05bd26f4568",
+    "bft_consensus":  {
+                          "quorum_passed":  true,
+                          "quorum_weight":  "100 / 100 (Threshold \u003e= 67)",
+                          "engines":  [
+                                          {
+                                              "Engine":  "HotStuffChainedBFT",
+                                              "Vote":  true,
+                                              "Weight":  34
+                                          },
+                                          {
+                                              "Engine":  "PBFTQuorumEngine",
+                                              "Vote":  true,
+                                              "Weight":  33
+                                          },
+                                          {
+                                              "Engine":  "TendermintLockedBFT",
+                                              "Vote":  true,
+                                              "Weight":  33
+                                          }
+                                      ]
+                      },
+    "yin_partition":  {
+                          "scope":  "Deterministic EVM State, Deployments \u0026 BFT Contracts",
+                          "leaf_count":  17,
+                          "dag_depth":  5,
+                          "dag_root":  "0xf6fe312ce9ced8b2bb8de953f7c51bc36df6dfb831439a0be884478512a7e64a"
+                      },
+    "yang_partition":  {
+                           "scope":  "ARCSEC_1296000 GEO Seals, NFTs \u0026 Autonomous Scripts",
+                           "leaf_count":  279,
+                           "dag_depth":  9,
+                           "dag_root":  "0xee26e1b7fde276b24822a4fe066e330e0c1221eeae02bd67cf2657b97345aac1"
+                       },
+    "btree_index":  {
+                        "order":  4,
+                        "total_keys":  296,
+                        "node_buckets":  43,
+                        "tree_height":  5,
+                        "btree_root":  "0x3a31be89b7604f5d72818180c16fba013c7d050aaeda6841a9b15595cf18454c"
+                    }
+}
