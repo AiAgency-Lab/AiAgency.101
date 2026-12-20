@@ -1,12 +1,13 @@
 {
-    "schema":  "ROBDOENET-SOVEREIGN-LEDGER-HEAD-V1",
-    "ledger_height":  5,
-    "latest_block_hash":  "0xd316eea67ade23bdbed6ea43508b1d563ea594197ce68e8897c7b9f60733bc47",
-    "prev_block_hash":  "0xac026f2fd488f463eb216c94ddceaf5a159a4a14f009a86725eb4ccbc86b5d4e",
+    "schema":  "ROBDOENET-DAG-BTREE-LEDGER-HEAD-V2",
+    "ledger_height":  7,
+    "latest_block_hash":  "0x213369cb695111e9793e83e720ee238ef9f3a38f9b5f076d8e0d6aa2cb8c1207",
+    "prev_block_hash":  "0x703f8b3f787b835e936a5c689ffcb8c1e5eeaf29446929ad19f99d012324ecdc",
+    "merkle_dag_root":  "0x910a07cf072de846f41bb94cdde08a7218e85959c784f295e9266a6f760ceb29",
+    "btree_buckets":  235,
+    "dag_edges":  1270,
+    "sat16_root":  "0xdba36fac7b2b010769cb3e3ae9c4e8893ec44e171fbc4c3ccf46a1f809c78e1f",
+    "plenum_root":  "0xae2c2b438d55b193bcf0847337a7875f559b1546ea5484d808825f69fcda5710",
     "contract_address":  "0x5FbDB2315678afecb367f032d93F642f64180aa3",
-    "verified_owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
-    "sat16_root":  "0x85df5ddc890ceac309427a375f36b47afe911780bbf4a677c7fdade77eb725bd",
-    "xyo_royal_root":  "0x094b8a8aaf44c77730076bcf6a2373e957c97a8c55b4f57e9ca16b6095c4efda",
-    "plenum_root":  "0x6fb9ae9c8ea03fd65a648adb6d61edd99927c4d5189b920c9db93895d71a1fef",
-    "updated_utc":  "2026-12-20T16:30:33Z"
+    "updated_utc":  "2026-12-20T16:37:14Z"
 }
