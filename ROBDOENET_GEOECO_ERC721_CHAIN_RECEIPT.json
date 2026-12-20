@@ -1,0 +1,165 @@
+{
+    "schema":  "ROBDOENET-GEOECO-ROYALUK-XYO-SAT16-ERC721-1OF1-V2",
+    "root_domain":  "RobdoeNet.com",
+    "crown_anchor":  "royal.uk",
+    "geospatial_oracle":  "XYO",
+    "geo_zone":  "Bayside-Sydney-NSW-AU (-33.95, 151.14)",
+    "chain_id":  31337,
+    "rpc_url":  "http://127.0.0.1:8545",
+    "chain_state_file":  "C:\\bitcoin-erc721\\robdoenet_chain_state.json",
+    "contract_address":  "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "tx_hash":  "0x1956a043ca6a1b1f15fc0c24cdb20976a0c1479d774bc754c20e39d0ddc9ae16",
+    "token_id":  1,
+    "supply":  "1-of-1",
+    "verified_owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "eco_nodes_count":  12,
+    "eco_nodes":  [
+                      "RobdoeNet.com",
+                      "royal.uk",
+                      "xyo.network",
+                      "robertdoe.pw",
+                      "romanticio.com",
+                      "theonlyio.com",
+                      "web3io.pw",
+                      "soakdoe.pw",
+                      "surchargedoe.pw",
+                      "bureau_of_meteorology",
+                      "opennem-Archive",
+                      "NEMOSIS-Archive"
+                  ],
+    "xyo_royal_witness_root":  "0x094b8a8aaf44c77730076bcf6a2373e957c97a8c55b4f57e9ca16b6095c4efda",
+    "sat16_witness_root":  "0x3accf2f9013e8a7014aec6eb6e1b7b57473b35025d3ec1a25401352fa70286c8",
+    "geo_eco_root":  "0xac94066f28cb17fdc77819e174d2652742af0233727600420f3c2b603556f66f",
+    "plenum_root":  "0xf03d78a51a574dfcc021dfb1abf55caa0e201b979db2d468d0bda652b443d021",
+    "satellites_16":  [
+                          {
+                              "channel":  1,
+                              "satellite_id":  "SAT01-GPS-PRN01-L1CA",
+                              "elevation":  18,
+                              "azimuth":  0,
+                              "snr_dbhz":  36.5,
+                              "witness_hash":  "0xdbea230bd185e4b8efe8a5cea524b51c3f8525ba44b7750277bf8cb536800356"
+                          },
+                          {
+                              "channel":  2,
+                              "satellite_id":  "SAT02-GPS-PRN14-L5",
+                              "elevation":  22.7,
+                              "azimuth":  22.5,
+                              "snr_dbhz":  37.8,
+                              "witness_hash":  "0xeec18eade79731475207579f0ae53a4e63d57b1d1f7e900d096ef8f8295f6b10"
+                          },
+                          {
+                              "channel":  3,
+                              "satellite_id":  "SAT03-GALILEO-E11-E1",
+                              "elevation":  27.4,
+                              "azimuth":  45,
+                              "snr_dbhz":  39.1,
+                              "witness_hash":  "0x9b1fe3b8174dd1f745a93e54f6d14f194b3eee8b8bb6e266b019260e3eabf3a9"
+                          },
+                          {
+                              "channel":  4,
+                              "satellite_id":  "SAT04-GALILEO-E24-E5a",
+                              "elevation":  32.1,
+                              "azimuth":  67.5,
+                              "snr_dbhz":  40.4,
+                              "witness_hash":  "0x5c2a599babb49a959c8fd61a510aa239b2f1e6187cc7cc3abfd38b4aa26aabb0"
+                          },
+                          {
+                              "channel":  5,
+                              "satellite_id":  "SAT05-GLONASS-R07-G1",
+                              "elevation":  36.8,
+                              "azimuth":  90,
+                              "snr_dbhz":  41.7,
+                              "witness_hash":  "0x2dad37fc69565947496559fb8f3fb9868694a4480efc761d9cabc93bf80bdbc7"
+                          },
+                          {
+                              "channel":  6,
+                              "satellite_id":  "SAT06-GLONASS-R19-G2",
+                              "elevation":  41.5,
+                              "azimuth":  112.5,
+                              "snr_dbhz":  43,
+                              "witness_hash":  "0x4a06b8220fe1ad878a0ce1c49ddf78a74f2525abc20c2e4c102fdfed5c18cbe1"
+                          },
+                          {
+                              "channel":  7,
+                              "satellite_id":  "SAT07-BEIDOU-C21-B1I",
+                              "elevation":  46.2,
+                              "azimuth":  135,
+                              "snr_dbhz":  44.3,
+                              "witness_hash":  "0xba34086c623b06072fbbde6d6527d85bf5f8004043e92cd4603526cfde4bd1db"
+                          },
+                          {
+                              "channel":  8,
+                              "satellite_id":  "SAT08-BEIDOU-C38-B2a",
+                              "elevation":  50.9,
+                              "azimuth":  157.5,
+                              "snr_dbhz":  45.6,
+                              "witness_hash":  "0x4e277850c910930908db4c616035b66273d87b5682e706060fc9e1c4665d06e3"
+                          },
+                          {
+                              "channel":  9,
+                              "satellite_id":  "SAT09-QZSS-J02-MICHIBIKI-L1S",
+                              "elevation":  55.6,
+                              "azimuth":  180,
+                              "snr_dbhz":  46.9,
+                              "witness_hash":  "0x8a2b1499c371a9dfd21e2882cdd7291f5c0cc3289cc03cc5cf5741dfcb97524f"
+                          },
+                          {
+                              "channel":  10,
+                              "satellite_id":  "SAT10-QZSS-J04-MICHIBIKI-CLAS",
+                              "elevation":  60.3,
+                              "azimuth":  202.5,
+                              "snr_dbhz":  48.2,
+                              "witness_hash":  "0xdf25eb38bed718f6510ff160f1bd5b54a6a4bae878ff6d81274b9bdc181c1503"
+                          },
+                          {
+                              "channel":  11,
+                              "satellite_id":  "SAT11-SBAS-SOUTHPAN-AU-NZ",
+                              "elevation":  65,
+                              "azimuth":  225,
+                              "snr_dbhz":  49.5,
+                              "witness_hash":  "0x962af8d18992e0d9e1a8efabe021cabdc504c3d620c310942a1b1da544e4c300"
+                          },
+                          {
+                              "channel":  12,
+                              "satellite_id":  "SAT12-HIMAWARI8-AHI-BAND13-IR",
+                              "elevation":  69.7,
+                              "azimuth":  247.5,
+                              "snr_dbhz":  36.8,
+                              "witness_hash":  "0x597424cb8350523f4a46fecf2f3c57eb75689df9ab8162d0435229abc57465ad"
+                          },
+                          {
+                              "channel":  13,
+                              "satellite_id":  "SAT13-HIMAWARI9-AHI-BAND03-VIS",
+                              "elevation":  74.4,
+                              "azimuth":  270,
+                              "snr_dbhz":  38.1,
+                              "witness_hash":  "0x8ba01653193e1d9cde5ef70026e020f2b68d77dcaa105778140513d1d976c1ba"
+                          },
+                          {
+                              "channel":  14,
+                              "satellite_id":  "SAT14-NOAA20-VIIRS-THERMAL",
+                              "elevation":  79.1,
+                              "azimuth":  292.5,
+                              "snr_dbhz":  39.4,
+                              "witness_hash":  "0xb954fe07381cb2c8eafaadd29a7f84895880e9e8d79bb016de28a7f1252aae6e"
+                          },
+                          {
+                              "channel":  15,
+                              "satellite_id":  "SAT15-STARLINK-LEO-SYD-PASS",
+                              "elevation":  83.8,
+                              "azimuth":  315,
+                              "snr_dbhz":  40.7,
+                              "witness_hash":  "0x0b25173f8c4bcd2add16c77c537f68d374cdfd8e3b7752c6031a0dde74b85e07"
+                          },
+                          {
+                              "channel":  16,
+                              "satellite_id":  "SAT16-IRIDIUM-NEXT-SV142-LBAND",
+                              "elevation":  88.5,
+                              "azimuth":  337.5,
+                              "snr_dbhz":  42,
+                              "witness_hash":  "0xeace355c62729ce13c12a9801a89814783927d9b69442d774e80eb7691a7bc59"
+                          }
+                      ],
+    "deployed_utc":  "2026-12-20T16:10:50Z"
+}
