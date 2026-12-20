@@ -1,12 +1,12 @@
 {
     "schema":  "ROBDOENET-SOVEREIGN-LEDGER-HEAD-V1",
-    "ledger_height":  4,
-    "latest_block_hash":  "0xac026f2fd488f463eb216c94ddceaf5a159a4a14f009a86725eb4ccbc86b5d4e",
-    "prev_block_hash":  "0x308196e98133bd4ae14f5f2121d0e0b9f1f2d684804df5d76b78e4cab8657aed",
+    "ledger_height":  5,
+    "latest_block_hash":  "0xd316eea67ade23bdbed6ea43508b1d563ea594197ce68e8897c7b9f60733bc47",
+    "prev_block_hash":  "0xac026f2fd488f463eb216c94ddceaf5a159a4a14f009a86725eb4ccbc86b5d4e",
     "contract_address":  "0x5FbDB2315678afecb367f032d93F642f64180aa3",
     "verified_owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
     "sat16_root":  "0x85df5ddc890ceac309427a375f36b47afe911780bbf4a677c7fdade77eb725bd",
     "xyo_royal_root":  "0x094b8a8aaf44c77730076bcf6a2373e957c97a8c55b4f57e9ca16b6095c4efda",
-    "plenum_root":  "0x3202c2283597120705339ecea95a3bb0d0493cd5259dc04b4e1577d11e0d5510",
-    "updated_utc":  "2026-12-20T16:23:08Z"
+    "plenum_root":  "0x6fb9ae9c8ea03fd65a648adb6d61edd99927c4d5189b920c9db93895d71a1fef",
+    "updated_utc":  "2026-12-20T16:30:33Z"
 }
