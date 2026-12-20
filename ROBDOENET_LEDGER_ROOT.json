@@ -1,0 +1,12 @@
+{
+    "schema":  "ROBDOENET-SOVEREIGN-LEDGER-HEAD-V1",
+    "ledger_height":  1,
+    "latest_block_hash":  "0x4bb67632041308afa2738c6323a9eba5fe2bf6381d0254b8506bf49c690c806a",
+    "prev_block_hash":  "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "contract_address":  "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "verified_owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "sat16_root":  "0x3accf2f9013e8a7014aec6eb6e1b7b57473b35025d3ec1a25401352fa70286c8",
+    "xyo_royal_root":  "0x094b8a8aaf44c77730076bcf6a2373e957c97a8c55b4f57e9ca16b6095c4efda",
+    "plenum_root":  "0x3885ad0385b3ed8f637c19b2f402ef3894b9d62412946dd0b8b712ba7bb8af55",
+    "updated_utc":  "2026-12-20T16:13:26Z"
+}
