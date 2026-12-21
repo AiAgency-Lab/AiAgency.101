@@ -1,6 +1,8 @@
 [profile.default]
 src = "."
 out = "out"
-libs = ["lib"]
-solc_version = "0.8.20"
-remappings = ["@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/", "forge-std/=lib/forge-std/src/"]
+libs = ["node_modules", "lib"]
+solc = "0.8.28"
+auto_detect_solc = true
+remappings = ["@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/", "forge-std/=lib/forge-std/src/"]
+skip = ["node_modules/**"]
