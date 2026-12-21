@@ -1,5 +1,5 @@
 {
-    "name":  "aiagency101.xyo // Diamond Hut Unified Seal #92",
+    "name":  "aiagency101.xyo // Diamond Hut Unified Seal #96",
     "description":  "ENGINE-5D Elemental Quartz Lattice, XYO Bound Witness, and Reconciled Portfolio Truth anchored in an Order-4 B-Tree Root.",
     "external_url":  "https://aiagency101.xyo",
     "attributes":  [
@@ -20,11 +20,11 @@
                            "trait_type":  "Custody Lite Signer"
                        },
                        {
-                           "value":  "0x77b5ea6ff4a322c1c728bd19d6e584af193b2d85683eab2c481427eae99f5bab",
+                           "value":  "0x67950442b559e8892cf66d9a9e6f5030e7f978663a34a56647d94339ce2ced95",
                            "trait_type":  "B-Tree Root Hash"
                        },
                        {
-                           "value":  "0x667ac612383ed5f3deba5003cb2fa16e3364401993a2babd700a4e23cc416e25",
+                           "value":  "0x8ac840360229bb597433ef9a05ddd18c6387245ba12743bb404fd11e62adcb03",
                            "trait_type":  "XYO Bound Witness"
                        },
                        {
@@ -36,7 +36,7 @@
                            "trait_type":  "Reconciled Net NAV (USD)"
                        },
                        {
-                           "value":  "ea19c9c9be2a0fb26628ea3acb3e384c44f7a75d",
+                           "value":  "f328bb511140c13b8270cfacec7af54e37f9946f",
                            "trait_type":  "Git Commit Seal"
                        }
                    ]
