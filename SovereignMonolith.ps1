@@ -275,3 +275,9 @@ $AuditStatus = if ($ChainValid) { "VERIFIED INTACT ($($AllLines.Count) ENTRIES)"
 [Console]::WriteLine(" CHAIN AUDIT STATUS    : $AuditStatus")
 [Console]::WriteLine(" GIT IMMUTABLE TAG     : $TagName")
 [Console]::WriteLine("======================================================================")
+
+# AUTO-COMPOUND TREASURY CYCLE (CHAIN 31337)
+if (Test-Path "C:\bitcoin-erc721\VAULT_ADDRESS.txt") {
+    $VAddr = (Get-Content "C:\bitcoin-erc721\VAULT_ADDRESS.txt" -Raw).Trim()
+    & cast send $VAddr "compoundAndDistribute()" --rpc-url "http://127.0.0.1:31337" --private-key "0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80" | Out-Null
+}
