@@ -1,0 +1,130 @@
+﻿{
+    "genesis_seal_hash":  "BFEA21A8D8D570D82AF35453BC6BA2E22D68ED9D1CE4C93F125C940C9D189240",
+    "payload":  {
+                    "schema":  "xyo-genesis-multi-witness-v2",
+                    "witnessed_utc":  "2026-12-21T11:12:14.389Z",
+                    "ingested_feeds":  {
+                                           "bom_terrey_hills":  {
+                                                                    "rh":  86,
+                                                                    "temp_c":  20.2,
+                                                                    "sha256":  "301b596cd6d9c3f52d492a4c180efca78fb0b93b3f0754fe3d8aabec0df310bb"
+                                                                },
+                                           "himawari9_tile":  {
+                                                                  "key":  "AHI-L1b-FLDK/2026/12/21/1000/HS_H09_20261221_1000_B01_FLDK_R10_S0310.DAT.bz2",
+                                                                  "sha256":  "a935675a1e3f8743eb225f6d316131346070ddcc8990fc5672c1df26155ad762"
+                                                              }
+                                       },
+                    "external_witnesses":  {
+                                               "domain_portfolio":  {
+                                                                        "records":  [
+                                                                                        {
+                                                                                            "domain":  "aiagency101.pw",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "1c8e104e7df98a64b53c8e49f67164d5037785b171f9e1eb3806162b46c5d45a"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "robdoe.pw",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "a4eebef8e59107b295e95b4acdc0a2f66c8f97d9c4d78b4266389c6cb9aa8aa5"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "robertdoe.pw",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "127.0.0.1",
+                                                                                            "sig":  "2faa7b33062bf0d666ba182437628c946dbbfd80e67d1e0fa14dde9045d8708b"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "romanticio.com",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "df106a02f57286442b8706f2167d28d69036213f9c626433ee0c80d04d482a7a"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "romanticio.info",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "127.0.0.1",
+                                                                                            "sig":  "a971291ae4aabb4004326fa4e6a848691e52df1ac6638ddf43f28e343b1d50e6"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "romanticio.link",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "f7795b106e64e120b4897ea576355c232a53f6ba617b338a409def14cd6e836f"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "soakdoe.pw",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "26cb5734d46a259bf94e5b57ad9a2bb3ca1412673df33e20cedcef20c1a8a836"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "surchargedoe.pw",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "5dbd3db74278000ec96509bfd4ca412997eb730b5ee1b7c33a3037eb834f1385"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "theonlyio.com",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "44c73e11103ea46eab85d39fc5c9b83527114071ab288cb6512d34de20b17313"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "theonlyio.info",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "59d8994b73b4ea58fc77e19c17a64150fa59960d322bde68d5d1872061464ea0"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "theonlyio.link",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "d930abb9351b9a2eccbfccc5659015d2413b14cdf75eb57de4e0d112f7132d1f"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "web3io.pw",
+                                                                                            "type":  "ICANN_DNS",
+                                                                                            "a_record":  "34.68.218.70",
+                                                                                            "sig":  "3382d8b491e3917ae577005a399472a13926139891cf6770d07bc861b7ed1fdd"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "robertdoe.zil",
+                                                                                            "type":  "UNSTOPPABLE_ONCHAIN",
+                                                                                            "registry":  "TENETAIAGENCY101",
+                                                                                            "sig":  "f102b4add2c56479c3c5cae5aa923e2166276f79717e8da9526d249910437f24"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "soakdoe.her",
+                                                                                            "type":  "UNSTOPPABLE_ONCHAIN",
+                                                                                            "registry":  "TENETAIAGENCY101",
+                                                                                            "sig":  "774c71ea50d223568665788f809b5fb82d86cda921c4ce5feb977f38c43a50df"
+                                                                                        },
+                                                                                        {
+                                                                                            "domain":  "surchargedoe.her",
+                                                                                            "type":  "UNSTOPPABLE_ONCHAIN",
+                                                                                            "registry":  "TENETAIAGENCY101",
+                                                                                            "sig":  "270a1573a3ff7b439b319428f66a0936129dfc7484fc8fa90ced1620a2d30196"
+                                                                                        }
+                                                                                    ],
+                                                                        "portfolio_root":  "C39BB45DDCD2A8E67FB68D4BD05CEE5ADCF9302082680C684C5ADFC8B317CC9B"
+                                                                    },
+                                               "royal_uk":  {
+                                                                "host":  "www.royal.uk",
+                                                                "cert_serial":  "0ad5865b166a183d11f642c3727a258b",
+                                                                "tls_thumbprint":  "067a2a609c2fcf6dcf2c3e7a101084877e74fe34",
+                                                                "cf_ray":  "a6d673a4fbc635cd-SYD",
+                                                                "http_date":  "Mon, 21 Dec 2026 11:12:26 GMT"
+                                                            },
+                                               "nist_beacon":  {
+                                                                   "time":  "2026-12-21T11:11:00.000Z",
+                                                                   "output_hash":  "2ab6b560c93d92317746a40917ac0cf6414ab29bfb81ba047bdc6a135ee5c086b6bb4cd23375d23bbbaf734029a28fa1e7a93ba182184d834fcbebc8380f87d1"
+                                                               },
+                                               "bitcoin_tip":  {
+                                                                   "height":  981051,
+                                                                   "block_hash":  "00000000000000000000a81a44b17777c9440059d80d21cf5411bd3ecfbee0a4"
+                                                               }
+                                           }
+                }
+}
