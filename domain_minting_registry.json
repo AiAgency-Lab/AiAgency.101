@@ -21,6 +21,14 @@
                 ],
     "domains":  [
                     {
+                        "domain":  "robdoenet.com",
+                        "kind":  "DNS",
+                        "auto_mint":  true,
+                        "resolves_to":  "aiagency101.xyo",
+                        "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "coord":  "0,0,0"
+                    },
+                    {
                         "domain":  "robdoe.com",
                         "kind":  "DNS",
                         "auto_mint":  true,
