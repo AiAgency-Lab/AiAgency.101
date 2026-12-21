@@ -1,0 +1,110 @@
+﻿{
+    "dag_root":  "8ba1914816a44124ec008997431649b66b7032477d83342e5c1a3648eb261405",
+    "git_head":  "071f17c807caeaf7ae792ed5cb8ebc60216b5b80",
+    "git_tree":  "2e019dbf92c998281a644a8cee9607d12c4d6207",
+    "dag_tip_cid":  "8bee5635b3cec541c2121a46dd948090fc8795f877cbdf6f453391ec3da29687",
+    "node_count":  9,
+    "cycle_free":  true,
+    "TimestampAEDT":  "2026-12-22 07:20:54",
+    "GitHeadCommit":  "071f17c807caeaf7ae792ed5cb8ebc60216b5b80",
+    "GitTreeRoot":  "2e019dbf92c998281a644a8cee9607d12c4d6207",
+    "DagTipCID":  "8bee5635b3cec541c2121a46dd948090fc8795f877cbdf6f453391ec3da29687",
+    "DagRootHash":  "8ba1914816a44124ec008997431649b66b7032477d83342e5c1a3648eb261405",
+    "NodeCount":  9,
+    "CycleFree":  true,
+    "OnChainVerified":  {
+
+                        },
+    "Nodes":  [
+                  {
+                      "node_name":  "btree_anchor_20261221_200941.json",
+                      "payload_hash":  "004aa2d126fe491364d9dbe66354ecaadc310a9356a1fe01237feca9be724f01",
+                      "parent_edge":  "0000000000000000000000000000000000000000000000000000000000000000",
+                      "node_cid":  "48e85f0ae297719618a9f394a5891534f0f757fdad0c040c4fa0a1a54ed72e00",
+                      "NodeName":  "btree_anchor_20261221_200941.json",
+                      "PayloadHash":  "004aa2d126fe491364d9dbe66354ecaadc310a9356a1fe01237feca9be724f01",
+                      "ParentEdge":  "0000000000000000000000000000000000000000000000000000000000000000",
+                      "NodeCID":  "48e85f0ae297719618a9f394a5891534f0f757fdad0c040c4fa0a1a54ed72e00"
+                  },
+                  {
+                      "node_name":  "btree_ledger_20261222_071631.json",
+                      "payload_hash":  "4060db40d182b087f0db6baa0a441060d4749ec549a650f6b7377d5bddf4d252",
+                      "parent_edge":  "48e85f0ae297719618a9f394a5891534f0f757fdad0c040c4fa0a1a54ed72e00",
+                      "node_cid":  "5c313ffe113231ca129f58fc22b5a47e0585b1f1fd34825179fa517eb11aa12e",
+                      "NodeName":  "btree_ledger_20261222_071631.json",
+                      "PayloadHash":  "4060db40d182b087f0db6baa0a441060d4749ec549a650f6b7377d5bddf4d252",
+                      "ParentEdge":  "48e85f0ae297719618a9f394a5891534f0f757fdad0c040c4fa0a1a54ed72e00",
+                      "NodeCID":  "5c313ffe113231ca129f58fc22b5a47e0585b1f1fd34825179fa517eb11aa12e"
+                  },
+                  {
+                      "node_name":  "btree_ledger_20261222_072054.json",
+                      "payload_hash":  "b0d4358990c7d333e54cbb20badc7ec1a7a96961ea73d3166c90e706ba95575e",
+                      "parent_edge":  "5c313ffe113231ca129f58fc22b5a47e0585b1f1fd34825179fa517eb11aa12e",
+                      "node_cid":  "72a2255b9faa0473133c0099399857d7935da0f67dc5b8dde13339495d03d7c6",
+                      "NodeName":  "btree_ledger_20261222_072054.json",
+                      "PayloadHash":  "b0d4358990c7d333e54cbb20badc7ec1a7a96961ea73d3166c90e706ba95575e",
+                      "ParentEdge":  "5c313ffe113231ca129f58fc22b5a47e0585b1f1fd34825179fa517eb11aa12e",
+                      "NodeCID":  "72a2255b9faa0473133c0099399857d7935da0f67dc5b8dde13339495d03d7c6"
+                  },
+                  {
+                      "node_name":  "ecogeo_split_20261221_200200.json",
+                      "payload_hash":  "9039f46937b70026928258e53155ca14f5bbf2ba6a4eacd3e0d88436ff3e2244",
+                      "parent_edge":  "72a2255b9faa0473133c0099399857d7935da0f67dc5b8dde13339495d03d7c6",
+                      "node_cid":  "bc1ec89d4c0f7d0b9e59e52b45f6788af2b3c34bc946e8c6e719af8d880d9da0",
+                      "NodeName":  "ecogeo_split_20261221_200200.json",
+                      "PayloadHash":  "9039f46937b70026928258e53155ca14f5bbf2ba6a4eacd3e0d88436ff3e2244",
+                      "ParentEdge":  "72a2255b9faa0473133c0099399857d7935da0f67dc5b8dde13339495d03d7c6",
+                      "NodeCID":  "bc1ec89d4c0f7d0b9e59e52b45f6788af2b3c34bc946e8c6e719af8d880d9da0"
+                  },
+                  {
+                      "node_name":  "equal_split_7assets_20261221_200547.json",
+                      "payload_hash":  "91b661d11c560b15bf696f11c72f97c8377b0ace0413d0344d65773cfc3bc450",
+                      "parent_edge":  "bc1ec89d4c0f7d0b9e59e52b45f6788af2b3c34bc946e8c6e719af8d880d9da0",
+                      "node_cid":  "2239cc8aabd0c6fe7ca4ed3217dac826c8fb99362a1d09b9c5ca1f59fbabc983",
+                      "NodeName":  "equal_split_7assets_20261221_200547.json",
+                      "PayloadHash":  "91b661d11c560b15bf696f11c72f97c8377b0ace0413d0344d65773cfc3bc450",
+                      "ParentEdge":  "bc1ec89d4c0f7d0b9e59e52b45f6788af2b3c34bc946e8c6e719af8d880d9da0",
+                      "NodeCID":  "2239cc8aabd0c6fe7ca4ed3217dac826c8fb99362a1d09b9c5ca1f59fbabc983"
+                  },
+                  {
+                      "node_name":  "equal_split_7assets_20261221_200646.json",
+                      "payload_hash":  "5c2ed38f9a0f5e91c36566bf005b6a95ac9200a4e6300e529a3128d593f83f3c",
+                      "parent_edge":  "2239cc8aabd0c6fe7ca4ed3217dac826c8fb99362a1d09b9c5ca1f59fbabc983",
+                      "node_cid":  "99c0b4eabb80d760c01546b72349a829fa7036d15291ad35747493b51164ea58",
+                      "NodeName":  "equal_split_7assets_20261221_200646.json",
+                      "PayloadHash":  "5c2ed38f9a0f5e91c36566bf005b6a95ac9200a4e6300e529a3128d593f83f3c",
+                      "ParentEdge":  "2239cc8aabd0c6fe7ca4ed3217dac826c8fb99362a1d09b9c5ca1f59fbabc983",
+                      "NodeCID":  "99c0b4eabb80d760c01546b72349a829fa7036d15291ad35747493b51164ea58"
+                  },
+                  {
+                      "node_name":  "genesis_mint_20261221_201408.json",
+                      "payload_hash":  "1c639d6f7458615ac0f6c609cda7b71a64b509509c46f8d73c4c5dedf22534bf",
+                      "parent_edge":  "99c0b4eabb80d760c01546b72349a829fa7036d15291ad35747493b51164ea58",
+                      "node_cid":  "910085e1213cfb59187b4fada10c2cad40e95b81a7c00a9459ea8109c6ee328b",
+                      "NodeName":  "genesis_mint_20261221_201408.json",
+                      "PayloadHash":  "1c639d6f7458615ac0f6c609cda7b71a64b509509c46f8d73c4c5dedf22534bf",
+                      "ParentEdge":  "99c0b4eabb80d760c01546b72349a829fa7036d15291ad35747493b51164ea58",
+                      "NodeCID":  "910085e1213cfb59187b4fada10c2cad40e95b81a7c00a9459ea8109c6ee328b"
+                  },
+                  {
+                      "node_name":  "merkle_dag_20261221_201744.json",
+                      "payload_hash":  "06460f29c8632276186b80d83f4b822e49a98ffc2596acc0a816e2bf24515c98",
+                      "parent_edge":  "910085e1213cfb59187b4fada10c2cad40e95b81a7c00a9459ea8109c6ee328b",
+                      "node_cid":  "2bdd0a028b55f08735d60fc54a2230f699a59908b49d731c91c47faf853a4a87",
+                      "NodeName":  "merkle_dag_20261221_201744.json",
+                      "PayloadHash":  "06460f29c8632276186b80d83f4b822e49a98ffc2596acc0a816e2bf24515c98",
+                      "ParentEdge":  "910085e1213cfb59187b4fada10c2cad40e95b81a7c00a9459ea8109c6ee328b",
+                      "NodeCID":  "2bdd0a028b55f08735d60fc54a2230f699a59908b49d731c91c47faf853a4a87"
+                  },
+                  {
+                      "node_name":  "merkle_dag_20261222_071759.json",
+                      "payload_hash":  "f85651368d0682829fda73e014a6908516b0ef8923396f4d375ee198de9dc277",
+                      "parent_edge":  "2bdd0a028b55f08735d60fc54a2230f699a59908b49d731c91c47faf853a4a87",
+                      "node_cid":  "8bee5635b3cec541c2121a46dd948090fc8795f877cbdf6f453391ec3da29687",
+                      "NodeName":  "merkle_dag_20261222_071759.json",
+                      "PayloadHash":  "f85651368d0682829fda73e014a6908516b0ef8923396f4d375ee198de9dc277",
+                      "ParentEdge":  "2bdd0a028b55f08735d60fc54a2230f699a59908b49d731c91c47faf853a4a87",
+                      "NodeCID":  "8bee5635b3cec541c2121a46dd948090fc8795f877cbdf6f453391ec3da29687"
+                  }
+              ]
+}
