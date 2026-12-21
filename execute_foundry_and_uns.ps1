@@ -21,7 +21,7 @@ $AtmSeal = [pscustomobject]@{ location="Hornsby NSW, Australia"; lat=-33.7047; l
 # 2. COM5 Serial UART Hardware Handshake & Attestation
 $Seal = if (Test-Path .\btree_root_seal.json) { Get-Content .\btree_root_seal.json -Raw | ConvertFrom-Json } else { [pscustomobject]@{ btree_root="0x"+("0"*64) } }
 $Node = if (Test-Path .\sovereign_node_state.json) { Get-Content .\sovereign_node_state.json -Raw | ConvertFrom-Json } else { [pscustomobject]@{ ipfs_cid="bafybeiglocal" } }
-$env:BTREE_ROOT = $Seal.btree_root; $env:IPFS_CID = $Node.ipfs_cid
+$env:BTREE_ROOT = $Seal.btree_root; $env:IPFS_CID = $Node.ipfs_cid; $env:ATM_HASH = $AtmSeal.atmospheric_sha256
 $ComReply = "PORT_CLOSED"
 $Ports = [System.IO.Ports.SerialPort]::GetPortNames()
 if ($Ports -contains $ComPort) {

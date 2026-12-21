@@ -34,5 +34,25 @@
                                               "aiagency101.xyo"
                                           ]
                             }
-                        ]
+                        ],
+    "atmospheric_truth_genesis_satellite":  {
+                                                "erc1155_token_id":  4,
+                                                "asset_name":  "ATMOSPHERIC_TRUTH_GENESIS_SAT",
+                                                "source":  "Satellite \u0026 Surface Telemetry (Hornsby NSW -33.7047, 151.0990)",
+                                                "telemetry":  {
+                                                                  "location":  "Hornsby NSW, Australia",
+                                                                  "lat":  -33.7047,
+                                                                  "lon":  151.099,
+                                                                  "observed_at":  "2026-12-21T23:15",
+                                                                  "temp_c":  26.8,
+                                                                  "humidity_pct":  50,
+                                                                  "pressure_hpa":  995.2,
+                                                                  "wind_kmh":  4.7,
+                                                                  "atmospheric_sha256":  "0x9d3254b588d9f1c3c96fca1e50a9d2231ab876d67efa2c7481ba13eafbfba10e"
+                                                              },
+                                                "minted_to":  [
+                                                                  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                                  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"
+                                                              ]
+                                            }
 }
