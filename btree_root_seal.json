@@ -1,10 +1,10 @@
 {
-    "timestamp":  "2026-12-22T09:24:09.4875439+11:00",
+    "timestamp":  "2026-12-22T09:26:20.8486475+11:00",
     "resolves_to":  "aiagency101.xyo",
     "auto_mint_dns":  true,
     "primary_vault":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
     "secondary_vault":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
     "custody_lite":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
-    "btree_root_hash":  "53ee08b13dc2a80dfdd3063b5eaf411f257ffca86f21fb9ccea9eaae5ac9a473",
+    "btree_root_hash":  "a3bb8ae9d08522d7552c266ef133b8c23a8b52f1660599e23b918dc0aa9c2d4d",
     "xyo_witness_hash":  "b0630eee800c1a7e661c1d8db8b56d34d4555c6f959cbd558b5d4746f5048f89"
 }
