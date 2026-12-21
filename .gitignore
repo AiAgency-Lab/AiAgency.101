@@ -3,3 +3,9 @@ anvil_state.json
 out/
 cache/
 atmospheric_truth_telemetry.log
+
+# RobdoeNet build & heavy telemetry hygiene
+node_modules/
+artifacts/
+monolithic_ledger_archive_*.zip
+.gitattributes.bak

@@ -1,0 +1,15 @@
+﻿{
+    "name":  "RobdoeNet ECO GEO Batch - Hornsby / NSW",
+    "description":  "Semi-fungible geo/eco and ASCII motif edition bound to math_audit.jsonl.",
+    "properties":  {
+                       "geo_region":  "NSW-Hornsby",
+                       "standards":  [
+                                         "ERC-20",
+                                         "ERC-721",
+                                         "ERC-1155"
+                                     ],
+                       "source_mode":  "TRI_ANCHOR_GENESIS_20261221_210442_573E3DBC.json",
+                       "audit_chain_tip":  "",
+                       "ledger_prev":  "0000000000000000000000000000000000000000000000000000000000000000"
+                   }
+}

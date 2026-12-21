@@ -1,0 +1,27 @@
+﻿{
+    "name":  "RobdoeNet Tri-Anchor Seal #981050",
+    "description":  "Deterministic witness seal anchoring BOM/Himawari-9, Royal.uk TLS, NIST Beacon, and Bitcoin mainnet.",
+    "external_url":  "https://robdoe.pw",
+    "properties":  {
+                       "artifact_file":  "C:\\bitcoin-erc721\\witness_proofs\\TRI_ANCHOR_GENESIS_20261221_210442_573E3DBC.json",
+                       "source_mode":  "TRI_ANCHOR_GENESIS_20261221_210442_573E3DBC.json"
+                   },
+    "attributes":  [
+                       {
+                           "value":  "573E3DBC22300EB7BD41D397A7FC5C809EA02F1EF6FE5D08C86473CD9E73FA64",
+                           "trait_type":  "TriMerkleRoot"
+                       },
+                       {
+                           "value":  "0000000000000000000000000000000000000000000000000000000000000000",
+                           "trait_type":  "LedgerEntryHash"
+                       },
+                       {
+                           "value":  981050,
+                           "trait_type":  "BitcoinHeight"
+                       },
+                       {
+                           "value":  "",
+                           "trait_type":  "AuditChainTip"
+                       }
+                   ]
+}

@@ -1,5 +1,6 @@
 {
-    "timestamp":  "2026-12-22T09:39:06.3306509+11:00",
+    "timestamp":  "2026-12-22T09:49:10.7006558+11:00",
+    "source_csv":  "BUILT_IN_LEDGER",
     "net_portfolio_usd":  73768355953.5,
     "gross_positive_usd":  73768367819.2,
     "btc_concentration_pct":  99.9318,

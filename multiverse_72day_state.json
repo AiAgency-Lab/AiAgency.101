@@ -1,0 +1,50 @@
+{
+    "ts":  "2026-12-22T09:49:11.6357478+11:00",
+    "tick":  21,
+    "epoch_72":  {
+                     "Epoch":  289,
+                     "Day":  1,
+                     "Sector":  0,
+                     "ProgressPct":  1.3206,
+                     "DaysLeft":  71
+                 },
+    "multiverse_root":  "5b08d161456860b741a538b647bce3184615854e4426d6f0d6d8d661cb4f700e",
+    "branches":  [
+                     {
+                         "universe":  "U0_PRIME",
+                         "node":  "robdoe.com",
+                         "coord":  "0,0,0",
+                         "bias":  "EQUILIBRIUM",
+                         "force_N":  7659.2,
+                         "piezo_V":  39.292,
+                         "branch_hash":  "90cd89d9b78c43e92e0c9560a0f6e2aa2a94525533f5348ec0cd028b43d29f4a"
+                     },
+                     {
+                         "universe":  "U1_SOVEREIGN",
+                         "node":  "robertdoe.pw",
+                         "coord":  "0,1,0",
+                         "bias":  "EARTH_SHIELD",
+                         "force_N":  8367.6,
+                         "piezo_V":  42.927,
+                         "branch_hash":  "d1ffe68ad2ddc7aa75c889bdcb23ac4a12ce1da755cdeea124a464b7fb2e3c26"
+                     },
+                     {
+                         "universe":  "U2_AGENCY",
+                         "node":  "aiagency101.pw",
+                         "coord":  "1,0,0",
+                         "bias":  "WIND_BLITZ",
+                         "force_N":  8367.6,
+                         "piezo_V":  42.927,
+                         "branch_hash":  "a5b4f7a405ebb5fb536d5f3805911f3331b45c9642f718f5b3bc0d6b965e80b7"
+                     },
+                     {
+                         "universe":  "U3_XYO_MESH",
+                         "node":  "aiagency101.xyo",
+                         "coord":  "1,1,0",
+                         "bias":  "WATER_DRIVE",
+                         "force_N":  8933.7,
+                         "piezo_V":  45.83,
+                         "branch_hash":  "cf9611fd9e9a617e8916a17b50287e4c39ddb324bffaa42c81e01b1cf113e211"
+                     }
+                 ]
+}

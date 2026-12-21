@@ -31,7 +31,7 @@ function Load-Vault {
 function Get-Telemetry {
     $Pool = [runspacefactory]::CreateRunspacePool(1,4); $Pool.Open()
     $S1 = { [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; $sw=[Diagnostics.Stopwatch]::StartNew(); $up=0; foreach($u in @("http://34.68.218.70","https://robdoe.com","https://robertdoe.pw","https://aiagency101.pw")){try{$r=[Net.HttpWebRequest]::Create($u);$r.UserAgent="Engine5D";$r.Timeout=1200;$x=$r.GetResponse();$x.Close();$up++}catch{}}; $sw.Stop(); [pscustomobject]@{Id="C1";Ms=[math]::Max(1,[int]($sw.ElapsedMilliseconds/4));Up=$up} }
-    $S2 = { [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; $usd=0.0; try{$wc=New-Object Net.WebClient;$wc.Headers.Add("User-Agent","Engine5D");$usd=[math]::Round([double](($wc.DownloadString("https://coingecko.com")|ConvertFrom-Json).ethereum.usd),2)}catch{}; [pscustomobject]@{Id="C2";Eth=$usd} }
+    $S2 = { $tf = Join-Path (Get-Location).Path "portfolio_truth_seal.json"; $nav = 0; $btc = 0; if (Test-Path $tf) { $t = Get-Content $tf -Raw | ConvertFrom-Json; $nav = [math]::Round($t.net_portfolio_usd / 1e9, 2); $btc = $t.btc_concentration_pct }; [pscustomobject]@{Id="C2";NavB=$nav;BtcPct=$btc} }
     $S3 = { $os=Get-CimInstance Win32_OperatingSystem; $ram=[math]::Round(100-(($os.FreePhysicalMemory/$os.TotalVisibleMemorySize)*100),2); $tcp=(Get-NetTCPConnection -EA SilentlyContinue|Measure-Object).Count; [pscustomobject]@{Id="C3";Ram=$ram;Tcp=[math]::Max(1,$tcp)} }
     $S4 = { [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; $xyo=0.0; $st="LOCAL_WITNESS"; try{$wc=New-Object Net.WebClient;$wc.Headers.Add("User-Agent","Engine5D-XYO");$xyo=[math]::Round([double](($wc.DownloadString("https://coingecko.com")|ConvertFrom-Json)."xyo-network".usd),6);if($xyo -gt 0){$st="XYO_ORACLE_SYNCED"}}catch{}; [pscustomobject]@{Id="C4";XyoUsd=$xyo;WitnessState=$st} }
     $Jobs = foreach ($sb in @($S1,$S2,$S3,$S4)) { $p=[powershell]::Create().AddScript($sb); $p.RunspacePool=$Pool; [pscustomobject]@{P=$p;H=$p.BeginInvoke()} }
@@ -44,7 +44,7 @@ function Render-Hud([int]$T,[string]$H,[string]$Bw,$Tel,[string]$Sig,[double]$F,
     Clear-Host
     Write-Host "================================================================================" -ForegroundColor DarkGray
     Write-Host " DIAMOND HUT // XYO EXTERNAL WITNESS + 3-ENGINE CORE | Tick:#$T" -ForegroundColor White
-    Write-Host " C1[MESH]:$($c1.Ms)ms ($($c1.Up)/4) | C2[ETH]:`$$($c2.Eth) | C3[RAM]:$($c3.Ram)% | C4[XYO]:`$$($c4.XyoUsd) ($($c4.WitnessState))" -ForegroundColor Yellow
+    Write-Host " C1[MESH]:$($c1.Ms)ms ($($c1.Up)/4) | C2[NAV]:`$($c2.NavB)B ($($c2.BtcPct)% BTC) | C3[RAM]:$($c3.Ram)% | C4[XYO]:`$$($c4.XyoUsd) ($($c4.WitnessState))" -ForegroundColor Yellow
     Write-Host " XYO BoundWitness: $($Bw.Substring(0,22))... | Force:$([math]::Round($F,1))N | Quartz:$([math]::Round($V,2))V" -ForegroundColor Cyan
     Write-Host " EA:$Sig | Status:$St" -ForegroundColor $Col
     Write-Host "================================================================================`n" -ForegroundColor DarkGray

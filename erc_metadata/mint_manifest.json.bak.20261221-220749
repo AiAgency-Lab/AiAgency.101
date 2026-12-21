@@ -1,0 +1,21 @@
+﻿{
+    "schema":  "robdoenet-mint-manifest-v1",
+    "generated_at":  "2026-12-21T10:17:18.1856924Z",
+    "erc721_seal":  {
+                        "contract":  "RobdoeTriAnchorSeal",
+                        "tri_merkle_root":  "0x573e3dbc22300eb7bd41d397a7fc5c809ea02f1ef6fe5d08c86473cd9e73fa64",
+                        "ledger_entry_hash":  "0x0000000000000000000000000000000000000000000000000000000000000000",
+                        "btc_height":  981050,
+                        "utc_epoch_sec":  1797848238,
+                        "token_uri":  "sha256://1ae24901bd7ca804be1a163bfa0b0254cf829a51b124a9d2482f1b42453e8dd3"
+                    },
+    "erc1155_geo":  {
+                        "contract":  "RobdoeEcoGeo1155",
+                        "token_id":  1,
+                        "amount":  100,
+                        "geo_cell_hash":  "0x24adbeb6565448ba3c2ae980e8b442af261ef898e25df59beffae62043bf5997",
+                        "audit_chain_tip":  "0x0000000000000000000000000000000000000000000000000000000000000000",
+                        "regime":  "ECO-GEO-BATCH",
+                        "uri":  "sha256://edad027a7e8081043fef317d50469c4eb159cd5577db9b6a3484bd5fe22ea64f"
+                    }
+}

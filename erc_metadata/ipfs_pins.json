@@ -1,0 +1,16 @@
+﻿[
+    {
+        "File":  "erc721_seal.json",
+        "SHA256":  "1ae24901bd7ca804be1a163bfa0b0254cf829a51b124a9d2482f1b42453e8dd3",
+        "Uri":  "sha256://1ae24901bd7ca804be1a163bfa0b0254cf829a51b124a9d2482f1b42453e8dd3",
+        "Mode":  "offline-local",
+        "StampedAt":  "2026-12-21T10:17:18.0523234Z"
+    },
+    {
+        "File":  "erc1155_geo_1.json",
+        "SHA256":  "edad027a7e8081043fef317d50469c4eb159cd5577db9b6a3484bd5fe22ea64f",
+        "Uri":  "sha256://edad027a7e8081043fef317d50469c4eb159cd5577db9b6a3484bd5fe22ea64f",
+        "Mode":  "offline-local",
+        "StampedAt":  "2026-12-21T10:17:18.0563223Z"
+    }
+]

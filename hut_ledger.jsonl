@@ -1,0 +1,12 @@
+﻿{"timestamp":"2026-12-22T08:41:28.6445141+11:00","tick":1,"chain_hash":"35c062d163c8bc7cf20d3885bc1668c706dc1e53a6c5d301d892fa8ce1bce582","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:29.2565749+11:00","tick":2,"chain_hash":"e5fbe9877b548b8d183f63a418f34ef2f71eb1b780cca86a8ae28be5d85c0e58","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:29.8585994+11:00","tick":3,"chain_hash":"ea35ab09f5e229ef71c4600e31f4683b35317eefd0501659ffe317833350884f","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:30.4238612+11:00","tick":4,"chain_hash":"3753d425af66e7a94418f6467a7ee1aaaea1708ca44dbd9be3cb6a3176e4dc80","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:30.9909717+11:00","tick":5,"chain_hash":"f6099b410add7e3ec9d12e845073b35f91106c7b9d74fdd98acf098337491876","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:31.5760639+11:00","tick":6,"chain_hash":"5215aad07654a42d8e44f0407cd70c874d7c7d7975429b3aea3019159dcd3716","status":"REBUILT_FROM_VAULT","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:32.9892203+11:00","tick":7,"chain_hash":"59395ad6bc8b5f67d3aa0c152bc3380f3d740a1ee2de7976234693a14bd1b831","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:33.5389188+11:00","tick":8,"chain_hash":"830ae5582eb3c2c58a176be61d1c19656d50072f20403b8fb802dff36432b268","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:34.1383837+11:00","tick":9,"chain_hash":"ee6eddea40402f9b566b499e65542175cdaea8235904ffcaeeb059a7f19bef1c","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:34.7054803+11:00","tick":10,"chain_hash":"7e083daef084e1fa436233e3f1916dabd0bbec1d2bbdd37339e94b4680aed56c","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:35.2541462+11:00","tick":11,"chain_hash":"3af22ba9f255916a43d739577bcb0b297f0853a8eafad86555579d0475a0df6d","status":"SHIELD_LOCKED","shield_max":12690}
+{"timestamp":"2026-12-22T08:41:35.8017647+11:00","tick":12,"chain_hash":"6e77bbd0eec8ce6b71971bbdab94908e11b426ba122e240a5db965a92fb571cb","status":"SHIELD_LOCKED","shield_max":12690}

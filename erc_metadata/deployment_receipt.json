@@ -1,0 +1,19 @@
+{
+  "schema": "robdoenet-deployment-receipt-v1",
+  "deployed_at": "2026-12-21T11:09:38.808Z",
+  "chain_id": "31337",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "contracts": {
+    "erc20_rbdn": "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+    "erc721_seal": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+    "erc1155_geo": "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6"
+  },
+  "mints": {
+    "erc721_seal_tx": "0xb300d3162872c5ca26b68f1eb8c79080b42c7f0ed852a143f7db8546c6390b32",
+    "erc721_token_id": 1,
+    "erc1155_geo_tx": "0xfd0ee27a678740ce612d519243d6fa983daa7d3dfef5a8e3b2bdd3377bedf85b",
+    "erc1155_token_id": 1,
+    "erc1155_amount": 100
+  },
+  "manifest_source": "C:\\bitcoin-erc721\\erc_metadata\\mint_manifest.json"
+}
