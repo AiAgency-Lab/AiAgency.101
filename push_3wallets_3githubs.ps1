@@ -1,4 +1,4 @@
-#Requires -Version 5.1
+﻿#Requires -Version 5.1
 param([string]$Repo1Url = $env:GITHUB_REPO_1, [string]$Repo2Url = $env:GITHUB_REPO_2, [string]$Repo3Url = $env:GITHUB_REPO_3)
 $ErrorActionPreference = "Continue"
 $BaseDir = (Get-Location).Path
@@ -17,7 +17,7 @@ $Bindings = @(
     @{ Remote="gh_vault3"; Wallet="0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"; Role="Custody Lite XYO Signer";      Url=$Repo3Url }
 )
 $Cascade = if (Test-Path .\genesis_witness_cascade.json) { Get-Content .\genesis_witness_cascade.json -Raw | ConvertFrom-Json } else { [pscustomobject]@{ order4_btree_root="0x"+("0"*64) } }
-$BTreeRoot = [string]$Cascade.order4_btree_root
+$BTreeRoot = [string]($Cascade.order4_btree_arcs_root, $Cascade.order4_btree_root | Where-Object { $BTreeRoot = [string]$Cascade.order4_btree_root } | Select-Object -First 1)
 if (-not (Test-Path (Join-Path $BaseDir ".git"))) { git init -q }
 git config user.name "RobdoeNet-Sovereign-Oracle"; git config user.email "oracle@aiagency101.xyo"
 $existingRemotes = @(git remote 2>$null)
