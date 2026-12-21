@@ -1,0 +1,168 @@
+﻿{
+    "schema":  "ROBDOENET.COM-XYO-HYPER-WITNESS-SEAL-V5",
+    "domain":  "robdoenet.com",
+    "timestamp_utc":  "2026-12-19T18:01:59.038Z",
+    "hyper_merkle_root":  "0x34c6eee35eb215502f2ae7ca06a1ba9a438e40c67a19e1e9adb3dfa1af01ff16",
+    "secp256k1_signature":  "0x319f682b334e4cdfe51218edba8c9bb9d5ad0583e8db48fc9c77c425f5f0ae0a1275c9d3ce8c763b1d0a26970deb810dd5a07553ca46c60eb09335ab6cc9f6421b",
+    "com5_hardware_root":  "0x1bea2c9eb223383387095ecb19957cd28f379e2826c1eea7938a462809393152",
+    "btree_roothash":  "0x05ab4823d5ae178540a5e14eb830ac3a7afa8aa6593e2aede5874bda643b0de0",
+    "total_indexed_keys":  5975,
+    "witnesses_live":  "4/22",
+    "parallel_latency_ms":  3769,
+    "witnesses":  [
+                      {
+                          "id":  "sat_01_goes_xray",
+                          "status":  "FALLBACK",
+                          "sha":  "0x16a83a4307eb057ba66af2073cacac6bf163a355a72a646d34ef7d14fa70dfd0",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_02_goes_mag",
+                          "status":  "FALLBACK",
+                          "sha":  "0x80f2452d4b45a5938203f772a63691033f3145a958cae149a6ece13900b9f26e",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_03_goes_protons",
+                          "status":  "FALLBACK",
+                          "sha":  "0x3a0d0e8a50ac386e0f3931bb42096c4cb3086422617c69a2df47d45a11cc67ff",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_04_goes_electrons",
+                          "status":  "FALLBACK",
+                          "sha":  "0x546c1a3dbcaba7ef95f2e4035172a85832ae25723d71b6cd1149a79ad811855d",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_05_dscovr_plasma",
+                          "status":  "FALLBACK",
+                          "sha":  "0x2fcea845605f91b039a404f4aaeba37e2d28e4456cac850f1b2c38807965c791",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_06_dscovr_mag",
+                          "status":  "FALLBACK",
+                          "sha":  "0x21efad9e1a1de78fb0698923360f87cc38dea4b775709993c743261cb98434e0",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_07_planetary_kp",
+                          "status":  "FALLBACK",
+                          "sha":  "0x0922b80ef4fe902851da2f62e20d9f21a03c66ba4f9ca3fd0ee81ce42a7b7e0f",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_08_tle_stations",
+                          "status":  "FALLBACK",
+                          "sha":  "0x1dee1f1e814906d57c0f99d7757d5fb7b74d370e8c42b4f42d2e2234012e7246",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_09_tle_gps",
+                          "status":  "FALLBACK",
+                          "sha":  "0x8235a2e2a145a130f47794d5988e8f9dfbf9ddd689e4fc3caf7fb600d52a4563",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_10_tle_galileo",
+                          "status":  "FALLBACK",
+                          "sha":  "0xefe0e98914ec09b35ebf29c8eb93f012311d15e19e6879c4327a329f6cf9b569",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_11_tle_glonass",
+                          "status":  "FALLBACK",
+                          "sha":  "0xd5863704f83e9cbb305cf98965252ded43f56002bb57c6d6b0f7e9dc2f90c6ab",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_12_tle_beidou",
+                          "status":  "FALLBACK",
+                          "sha":  "0xf753fd4ac3b04b7bcfe2e31e427997b6b3aabeefafc616275c2442da69ad399c",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_13_tle_starlink",
+                          "status":  "FALLBACK",
+                          "sha":  "0xbcd20cd16e26d6d01867fd203c6b794ae800af825c79528e967ae507b80ca28c",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_14_tle_iridium",
+                          "status":  "FALLBACK",
+                          "sha":  "0x1df2d2a58baee48cf815561b1d0bac057a6d07b5abe894ccdc29b68efc250bee",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_15_tle_goes",
+                          "status":  "FALLBACK",
+                          "sha":  "0x673c8fc842b0ec6424481ab87f4af39db624aa99f0727cf3aded1076266fbb0d",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_16_tle_noaa",
+                          "status":  "FALLBACK",
+                          "sha":  "0xfb362177795f4655d35ac19319bb56d43f9d18a9da15ec5439ebf9cb3f522c2d",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "sat_17_tle_weather",
+                          "status":  "FALLBACK",
+                          "sha":  "0xad5a1e5c180b74ad2172e27b605df58330c3b448446b5bc95ca4c5ddbe14d296",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "witness_xyo_archivist",
+                          "status":  "FALLBACK",
+                          "sha":  "0x70b76c13580adaa75be49c54a9833dbe7a70e0bcc7a149e0eec8942265a1bfb4",
+                          "bytes":  0,
+                          "tls":  "NONE"
+                      },
+                      {
+                          "id":  "witness_xyo_explorer",
+                          "status":  "LIVE",
+                          "sha":  "0xe226309f84abd6fd4f7edd8bfbc7c71c6ed61e084b9fc3d96d67b77683c4336d",
+                          "bytes":  8528,
+                          "tls":  "2AEF667F712C29DED287F9519025F6C3E52D5465"
+                      },
+                      {
+                          "id":  "witness_royal_uk",
+                          "status":  "LIVE",
+                          "sha":  "0x116c08da26b475e2958671369c0a6dd5b3a6b389c112082d65e235ded008911f",
+                          "bytes":  64607,
+                          "tls":  "067A2A609C2FCF6DCF2C3E7A101084877E74FE34"
+                      },
+                      {
+                          "id":  "witness_nist_beacon",
+                          "status":  "LIVE",
+                          "sha":  "0xf03104893d94001f0def8c810a71f5c6ddd4695aebbf2cbfd7d12f9d3195c2e9",
+                          "bytes":  3633,
+                          "tls":  "B6CBE852CA121A6F2E8745B98B9B3DAEB9A916EC"
+                      },
+                      {
+                          "id":  "witness_drand_entropy",
+                          "status":  "LIVE",
+                          "sha":  "0x7daac46e83dd582fc2db6d0b5f1a735c303478e799a50db9cf328da828a3206a",
+                          "bytes":  520,
+                          "tls":  "BC09A57A71C4FF5D9014D35DC8214F990BC683E1"
+                      }
+                  ]
+}

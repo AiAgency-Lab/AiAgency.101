@@ -1,0 +1,525 @@
+﻿{
+    "schema":  "ROBDOENET-ERC721-72BAND-STRING-THEORY-1OF1-V2",
+    "timestamp_utc":  "2026-12-19T19:43:10Z",
+    "token_id":  1,
+    "supply":  "1-of-1",
+    "owner_wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "anchors":  [
+                    "07/01",
+                    "13/03"
+                ],
+    "total_strings":  72,
+    "color_bands":  14,
+    "elements":  [
+                     "EARTH",
+                     "WIND",
+                     "WATER",
+                     "FIRE"
+                 ],
+    "strings_72":  [
+                       {
+                           "string_id":  1,
+                           "element":  "EARTH",
+                           "band":  "Earth Star",
+                           "hex_color":  "#4A2C2A",
+                           "waveform":  "#hpZLJUYUJL0OOOQCXnt{-\u003c!I;I!\u003c-})/frrjt|1}[][{(fnXLZqdbdqZLUcnrjjruzUL0OZOQJX"
+                       },
+                       {
+                           "string_id":  2,
+                           "element":  "EARTH",
+                           "band":  "Earth Star",
+                           "hex_color":  "#4A2C2A",
+                           "waveform":  "#hqOLUXzXYUJLLLJXvj(]~!;^^^:l\u003c-}(tjrrjt/()1)(txcJOpho##*hdmQUzvuuvcYJL0O0QJX"
+                       },
+                       {
+                           "string_id":  3,
+                           "element":  "EARTH",
+                           "band":  "Earth Star",
+                           "hex_color":  "#4A2C2A",
+                           "waveform":  "*kw0JXcvvczXYYYzvr/{-\u003eI^. .^;i_[(trnuunxrjffrncJ0qh#\u0026%%8W*kw0UzuxxxnvzXYYXcn"
+                       },
+                       {
+                           "string_id":  4,
+                           "element":  "EARTH",
+                           "band":  "Earth Star",
+                           "hex_color":  "#4A2C2A",
+                           "waveform":  "obmLYcuxxxnuvcvuxf([+i;\u0027   \u0027;i_}|ruzYUUYXzcccXJQmdoM%@@@8Map0Uvrt|((|/tfjjf/"
+                       },
+                       {
+                           "string_id":  5,
+                           "element":  "EARTH",
+                           "band":  "Earth Star",
+                           "hex_color":  "#4A2C2A",
+                           "waveform":  "apOJznrfffjrxxxrj/1]+i;^...,I\u003e?1fuXCQOOO0LCJJCLOwda#\u00268%8W*kmLzr|{?___-?[{1)1"
+                       },
+                       {
+                           "string_id":  6,
+                           "element":  "EARTH",
+                           "band":  "Earth Star",
+                           "hex_color":  "#4A2C2A",
+                           "waveform":  "kwQYurt|(||/tfjft|1[_\u003el:,^,;i+}|xXCOwpdpqwZ0QLQ0Owpka***abwQYn/}_\u003c!ll!\u003e~-[{)"
+                       },
+                       {
+                           "string_id":  7,
+                           "element":  "EARTH",
+                           "band":  "Root",
+                           "hex_color":  "#E53935",
+                           "waveform":  "dZJcxt(1111(|/ttt|)}?+\u003e!lIli~])jvJOqbhhhkdwZQLCJCLQOmqppqmQUvj(]+iI;;I!~-}(t"
+                       },
+                       {
+                           "string_id":  8,
+                           "element":  "EARTH",
+                           "band":  "Root",
+                           "hex_color":  "#E53935",
+                           "waveform":  "qQYuf(1}[[}1(|/ttt|){]-+\u003c\u003c\u003c+?{/xXLmdkaoakdwOCUzcvczXUCLQQLJXvr|{?~\u003ei!\u003e~-}(fn"
+                       },
+                       {
+                           "string_id":  9,
+                           "element":  "EARTH",
+                           "band":  "Root",
+                           "hex_color":  "#E53935",
+                           "waveform":  "ZCcr/1[]?][{)|tfjjft|)}[?-?]}(fnXLZpbhhkbqOLYvnjffjrnvzYUJJUXvxf({[?-?]{(fnz"
+                       },
+                       {
+                           "string_id":  10,
+                           "element":  "EARTH",
+                           "band":  "Root",
+                           "hex_color":  "#E53935",
+                           "waveform":  "0Yuf(}]?-?[{)/frnnnxrf|)1{}{)|fnzJ0mqddpwOLYvrt|()(|frvXUCQQQLUXvxf/())(/fxv"
+                       },
+                       {
+                           "string_id":  11,
+                           "element":  "EARTH",
+                           "band":  "Root",
+                           "hex_color":  "#E53935",
+                           "waveform":  "Czxt1[?--?[1|fxuczzcvnrf/()))|tjuzUL0OZO0CYcxf|)11)(txvYLOwqppwZQJznjt|(((|t"
+                       },
+                       {
+                           "string_id":  12,
+                           "element":  "EARTH",
+                           "band":  "Sacral",
+                           "hex_color":  "#FB8C00",
+                           "waveform":  "Ucr|1[?-?]})truzYUJUYzvxf/()11(|fruzYJJCJYzvxf/|((|truYLZpkaooabqOJcx/)}]--?"
+                       },
+                       {
+                           "string_id":  13,
+                           "element":  "EARTH",
+                           "band":  "Sacral",
+                           "hex_color":  "#FB8C00",
+                           "waveform":  "Yuj|{[]?]}1/juzUCQQQCUzuj/){}[[}1(tjnvzXXXzcunrjjjrncYLZqko#M#*hpOJvf)]~ilII"
+                       },
+                       {
+                           "string_id":  14,
+                           "element":  "EARTH",
+                           "band":  "Sacral",
+                           "hex_color":  "#FB8C00",
+                           "waveform":  "znf|1}[[}1|fnzUL0OZOQJXuj|{]-_+_-]{(trucXYUUYXXzzzzYJLOmpkao*ohdmLzr(]~l,\u0027.."
+                       },
+                       {
+                           "string_id":  15,
+                           "element":  "EARTH",
+                           "band":  "Sacral",
+                           "hex_color":  "#FB8C00",
+                           "waveform":  "znj|)1{{)|fxcYC0ZmmZQJznt)]_\u003ci!i\u003e~-}(fnzUCQ0OO00QQLQQ0OZwqpdpqwOCXn/{_\u003e;^..."
+                       },
+                       {
+                           "string_id":  16,
+                           "element":  "EARTH",
+                           "band":  "Sacral",
+                           "hex_color":  "#FB8C00",
+                           "waveform":  "cnjt|()(|frvXJQOmmmOLUvr|}_\u003el;:;Ii+])fuYLZqdbbbdpwmO0QLLLLLLLCJYcnj|{?+\u003elIII"
+                       },
+                       {
+                           "string_id":  17,
+                           "element":  "EARTH",
+                           "band":  "Solar Plexus",
+                           "hex_color":  "#FDD835",
+                           "waveform":  "zuxjt//tfruzUL0ZmZOQJznt{-\u003cl:^^,;!~[(rzLmdh*##*okdwOLUXcvuuuuuunnxjf/){[]---"
+                       },
+                       {
+                           "string_id":  18,
+                           "element":  "EARTH",
+                           "band":  "Solar Plexus",
+                           "hex_color":  "#FDD835",
+                           "waveform":  "XvnxrjjrxucXJL0OO0QJXuf([+i;,\u0027\u0027,;i_{tuJZdoM\u002688W#hpZLYvxf/||//fjxnuvvuuxrft|("
+                       },
+                       {
+                           "string_id":  19,
+                           "element":  "WIND",
+                           "band":  "Solar Plexus",
+                           "hex_color":  "#FDD835",
+                           "waveform":  "YzcunnnuvczYJCLQLCUXvr|{-\u003c!;,^,;!~](rXQqh#\u0026%%8W*bwQYuj|){}{1(/jncYJCLLCUzvrt"
+                       },
+                       {
+                           "string_id":  20,
+                           "element":  "WIND",
+                           "band":  "Solar Plexus",
+                           "hex_color":  "#FDD835",
+                           "waveform":  "JYXzccccczXYUJJJUYzur/)[_\u003c!I;;Ii~?1fvUOpa#W\u0026\u0026M*kq0Uvr/1}[[}1|juzJQZmwmZQJcx/"
+                       },
+                       {
+                           "string_id":  21,
+                           "element":  "WIND",
+                           "band":  "Solar Plexus",
+                           "hex_color":  "#FDD835",
+                           "waveform":  "LCJUYXXXXXXXXXXzcunjt({]-~\u003eii\u003e\u003c+]{/xzJOqbao*oabqOCXnj/)111(/juXJQZwqqwOLYut1"
+                       },
+                       {
+                           "string_id":  22,
+                           "element":  "WIND",
+                           "band":  "Higher Solar",
+                           "hex_color":  "#C0CA33",
+                           "waveform":  "0QLLCJUYXzzcvvunxjf/(){[?-___-?[1|fnzUQOwpddpqmOLUXvnrfffjrnvXULQOZO0QJznf)]"
+                       },
+                       {
+                           "string_id":  23,
+                           "element":  "WIND",
+                           "band":  "Higher Solar",
+                           "hex_color":  "#C0CA33",
+                           "waveform":  "ZZO0QCJYXcvnxrjft/|()11{{}}}{{1(|tjxvzYJCQ00O00QLCJUYXzzczzXXYYUUUYXzvnj/)}]"
+                       },
+                       {
+                           "string_id":  24,
+                           "element":  "WIND",
+                           "band":  "Higher Solar",
+                           "hex_color":  "#C0CA33",
+                           "waveform":  "qwmZ0LJYcuxjt/|()))))(((||////tttffjrxnuvzXUJCQ0OOZZZOO0QCJUXzvuxrjt//|())11"
+                       },
+                       {
+                           "string_id":  25,
+                           "element":  "WIND",
+                           "band":  "Higher Solar",
+                           "hex_color":  "#C0CA33",
+                           "waveform":  "ddqmOLJXvxf/(1{{{{1)|/tjrrxxxrjft/||(||/frncYC0mqdkhhkbpm0CXvrt(1}[[[}{)(/fr"
+                       },
+                       {
+                           "string_id":  26,
+                           "element":  "WIND",
+                           "band":  "Higher Solar",
+                           "hex_color":  "#C0CA33",
+                           "waveform":  "kbdwOLYcxf|1}[]][{1|tjxuvcccvnrf/){}[[[{)/rvYQwba#W\u0026WMokq0Uuf(}-+~~+-]1|jnzY"
+                       },
+                       {
+                           "string_id":  27,
+                           "element":  "WIND",
+                           "band":  "Heart",
+                           "hex_color":  "#43A047",
+                           "waveform":  "ahbqOCXnf({[?--?[{(truzXUUUXcuj/)}?_++_?}|rcCmb*\u0026%@@B\u0026*bmCvf)]+\u003cii\u003e+?{|rvYCQ"
+                       },
+                       {
+                           "string_id":  28,
+                           "element":  "WIND",
+                           "band":  "Heart",
+                           "hex_color":  "#43A047",
+                           "waveform":  "*abw0Uvr|{]-_+_?})/rvXUCLLJYcxt)[-~\u003ei\u003e~-{/nYOdo\u0026B$$$%MaqQXr|}-~\u003c\u003c~_]{|juXUCL"
+                       },
+                       {
+                           "string_id":  29,
+                           "element":  "WIND",
+                           "band":  "Heart",
+                           "hex_color":  "#43A047",
+                           "waveform":  "*abmLXnt1]-+~+_]{|juXJLQQLJXuj(}-\u003ci!!\u003e+])jcLwh#8B@B%MapOUvj({]???[{)/fxuvccc"
+                       },
+                       {
+                           "string_id":  30,
+                           "element":  "WIND",
+                           "band":  "Heart",
+                           "hex_color":  "#43A047",
+                           "waveform":  "#adZJcj(}-+\u003c~+-}(fnzJL00QCYvr|{?~\u003e!!\u003e~?1tuUOph#W\u0026\u0026M*hpZLYvxf/||||//tfffft/|("
+                       },
+                       {
+                           "string_id":  31,
+                           "element":  "WIND",
+                           "band":  "Heart",
+                           "hex_color":  "#43A047",
+                           "waveform":  "#hq0Yn/{?+~\u003c~_]1/xcULQ0QLUcxt1]_\u003c\u003e\u003e\u003c+]1/xXCZqbhaahbpwZQCUXzccvvunxrf/({[?-_+"
+                       },
+                       {
+                           "string_id":  32,
+                           "element":  "WIND",
+                           "band":  "Higher Heart",
+                           "hex_color":  "#00ACC1",
+                           "waveform":  "*kmCcj([-~\u003c~+?{|jvXJLQQCUznf(}?_++_?[)txcUL0ZmwwmZOO0QQQ00000QLJXuj|{?~ilIIl"
+                       },
+                       {
+                           "string_id":  33,
+                           "element":  "WIND",
+                           "band":  "Higher Heart",
+                           "hex_color":  "#00ACC1",
+                           "waveform":  "odOUut1]_~~+?}(fncYJCCJYcnf|{[???]}1|jnvXUJCCCJJJJJCQ0ZwpbkkbpZLXn/}+!;^\u0027^:l"
+                       },
+                       {
+                           "string_id":  34,
+                           "element":  "WIND",
+                           "band":  "Higher Heart",
+                           "hex_color":  "#00ACC1",
+                           "waveform":  "hqQzr|}?_+_?[)trvzYUUYzvxf|1{}}}1(/jxuczzzzcvuuuvcYC0wda*MM#obmCvf{_i;^\u0027^:l\u003c"
+                       },
+                       {
+                           "string_id":  35,
+                           "element":  "WIND",
+                           "band":  "Higher Heart",
+                           "hex_color":  "#00ACC1",
+                           "waveform":  "bZJvf)[?--?[1/jnczXXzvnjt()111(/frnvczzcvnrftttfxvYQwb*W8%8Map0Xr(]~!I;Il\u003e+]"
+                       },
+                       {
+                           "string_id":  36,
+                           "element":  "WIND",
+                           "band":  "Higher Heart",
+                           "hex_color":  "#00ACC1",
+                           "waveform":  "p0Ynt1[]?]}1|fxuvccunjt|)11)(/jxvzXYYXcnrt()11(txzCmboW8%8WodOUut1[-+~+_?]}1"
+                       },
+                       {
+                           "string_id":  37,
+                           "element":  "WATER",
+                           "band":  "Throat",
+                           "hex_color":  "#1E88E5",
+                           "waveform":  "wCcr|1}[[{)|frnuunxjt|)1{1)|fxvXUCCJYznj|1}[[{(fuUOpa#W\u0026W#hpOJcxf|()))((((){"
+                       },
+                       {
+                           "string_id":  38,
+                           "element":  "WATER",
+                           "band":  "Throat",
+                           "hex_color":  "#1E88E5",
+                           "waveform":  "OUvj|1{{1(/frnnnxjt(1{}}{)|juzULQQLJXuj|{[]]})tnYQwbao*okpmQJXvunnnuuunxf|{?"
+                       },
+                       {
+                           "string_id":  39,
+                           "element":  "WATER",
+                           "band":  "Throat",
+                           "hex_color":  "#1E88E5",
+                           "waveform":  "QXnf|()(|tjxnnxrf|1}]??[{|juXC0OO0CYvj|1[]]})tnXLZqdbdpwOLJYXzXYUCLLLJXuf1?\u003e"
+                       },
+                       {
+                           "string_id":  40,
+                           "element":  "WATER",
+                           "band":  "Throat",
+                           "hex_color":  "#1E88E5",
+                           "waveform":  "Ccxf/|/tfrxnnxjt({]-__?})fuXC0ZZOLUcr/){}}1|juXC0ZmmOQCUXzczXULOmwqwOLXx(]\u003cI"
+                       },
+                       {
+                           "string_id":  41,
+                           "element":  "WATER",
+                           "band":  "Throat",
+                           "hex_color":  "#1E88E5",
+                           "waveform":  "Uvxftffrxuuunj/)[-+~~+?{/xzC0ZZOQUcxt(11)|fxcYCQ00LJYcunxnvXC0wdbkdw0Un/}_\u003el"
+                       },
+                       {
+                           "string_id":  42,
+                           "element":  "WATER",
+                           "band":  "Throat",
+                           "hex_color":  "#1E88E5",
+                           "waveform":  "Xuxrjrnuvcvurt)[_~\u003e\u003e\u003c_[(rcUQOZOQUznf/|(/fxvYCLQQCUzurftfjnzCOqbhhbq0Uuf)[-__"
+                       },
+                       {
+                           "string_id":  43,
+                           "element":  "WATER",
+                           "band":  "Alta Major",
+                           "hex_color":  "#3949AB",
+                           "waveform":  "zunxnuczzzvnf([_\u003ci!i~?1tuYC000CUcnjt/tjncYCQ00QJXuj/((|txcJOwdbbpZLXnf|)11)|"
+                       },
+                       {
+                           "string_id":  44,
+                           "element":  "WATER",
+                           "band":  "Alta Major",
+                           "hex_color":  "#3949AB",
+                           "waveform":  "zvuuczXYYzvr|}_\u003c!ll\u003e_}|rcUCLLJXvxjffjxcYLOZmZQJzxt(11)/rcU0mqqwOLYvrt//tjxvz"
+                       },
+                       {
+                           "string_id":  45,
+                           "element":  "WATER",
+                           "band":  "Alta Major",
+                           "hex_color":  "#3949AB",
+                           "waveform":  "zcczYUJJUznt1?\u003c!II!~?)fuzUJUYcnrfffrvXCOwqqwOJzxt(11(txcUQOZOQJznjt//frvXJLL"
+                       },
+                       {
+                           "string_id":  46,
+                           "element":  "WATER",
+                           "band":  "Alta Major",
+                           "hex_color":  "#3949AB",
+                           "waveform":  "zzXUJLLCYcr([~!I;l\u003e_}|rvzXXcnrfttfxcU0wdbbpZLXnf|)(/jnzJLQQCYvrt()(/jnXJQO0Q"
+                       },
+                       {
+                           "string_id":  47,
+                           "element":  "WATER",
+                           "band":  "Alta Major",
+                           "hex_color":  "#3949AB",
+                           "waveform":  "XYJLQ0QCYut{_\u003el;Ii~])fxvvvnrt|(|trcJOqbhkdwQYujt/tjncYCLLJXuj|1}}1|juYC0O0CX"
+                       },
+                       {
+                           "string_id":  48,
+                           "element":  "WATER",
+                           "band":  "Third Eye",
+                           "hex_color":  "#5E35B1",
+                           "waveform":  "UJL0OO0Czr(]~!II!\u003c?{/jxnxjt()1)|jvJOpkahbq0UcnrjxuzULQQLUcr|{]?]}(fuXJLLJXuj"
+                       },
+                       {
+                           "string_id":  49,
+                           "element":  "WATER",
+                           "band":  "Third Eye",
+                           "hex_color":  "#5E35B1",
+                           "waveform":  "CQOmmZ0Jvf{_\u003elIl\u003e_}(tjrjt({}[})tnU0qkaakqOJXvuucXC0ZZOQYuf)[-_?[)fnzYYXvxt(1"
+                       },
+                       {
+                           "string_id":  50,
+                           "element":  "WATER",
+                           "band":  "Third Eye",
+                           "hex_color":  "#5E35B1",
+                           "waveform":  "QOmqqmQYx|]~il!\u003e+[1/fft(1[?-?}(rzQwbhhbqOCYzczULOwppw0Uvf1]--?}(fnvcvxf(}]?]"
+                       },
+                       {
+                           "string_id":  51,
+                           "element":  "WATER",
+                           "band":  "Third Eye",
+                           "hex_color":  "#5E35B1",
+                           "waveform":  "OwppqZLcj1-\u003ci!\u003e+]1|/t|)}-+~+?{tvJZpbbdw0CYXXULZpkhhdmCcj(}]]})/rnunj/{?+\u003c~_["
+                       },
+                       {
+                           "string_id":  52,
+                           "element":  "WATER",
+                           "band":  "Third Eye",
+                           "hex_color":  "#5E35B1",
+                           "waveform":  "wpbdqOJu/}_\u003ei\u003e+?{(//(1]+\u003ci\u003e~](xXQmqpwZQJYXUCOph*#*hqQXx/)11(trnunr/{-\u003c!l!\u003c?)"
+                       },
+                       {
+                           "string_id":  53,
+                           "element":  "WATER",
+                           "band":  "Crown",
+                           "hex_color":  "#8E24AA",
+                           "waveform":  "pbkbq0Xr)]+\u003c\u003c+?{(|/({?~illi_}tvJ0ZmOQJYzXULmb*W\u0026W*bZJvrt/trnvzcuj(]~l;:I\u003e-1t"
+                       },
+                       {
+                           "string_id":  54,
+                           "element":  "WATER",
+                           "band":  "Crown",
+                           "hex_color":  "#8E24AA",
+                           "waveform":  "bhhbmCct{?++_]{(//({?~!;;I\u003e?(rzJQQLJXcvcYLwk#8%8MhwLXunnuzYJJYcr)?\u003eI::I\u003e-{|t"
+                       },
+                       {
+                           "string_id":  55,
+                           "element":  "FIRE",
+                           "band":  "Crown",
+                           "hex_color":  "#8E24AA",
+                           "waveform":  "hahdZUn|}-_-]{(/t|1]~l:,:l+}tnXUJUzvnnuzCmkM8B%Wap0JXzXUL0ZOLYx(]\u003cl;Ii~]{(()"
+                       },
+                       {
+                           "string_id":  56,
+                           "element":  "FIRE",
+                           "band":  "Crown",
+                           "hex_color":  "#8E24AA",
+                           "waveform":  "oohpQzj)[??[1|tf/)[+!:^^;\u003e?)juzzcurffrvUZb#8B%WopZLJJLOwpdpZCvt}+\u003ei\u003e+?}))1[_"
+                       },
+                       {
+                           "string_id":  57,
+                           "element":  "FIRE",
+                           "band":  "Crown",
+                           "hex_color":  "#8E24AA",
+                           "waveform":  "*okwCvt1[]}1|fjf|{_i:\u0027\u0027,l+}/ruunjt|(/rzQpoW88MapZ0Q0ZpkooadOXr)]-_?[1||({?\u003c;"
+                       },
+                       {
+                           "string_id":  58,
+                           "element":  "FIRE",
+                           "band":  "Soul Star",
+                           "hex_color":  "#F48FB1",
+                           "waveform":  "#obOYn/1}{)/frrt)?\u003e;\u0027.\u0027;\u003e?)trrf/){{)tuJmk#WM*kqZ00Zph#W\u0026MhwCvt){1(/jrjt1-i:."
+                       },
+                       {
+                           "string_id":  59,
+                           "element":  "FIRE",
+                           "band":  "Soul Star",
+                           "hex_color":  "#F48FB1",
+                           "waveform":  "#apQzr|11)/jxxj|}+l^..,!_}|tt/)}??[)jzQpa**hdm0Q0mbo\u0026%B8*d0Xnftfxuczvr(?\u003e:\u0027."
+                       },
+                       {
+                           "string_id":  60,
+                           "element":  "FIRE",
+                           "band":  "Soul Star",
+                           "hex_color":  "#F48FB1",
+                           "waveform":  "*kmJvf()(trnunf)?i:\u0027.^I~]1||(}?+~_[|nJZdkkdw0LLQmb#8@$%MkZJcuucYJLCYut[~l::l"
+                       },
+                       {
+                           "string_id":  61,
+                           "element":  "FIRE",
+                           "band":  "Soul Star",
+                           "hex_color":  "#F48FB1",
+                           "waveform":  "*bOYnt||trucvx/}~I^\u0027^;\u003e-{)(1[_\u003ci\u003e_}fcLmqqm0CUUCZb#%$$BMkmLYXYC0mwmQXr1-\u003ci\u003e+]"
+                       },
+                       {
+                           "string_id":  62,
+                           "element":  "FIRE",
+                           "band":  "Soul Star",
+                           "hex_color":  "#F48FB1",
+                           "waveform":  "aqQzrt/fruzzvr(?i:^^:i_[1){]~ill\u003e-(xYQOOQJXzzU0po8@@%MkmQCJLZqbkdZJu/}--?{|f"
+                       },
+                       {
+                           "string_id":  63,
+                           "element":  "FIRE",
+                           "band":  "Universal",
+                           "hex_color":  "#ECEFF1",
+                           "waveform":  "kmJvjffrvXYXuf{+l,^:!+]{1{?~l;:l~}tvUCCUzunncCmhW%B\u0026*bmQCLOqkoohqLcj({1(fxvv"
+                       },
+                       {
+                           "string_id":  64,
+                           "element":  "FIRE",
+                           "band":  "Universal",
+                           "hex_color":  "#ECEFF1",
+                           "waveform":  "dOYnjjrvXUUXn|]\u003e;,:l~?{1{?\u003cl,^:!-)rcYYznjfjnX0d*W\u0026MapOLCQmdo##od0Xxt/trvXUYc"
+                       },
+                       {
+                           "string_id":  65,
+                           "element":  "FIRE",
+                           "band":  "Universal",
+                           "hex_color":  "#ECEFF1",
+                           "waveform":  "qLznrxuXJCJzj1_!;;l\u003c?{1{]~l,\u0027^I~}/nvvnj/(|fvCwh*#obmQJJQmb*MMod0XnjjxcULQLXx"
+                       },
+                       {
+                           "string_id":  66,
+                           "element":  "FIRE",
+                           "band":  "Universal",
+                           "hex_color":  "#ECEFF1",
+                           "waveform":  "ZJvxxuzJLLUvt[~lI!\u003c?})1[+!,..,i?)jxnj/){{(rX0phabw0JYYLZboMMapQXuxxcUQZZQYn/"
+                       },
+                       {
+                           "string_id":  67,
+                           "element":  "FIRE",
+                           "band":  "Universal",
+                           "hex_color":  "#ECEFF1",
+                           "waveform":  "0YunuzJQ0QYn(?\u003e!!\u003c-})){-i:. \u0027I+}/jjt)}??}/uCmpdqOJXczJOda#*hwLznxuXCOwm0Yn/1"
+                       },
+                       {
+                           "string_id":  68,
+                           "element":  "FIRE",
+                           "band":  "Source / Gold",
+                           "hex_color":  "#FFD54F",
+                           "waveform":  "LzuucUQOOLzj{_\u003ei\u003c-}(()]\u003c;\u0027 .:\u003e](tt|1]_+?1jXQmwZLXunuXQqhoadZUvxxuXLZwmQXr|1)"
+                       },
+                       {
+                           "string_id":  69,
+                           "element":  "FIRE",
+                           "band":  "Source / Gold",
+                           "hex_color":  "#FFD54F",
+                           "waveform":  "JcuvYLOmOCv/[+\u003c~-}(/|{_!^ .,!-1|/(}-~\u003c+[/uJ0OQUvrjxcCmdhbqQznjjuXLZmOJvf)1)t"
+                       },
+                       {
+                           "string_id":  70,
+                           "element":  "FIRE",
+                           "band":  "Source / Gold",
+                           "hex_color":  "#FFD54F",
+                           "waveform":  "YcvzJOmwOUx)?++-}(tt(]\u003c:. ^l+}(|(}_\u003ei\u003c-)rXCLJzxf/fnYOqdpZJvjtfnXLOOLXx|{}1tu"
+                       },
+                       {
+                           "string_id":  71,
+                           "element":  "FIRE",
+                           "band":  "Source / Gold",
+                           "hex_color":  "#FFD54F",
+                           "waveform":  "XccUQmqwQzf{-_-}(tf/{_l^.\u0027I~[)|(}_\u003e!!+}fvUJYvj|(|rzLmqwQXxt|/rzJQQJvt1]]{/nX"
+                       },
+                       {
+                           "string_id":  72,
+                           "element":  "FIRE",
+                           "band":  "Source / Gold",
+                           "hex_color":  "#FFD54F",
+                           "waveform":  "zcXLZqpmCv/}??}(frj|[\u003c;\u0027\u0027;\u003e?1|(}_\u003ell\u003e]|nzYznt)1)fvJOmOCcj|)|jvUCCXr(]_-[|xcX"
+                       }
+                   ]
+}

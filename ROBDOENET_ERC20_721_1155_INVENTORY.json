@@ -1,0 +1,18 @@
+{
+    "schema":  "ROBDOENET-MULTI-STANDARD-INVENTORY-V1",
+    "timestamp_utc":  "2026-12-20T17:17:40Z",
+    "erc20_contracts":  0,
+    "erc721_nfts":  1,
+    "erc1155_units":  0,
+    "items":  [
+                  {
+                      "wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                      "chain":  "RobdoeNet-31337",
+                      "standard":  "ERC-721",
+                      "symbol":  "RBDGEO",
+                      "name":  "RobdoeNet.com GEO ECO 1-of-1",
+                      "contract":  "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+                      "balance":  "1 (Token #1)"
+                  }
+              ]
+}

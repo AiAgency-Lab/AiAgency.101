@@ -1,0 +1,36 @@
+{
+    "schema":  "ROBDOENET-ETH-ECOSYSTEM-LIVE-V1",
+    "timestamp_utc":  "2026-12-20T17:12:18Z",
+    "ens_xyo_handle":  "aiagency101.xyo",
+    "eth_spot_aud":  0,
+    "eth_spot_usd":  0,
+    "mainnet_l2_eth":  0,
+    "total_value_aud":  0,
+    "total_value_usd":  0,
+    "breakdown":  [
+                      {
+                          "wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                          "network":  "RobdoeNet",
+                          "native_bal":  99.999927,
+                          "native_unit":  "ETH",
+                          "weth_bal":  0,
+                          "total_eth":  99.999927
+                      },
+                      {
+                          "wallet":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                          "network":  "RobdoeNet",
+                          "native_bal":  0.000000,
+                          "native_unit":  "ETH",
+                          "weth_bal":  0,
+                          "total_eth":  0.000000
+                      },
+                      {
+                          "wallet":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                          "network":  "RobdoeNet",
+                          "native_bal":  0.000000,
+                          "native_unit":  "ETH",
+                          "weth_bal":  0,
+                          "total_eth":  0.000000
+                      }
+                  ]
+}

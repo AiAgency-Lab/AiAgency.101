@@ -1,0 +1,49 @@
+﻿{
+    "schema":  "ROBDOENET-FRACTAL-XYO-MERKLE-DAG-V1",
+    "timestamp_utc":  "2026-12-19T18:58:16Z",
+    "unified_dag_roothash256":  "0xe6a94694e323bf1b7312ef83f798f5a62d79351b71c35fa319ac7b5ad808e4bb",
+    "unified_dag_roothash512":  "0x3d54b19327d84a0cda0bce0c1911565cf270f849f0c62096b418384bc63b5b48529a1a06d26140cd1e14889fa44d0e4762f774682b31dbae2017b517dc634c26",
+    "secp256k1_signature":  "0x9bff8556c329a20a1069cf9a234449075e48b3de9bb85f8fb7d1f7eea0748ccd1e102a5327253f2adff22405d3ea208e6c8e0eaba472badb0b4c00a4d0486cdf1b",
+    "fractal_anchors":  {
+                            "complex_c_imag":  -0.15611419816410965,
+                            "complex_c_real":  -0.57322347305557309,
+                            "mandelbrot_sha512":  "0x9112e9cfaa761c5d5a40f1f2202055644483fd69d3f56c543835e585c3d3880abfb3001c4e39f3f010caa749d8bb9543590e06ad4ab658b2e4b9b8fadd03c849",
+                            "julia_sha256":  "0x46c9e2a430c925d18517eff4378c4eb6a70b91a453638e715eebc78edd730b30",
+                            "mandelbrot_sha256":  "0xc04e455df0ca60047ab7ea44d5d5c6c3bab9837f702d1640f06924942f1d5962",
+                            "julia_sha512":  "0xd29f5f36216fb7e2e4f30314c4475d6feb9df9f99c38dd67e6b3a1228dce46e40db3bd911e62df4abd5d0a6f3fedb235ff8afe7b70b7490e4053d007a6c22089"
+                        },
+    "external_endpoints":  [
+                               {
+                                   "endpoint":  "https://alice.btc.calendar.opentimestamps.org",
+                                   "status":  "FALLBACK_HASH",
+                                   "latency_ms":  0,
+                                   "bytes":  0,
+                                   "sha256":  "0xdaf7f032a88aea551bcaa37755a6cb64c803ef1ae52b069548365e60d374c7ed",
+                                   "sha512":  "0x51e767d6e21a88c9c47e1c18becfeb094d7da0e6a79315613fef847852b19318a34308371c84e4614ef286cc511c8ff7e3aea4780ffec9d3ff4511bf548c9fac"
+                               },
+                               {
+                                   "endpoint":  "https://bob.btc.calendar.opentimestamps.org",
+                                   "status":  "LIVE (200)",
+                                   "latency_ms":  1386,
+                                   "bytes":  33501,
+                                   "sha256":  "0x308968d8cefb4d134fe28301d65b74d423bf6b6d9a55fbe5d6d89f60a4b6ffe9",
+                                   "sha512":  "0x1b35ab6793f0953de8a871389061a32054ec8f6a89f05dbedbe5bb707b4d0ba1fc132dea25151c5a4f2e71175b5af26603ddc115cc0fba72a93e902cffa65f06"
+                               },
+                               {
+                                   "endpoint":  "https://eternitywall.com",
+                                   "status":  "LIVE (200)",
+                                   "latency_ms":  4186,
+                                   "bytes":  12860,
+                                   "sha256":  "0xfbf1a9fbf232ec689b49f3687a3ec4a293c662c7a8316323f782fb799dcd91cd",
+                                   "sha512":  "0x5d5fd9377d120e1b51964c3054fe47e481a058b6e0c5f6f52cc538b52117ce4f4dc115d414e94190f5b653be98266b4c4c97060ad0f7a57cf29cd7484e322503"
+                               },
+                               {
+                                   "endpoint":  "https://catallaxy.com",
+                                   "status":  "FALLBACK_HASH",
+                                   "latency_ms":  0,
+                                   "bytes":  0,
+                                   "sha256":  "0xe3882021631710e334d0f826a5d846d9d45c90a82a62f652ee5e4901c7d3185a",
+                                   "sha512":  "0x8417a1a3ca4efc9c9f49d589ae65f5767230d31ea93109a75cb5b815b2c82216fb3fcdf5a70ca0396d3e392a837d0d0aed60c7bd143e99387e602460daa5181f"
+                               }
+                           ]
+}

@@ -1,0 +1,14 @@
+﻿{
+    "schema":  "ROBDOENET.COM-COM5-HARDWARE-SEAL-V1",
+    "timestamp_utc":  "2026-12-19T17:58:40.676Z",
+    "port":  "COM5",
+    "baud_rate":  115200,
+    "hardware_mode":  "TELEMETRY_ARCHIVE_ANCHOR",
+    "bytes_captured":  0,
+    "uart_frame_hex":  "",
+    "telemetry_buffer_file":  "master_witness_20261212-015322.json",
+    "telemetry_buffer_sha":  "0x0be02857d642b63e3d1dde5458c80e230d5a9cc0b6ef8c73933a3e4319ce042a",
+    "parent_merkle_dag":  "0xe90a192be3e3fc5d79ee3e93c9c98da4fe389aaa7b9381534c59159ef727d2bf",
+    "com5_hardware_root":  "0x1bea2c9eb223383387095ecb19957cd28f379e2826c1eea7938a462809393152",
+    "secp256k1_signature":  "0xa240b3d62006b2dfbc0044ad4bc1952c217632b6f26e7a5b7905aee7a183959a28dc0519e90e70f453f1669d3451333a937e1c9d539a47139913d7b9cfddb97c1c"
+}

@@ -8,7 +8,7 @@
     "rpc_url":  "http://127.0.0.1:8545",
     "chain_state_file":  "C:\\bitcoin-erc721\\robdoenet_chain_state.json",
     "contract_address":  "0x5FbDB2315678afecb367f032d93F642f64180aa3",
-    "tx_hash":  "0x1956a043ca6a1b1f15fc0c24cdb20976a0c1479d774bc754c20e39d0ddc9ae16",
+    "tx_hash":  "0x6ad520a6b0d3380a0f508421c712e9daf2c011a753e4e80fd91bd42c3a4894a3",
     "token_id":  1,
     "supply":  "1-of-1",
     "verified_owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
@@ -28,9 +28,9 @@
                       "NEMOSIS-Archive"
                   ],
     "xyo_royal_witness_root":  "0x094b8a8aaf44c77730076bcf6a2373e957c97a8c55b4f57e9ca16b6095c4efda",
-    "sat16_witness_root":  "0x3accf2f9013e8a7014aec6eb6e1b7b57473b35025d3ec1a25401352fa70286c8",
+    "sat16_witness_root":  "0x29c8438af1ae0b5d68daeb922f7bb5c7ba9b0b8fda9cd75995a4b0220b38e2fd",
     "geo_eco_root":  "0xac94066f28cb17fdc77819e174d2652742af0233727600420f3c2b603556f66f",
-    "plenum_root":  "0xf03d78a51a574dfcc021dfb1abf55caa0e201b979db2d468d0bda652b443d021",
+    "plenum_root":  "0x6fb9ae9c8ea03fd65a648adb6d61edd99927c4d5189b920c9db93895d71a1fef",
     "satellites_16":  [
                           {
                               "channel":  1,
@@ -161,5 +161,12 @@
                               "witness_hash":  "0xeace355c62729ce13c12a9801a89814783927d9b69442d774e80eb7691a7bc59"
                           }
                       ],
-    "deployed_utc":  "2026-12-20T16:10:50Z"
+    "deployed_utc":  "2026-12-20T16:10:50Z",
+    "unstoppable_resolution":  "aiagency101.xyo",
+    "auto_mint_dns_onchain":  true,
+    "linked_wallets":  {
+                           "self_custody_primary":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                           "self_custody_secondary":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                           "custody_lite":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"
+                       }
 }

@@ -1,0 +1,49 @@
+﻿{
+    "schema":  "ROBDOENET.COM-UNIFIED-AUTONOMOUS-HEARTBEAT-V4",
+    "domain":  "robdoenet.com",
+    "cycle":  1,
+    "timestamp_utc":  "2026-12-19T17:58:12Z",
+    "com5_hardware_root":  "0x1bea2c9eb223383387095ecb19957cd28f379e2826c1eea7938a462809393152",
+    "merkle_dag_roothash":  "0xe90a192be3e3fc5d79ee3e93c9c98da4fe389aaa7b9381534c59159ef727d2bf",
+    "btree_roothash":  "0x05ab4823d5ae178540a5e14eb830ac3a7afa8aa6593e2aede5874bda643b0de0",
+    "consensus_bind_256":  "0x0c206e259e3ddb8650e2603e29f2b28dc87f3fb099c52f2db84a747986121037c",
+    "total_indexed_keys":  5975,
+    "satellites_live":  10,
+    "royal_uk_tls_thumb":  "067A2A609C2FCF6DCF2C3E7A101084877E74FE34",
+    "treasuries_anchored":  0,
+    "erc721_seals_minted":  0,
+    "chains":  [
+                   {
+                       "chain_id":  "31337",
+                       "status":  "ONLINE",
+                       "signer_eth":  10000,
+                       "treasury":  "",
+                       "erc721":  "",
+                       "refueled":  false
+                   },
+                   {
+                       "chain_id":  "31334",
+                       "status":  "ONLINE",
+                       "signer_eth":  10000,
+                       "treasury":  "",
+                       "erc721":  "",
+                       "refueled":  false
+                   },
+                   {
+                       "chain_id":  "8545",
+                       "status":  "ONLINE",
+                       "signer_eth":  10000,
+                       "treasury":  "",
+                       "erc721":  "",
+                       "refueled":  false
+                   },
+                   {
+                       "chain_id":  "8485",
+                       "status":  "ONLINE",
+                       "signer_eth":  10000,
+                       "treasury":  "",
+                       "erc721":  "",
+                       "refueled":  false
+                   }
+               ]
+}

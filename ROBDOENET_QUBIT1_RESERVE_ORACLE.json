@@ -1,0 +1,15 @@
+{
+    "schema":  "ROBDOENET-LIVE-MAINNET-QUBIT1-ORACLE-V2",
+    "timestamp_utc":  "2026-12-20T16:51:23Z",
+    "total_col_usd":  0,
+    "total_debt_usd":  0,
+    "lowest_health_fac":  "NO_ACTIVE_DEBT",
+    "state_vector":  "|psi\u003e = 1|0\u003e + (0 + 0i)|1\u003e",
+    "prob_reserve_0":  1,
+    "prob_liquidation_1":  0,
+    "live_positions":  [
+
+                       ],
+    "merkle_dag_anchor":  "0x910a07cf072de846f41bb94cdde08a7218e85959c784f295e9266a6f760ceb29",
+    "qubit_witness_sha":  "0x6c2d2cdac5f599fa5765b8f7375414b75cc6ab5d05a886007d619634ab098a0b"
+}

@@ -156,5 +156,180 @@
                         "NativeUnits":  10000.000000000000000000,
                         "NotionalAUD":  24191100.00
                     }
-                ]
+                ],
+    "live_liquidation_audit":  {
+                                   "audited_utc":  "2026-12-19T19:07:11Z",
+                                   "spot_eth_aud":  2419.11,
+                                   "spot_pol_aud":  0.65,
+                                   "real_mainnet_liquid_aud":  0.00,
+                                   "local_wallet_notional_aud":  2419110.00,
+                                   "mainnet_balances":  [
+                                                            {
+                                                                "wallet_role":  "Self-Custody Primary",
+                                                                "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                                "network":  "Ethereum Mainnet",
+                                                                "asset":  "ETH",
+                                                                "balance":  0,
+                                                                "liquid_aud":  0.00
+                                                            },
+                                                            {
+                                                                "wallet_role":  "Self-Custody Primary",
+                                                                "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                                "network":  "Polygon Mainnet",
+                                                                "asset":  "POL",
+                                                                "balance":  0,
+                                                                "liquid_aud":  0.00
+                                                            },
+                                                            {
+                                                                "wallet_role":  "Self-Custody Primary",
+                                                                "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                                "network":  "Base Mainnet",
+                                                                "asset":  "ETH",
+                                                                "balance":  0,
+                                                                "liquid_aud":  0.00
+                                                            },
+                                                            {
+                                                                "wallet_role":  "Self-Custody Secondary",
+                                                                "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                                                "network":  "Ethereum Mainnet",
+                                                                "asset":  "ETH",
+                                                                "balance":  0,
+                                                                "liquid_aud":  0.00
+                                                            },
+                                                            {
+                                                                "wallet_role":  "Self-Custody Secondary",
+                                                                "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                                                "network":  "Polygon Mainnet",
+                                                                "asset":  "POL",
+                                                                "balance":  0,
+                                                                "liquid_aud":  0.00
+                                                            },
+                                                            {
+                                                                "wallet_role":  "Self-Custody Secondary",
+                                                                "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                                                "network":  "Base Mainnet",
+                                                                "asset":  "ETH",
+                                                                "balance":  0,
+                                                                "liquid_aud":  0.00
+                                                            },
+                                                            {
+                                                                "wallet_role":  "Custody Lite Wallet",
+                                                                "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                                                "network":  "Ethereum Mainnet",
+                                                                "asset":  "ETH",
+                                                                "balance":  0,
+                                                                "liquid_aud":  0.00
+                                                            },
+                                                            {
+                                                                "wallet_role":  "Custody Lite Wallet",
+                                                                "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                                                "network":  "Polygon Mainnet",
+                                                                "asset":  "POL",
+                                                                "balance":  0,
+                                                                "liquid_aud":  0.00
+                                                            },
+                                                            {
+                                                                "wallet_role":  "Custody Lite Wallet",
+                                                                "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                                                "network":  "Base Mainnet",
+                                                                "asset":  "ETH",
+                                                                "balance":  0,
+                                                                "liquid_aud":  0.00
+                                                            }
+                                                        ],
+                                   "local_balances":  [
+                                                          {
+                                                              "wallet_role":  "Self-Custody Primary",
+                                                              "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                              "network":  "Local Chain 31337",
+                                                              "balance_eth":  500,
+                                                              "notional_aud":  1209555.00
+                                                          },
+                                                          {
+                                                              "wallet_role":  "Self-Custody Primary",
+                                                              "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                              "network":  "Local Chain 31334",
+                                                              "balance_eth":  500,
+                                                              "notional_aud":  1209555.00
+                                                          },
+                                                          {
+                                                              "wallet_role":  "Self-Custody Secondary",
+                                                              "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                                              "network":  "Local Chain 31337",
+                                                              "balance_eth":  0,
+                                                              "notional_aud":  0.00
+                                                          },
+                                                          {
+                                                              "wallet_role":  "Self-Custody Secondary",
+                                                              "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                                              "network":  "Local Chain 31334",
+                                                              "balance_eth":  0,
+                                                              "notional_aud":  0.00
+                                                          },
+                                                          {
+                                                              "wallet_role":  "Custody Lite Wallet",
+                                                              "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                                              "network":  "Local Chain 31337",
+                                                              "balance_eth":  0,
+                                                              "notional_aud":  0.00
+                                                          },
+                                                          {
+                                                              "wallet_role":  "Custody Lite Wallet",
+                                                              "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                                              "network":  "Local Chain 31334",
+                                                              "balance_eth":  0,
+                                                              "notional_aud":  0.00
+                                                          }
+                                                      ]
+                               },
+    "live_liquidity_state":  {
+                                 "imported_utc":  "2026-12-19T19:10:06Z",
+                                 "liquidity_data":  {
+                                                        "invariant_base":  932808725,
+                                                        "timestamp":  "2026-10-13T11:11:23.362230+00:00",
+                                                        "pools":  {
+                                                                      "BTC":  {
+                                                                                  "volume":  79.08,
+                                                                                  "anchor":  76,
+                                                                                  "status":  "SECURED_LEDGER"
+                                                                              },
+                                                                      "HYPE":  {
+                                                                                   "volume":  10600,
+                                                                                   "status":  "ACTIVE_YIELD"
+                                                                               },
+                                                                      "BNB":  {
+                                                                                  "volume":  500,
+                                                                                  "status":  "LIQUID_RESERVE"
+                                                                              },
+                                                                      "CHECK":  {
+                                                                                    "volume":  753,
+                                                                                    "status":  "VERIFIED_ATTESTATION"
+                                                                                },
+                                                                      "GECKO":  {
+                                                                                    "volume":  10000,
+                                                                                    "status":  "POOL_SYNC"
+                                                                                },
+                                                                      "ECHO":  {
+                                                                                   "volume":  500,
+                                                                                   "status":  "MOVEVM_STAKED"
+                                                                               }
+                                                                  },
+                                                        "system_status":  "ABSOLUTE_EQUILIBRIUM"
+                                                    },
+                                 "hyper_seal":  "7270e691ee7623d49aa60eabf4c6ab8d7331801bf93c4d8b4ea42dd3a10af4d0a7175afd823c002993b97b5f6c061225d21a9d885f7d021c2d643a209b4a041a",
+                                 "asset_tracker":  {
+                                                       "invariant":  932808725,
+                                                       "assets":  {
+                                                                      "gecko":  {
+                                                                                    "network":  "Solana/Base",
+                                                                                    "tracking":  "Active"
+                                                                                },
+                                                                      "echo":  {
+                                                                                   "network":  "MoveVM / Bitcoin Restaking",
+                                                                                   "tracking":  "Active"
+                                                                               }
+                                                                  },
+                                                       "compliance":  "AU-ATO / UK-HMRC Property Pooling Enabled"
+                                                   }
+                             }
 }

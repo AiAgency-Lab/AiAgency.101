@@ -1,46 +1,224 @@
-{
-  "kind": "seal_pin_manifest",
-  "generated_utc": "2026-12-03T07:07:39.139577+00:00",
-  "posture": "MORPH_SEAL",
-  "fwd_leg": "blue",
-  "rev_leg": "red",
-  "art": "wushu_taichi_qigong",
-  "agency_margin": "4%",
-  "harmonic_cycle": "80yr_wobble_over_equinox",
-  "wobble": {
-    "cycle_years": 80,
-    "phase_0_to_1": 0.336516,
-    "phase_deg": 121.1459,
-    "equinox_harmonic_sin": 0.855853,
-    "agency_margin": "4%",
-    "agency_steer_delta": 0.034234
-  },
-  "note": "4% agency - Wushu, Tai Chi & Qigong | 80yr wobble over equinox | Mystique x Tenet pincer",
-  "target_log": "evm_anchors.jsonl",
-  "target_file_sha256": "2100a00d2b4296679afb77574da062bfc0dcc701554a7468f653032fb4ca11f4",
-  "record_count": 27,
-  "chain_seal_sha256": "3c610138e93a7e8bc69d95b4ab09a90dc0a8eb8619eace7648f2f97d2b1a0e7c",
-  "merkle_root_sha256": "13b11d1dfcdf1790569f09f5679f7e4b243af6fa653aaac014e78d68be5f6ba7",
-  "seal_document_sha256": "17f3820bb0d4738a2e02aecb3edaaec6371a986b0670181e5f5fee6b8b029211",
-  "archive_file": "tron_grid_evm_anchor_20261203T070309Z.tar.gz",
-  "archive_sha256": "9479cc19394425d9ce50c5781cd05469dbaf7eea581f577899c30004e07bd343",
-  "archive_ipfs_cid": "QmXKkbd2NPw6fjhnYFFz2ef4emvdZdvRkHyyBTVo8DU3ES",
-  "pinned_seal_files": [
-    {
-      "file": "evm_anchors.seal.json",
-      "sha256": "a40a1b7853f67cb2552663148cf1d49e6dcf7ae68c4f6073280281cb10518f02",
-      "ipfs_cid": "QmTEvDRwxQhZ1KknzH2kJFJwcB51Z6TQb3hMhAMtxVm3xL"
-    },
-    {
-      "file": "evm_anchors.seal.sha256",
-      "sha256": "b01cb092dd877011ef6b8bfa4ad7f1f24926b1e3a919db38942c3b9fedd9bfb6",
-      "ipfs_cid": "QmUQdMdigurRUZHNGwvSiPnZRyCZbs6dLLJ9sB1ksFLLQC"
-    },
-    {
-      "file": "merkle_root_state.json",
-      "sha256": "36df747dd58257f1bf7cb2e01a0e6ece5904a06f21c0bf09b194fde2c15c8f24",
-      "ipfs_cid": "QmTsa2qUjbb5Kx21ytZauQf681ef8ejxVpvyTmgiaEwrJo"
-    }
-  ],
-  "manifest_sha256": "342967c6ca5d1acea030d377fa1369591a2839c63282eda586d20b63999ec09d"
+﻿{
+    "schema":  "ROBDOENET-SEAL-PIN-MANIFEST-V5",
+    "timestamp_utc":  "2026-12-19T19:52:52Z",
+    "total_seals":  31,
+    "pins":  [
+                 {
+                     "artifact":  ".last_local_seal.json",
+                     "bytes":  21406,
+                     "sha256":  "ec9e8c8f17c0815cfa9215765048c2ff6add878f37483b436515e9d69d9d7ff5",
+                     "sha512":  "f67e2d388b11e2c6c6e68e89f5bd426dc7200cdc3ad45c1a37e138ec09d53df9172e756392554c18d5340de2f44324d44040a0c44df72283a0203abaf228978c",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "80yr_durability_seal.json",
+                     "bytes":  574,
+                     "sha256":  "deb187bdd7d61dc85d9e8d5e7d5331820701ad840955567e6c61d97e7310cd27",
+                     "sha512":  "64a1f8e5ff76a4f2ef8f4893cab6d29effde0128c0864d6b64ee8a552f1981db5b0b9f8aa138d14735b67d778a34e427db6ce01eb11a77273558501b7c649edf",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "ARCSEC_1296000_SEAL.json",
+                     "bytes":  658,
+                     "sha256":  "390cb82fc0df35080b7033fb03ab73230ea0e74cbe05c81b1543f51a7e025fd3",
+                     "sha512":  "2f8bf958527f984e7feaae3a1da7d470e12c6ecc8ba1c4b2718d853e6720986122256a0ec7dc644ced27ce4b01a253bf2a5e0f42f66f667e52663bd1996e8716",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "BFT_CHRONO_72DAY_ORACLE_SEAL.json",
+                     "bytes":  4124,
+                     "sha256":  "f82555ff512b01ea9912b577732d7afd2ac6ace4de24588bd7b4589eff1b9048",
+                     "sha512":  "7f6daec99d24c13746ccaa738272324d0d2219116fade5aa0544a3b1201b7c59adee026f77906fab60a89f52242f159e8684ff3e2bb9eceb3b30a3723d09cdad",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "BFT_ORACLE_1OF1_SHUFFLE_SEAL.json",
+                     "bytes":  3737,
+                     "sha256":  "d1b399ffe0c3445869e6a069325e04b2afca694698d385c68f9f5f7fd5fc0732",
+                     "sha512":  "e580116ed3d342ed6afb58faad67d93d3a691f68d2c4e6ea08065cbb56946aea8eb2ee9973244ae7daf03c55a553e130a906f3835aabb0944188b2cf8607f756",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "BFT_QUANTUM_COMPOUND_SEAL.json",
+                     "bytes":  4334,
+                     "sha256":  "793d889918fa421785687a0ae26beac121581e651a1ea4587cd23b162dcc0279",
+                     "sha512":  "dd9288cbceab83c4ae62ae222d79b2dfcddf4a30703a38a1db66c38d205893915f3f1ec2a6e308849caa81ac46f687a0dfa18ff3f758182e944f117ec4fe06d6",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "BITCOIN_ERC721_BEAT_FLOW_SEAL.json",
+                     "bytes":  1760,
+                     "sha256":  "e6198bb7744b3d08243a5426e56901caaf4b34568fcefc5fe0ef43576268adab",
+                     "sha512":  "fe7adbadf5784f79203447d045fca604b87d23fc1fbe65889b3b9dc5cafa481ea2f525092e9385795aa4726eb2f967fcb2cfe8f83884d8cce77c921fdbd677a6",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "BITCOIN_GENESIS_WITNESS_SEAL.json",
+                     "bytes":  565,
+                     "sha256":  "b6738d868ac211fa5253156242a0ddc3c4aac98a4ae4ee9e0e20aff9ecfd9451",
+                     "sha512":  "fb609e8a55bc09f6b2694d5585c1c2afa02ee992c4ff0a872c938e8b480ffd74b762662b77eabd85dd34b7f8e980e0ea3b98384a73457f321cbabab60435aab9",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "CHON_72_AIRBENDER_SEAL.json",
+                     "bytes":  68869,
+                     "sha256":  "cf1c2fcccb0ab49f8a40c0011dcab8db194f10d711281c37e8b950a75902d500",
+                     "sha512":  "9e6a014a2700d286f7a743504a01184c0abbe881cf99c221d4fcf9fb90623503cb7bcdf0b0bf758060fd3696165169b3d4ebda4410e470f23ed374f7b36d0c9c",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "DOMAIN_MINT_BFT_SEAL.json",
+                     "bytes":  7117,
+                     "sha256":  "970903b64b3d5b61cfec99509a074dcad80cfc9a53315a01354bc2a468f4acd0",
+                     "sha512":  "71cc9f656ef240c47d022e21274ca2c503f2e0c5ceadf1036174bde5fe50ed84417a92753b3b0d589037c806326bccc817dbc8415730acbcc768680f817d58b6",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "evm_anchors.seal.json",
+                     "bytes":  3478,
+                     "sha256":  "ffabec36fdbafdef31188ec5a8c8a352977a8e15d7d0ccb8c6e7f562c49a991f",
+                     "sha512":  "270ba75c3b5ce44e1304c16481270152ae8b4c7eabbcc6534edc1ce120234a733e67e2318d1b285b6ec377be79f378a4d49af39b5c5add76e19b127e660d6231",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "MASTER_ALL_ERC_VAULT_SEAL.json",
+                     "bytes":  3792,
+                     "sha256":  "4ebfa321b2e1ab7504a16240221ef783dd3aee24680c0e39ce4b5309029fdca4",
+                     "sha512":  "ab772218d603a702234b0116d33339c8038e38da9f2bcf80e61e4abe5ff0b95180a29ca688b18dd9a8b384d14f8904bf2b8c5b32337942d25b2ae8a2eb17a12e",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "MERKLE_DAG_SEAL_6743.json",
+                     "bytes":  1130711,
+                     "sha256":  "bead715ce0a631dea6076b52bb511810f153eebfc87489624af37ba688853aca",
+                     "sha512":  "d9052ddf06b14d80bbaef172092777f208b0911631df8fb8ea4373379281d3616bcf10106e4e33cdfbf705cc35332f99b513cca5871ad2c632a9d969e7ba9fd3",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "NFT_DOMAIN_BFT_SEAL.json",
+                     "bytes":  6032,
+                     "sha256":  "5057672460549340c94220364ff1cc3b865fd1fea43ae0464fc1cba5e339acb6",
+                     "sha512":  "dc87ce56de73db1ad64dcd4f1557727894714fe426db440295f6965da71e97dbcddbbc6b94f8498911367d93dd0b640afc9d31af7ebe3fef0c732aa594968cdd",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "node_distribution_sealed.json",
+                     "bytes":  1005,
+                     "sha256":  "ca6569c95de2c5cbf76903593d9d7e44657145f6d190c43d85248061246d6cbd",
+                     "sha512":  "91af298912e081de849c9c4713a32dbf3d5aa053431547fd102a5120481bf0a69d23601742ba6cb69feecdb491c7360d339fa6e0cc6e7c07c71d64a191be92e5",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "PORTFOLIO_TX_MERKLE_SEAL.json",
+                     "bytes":  627,
+                     "sha256":  "ef8ad3f2146b630a761a76885c9aebbfb5a64e29a6f01992ec9424269684baa9",
+                     "sha512":  "9b83d4c8594b8402068a4e2f745640890c906c871fbad44762cc5a93d48c170dc74f98dbad75966e8896d7608d27ce075238bea925f74e03d67f75413e3ac740",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "ROBCLAWD_AUTONOMOUS_SEAL.json",
+                     "bytes":  675,
+                     "sha256":  "f43dff3d4225984e20598ec86c73cf71c3d07a25ed299c7536b0016dcbf13efd",
+                     "sha512":  "681781b082a4e1b77baa37f3b92ae59981737dc5d5426b229b161e9739f8431e5104941ec9c9479d16ca24b21da064bc25495907c30bfb1cb78f5cde40be5542",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "ROBDOENET_COM5_HARDWARE_SEAL.json",
+                     "bytes":  797,
+                     "sha256":  "c7131870def717b1dd095a6f1a05d5771a40f8cc44fef0809584f89185dc1d04",
+                     "sha512":  "bbef1994ab12f79a22898cc4978f9b39020d5f81cb267b457140b915543404f7e990b6b5d8f1fdea7a9c7f99f7c8343bbcd81f02fcb2db0f7131486e3ddd531f",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "ROBDOENET_EVEN_GEO_ECOSYSTEM_SEAL.json",
+                     "bytes":  67042,
+                     "sha256":  "05aa2fd6f67057845b781ab85c52a5c5a862638a7d5e82bcb89662b59d333d73",
+                     "sha512":  "b6b03f1a8980e3f440c0d1196db644475956e7b69aa2be4d6f52cf553018b4b7650f7a216e853b1f6c9f46c0c81707e56de70383d3f106152fcd3d519833ff88",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "ROBDOENET_FRACTAL_DAG_MASTER_SEAL.json",
+                     "bytes":  3886,
+                     "sha256":  "9d72f2ea6f464c115b35718865f58710d70712c164b60e834edc215f75cdcfa3",
+                     "sha512":  "b89e976a5f6789666c65eeea45e4e8df94c8685a39dd5d821e59057ef6cc5a712cbb6e11c69a80e63fc7e34198a98d6edf76d7b8eddf574f7859042cb016c908",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "ROBDOENET_HYPER_WITNESS_MASTER_SEAL.json",
+                     "bytes":  8453,
+                     "sha256":  "dc2aea5dbacde3286790b0bbba5c4be43a2a7c904ee6e35dd380e5c1b63e1398",
+                     "sha512":  "a91abb2672437aef6c935960f2fede229b216c8f8931a529bbae7b437d53e0c299a35e8a262b47ab6a12dbc1e80c5923836b8ada3cce9a6931a78a7ce06806a9",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "ROBDOENET_MASTER_BTREE_ROOTHASH_SEAL.json",
+                     "bytes":  1216646,
+                     "sha256":  "3311239e60b621b535a99a37adb83de7941e51a14f8e5c91a141cd540ce5b9e9",
+                     "sha512":  "67fea8d09c2b0f33d815a4b8b9bb457adbf74eb719776cbf7628d3a7b919370a9504cd0766208a0da2fb0952a81f62938a2e93d46ca4a53c4a7a7e02b24f9bba",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "ROBDOENET_MERKLE_DAG_MASTER_SEAL.json",
+                     "bytes":  42825,
+                     "sha256":  "477370bcda0619e30d0b3abe304ea896928bb750bc7761009beab833a3c90a7c",
+                     "sha512":  "c87872616545d55af8bff42c2220b59b84e290c089454017bbeb040235f8f0d1f0e4d9ae85b7c4ea282ae88fb31b4f14821518ea0a2354983aa0ac3d76bc7018",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "SATOR_9X9_1296000ARC_EQUIVALENCE_SEAL.json",
+                     "bytes":  27720,
+                     "sha256":  "913e6bd90cdf91e2ff6a100f27e5215dde109b7727d249814241d174e26eaba9",
+                     "sha512":  "e18d5f25a916510242c21427c3027e4e85c1e921775b81d90cab844e68343d108061e3b6127086aa38255150bd8f5a4b5fcf0ad37663f9b02c8dfac87e044c84",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "SOVEREIGN_BFT_SEAL.json",
+                     "bytes":  9064,
+                     "sha256":  "82d9b2f1759288c2c13f00e9b849542c19191f96bd2eeb688cf9ab5c127b9b19",
+                     "sha512":  "d43266f114fd95a860edce9b8e4e169404c6f5122c3391f06c3f38498ecf5c3165a46024c959cccbcdf3197e02c7518411119e0eb12faf725b58ad7759e2dec4",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "STRING_THEORY_1OF1_NFT_SEAL.json",
+                     "bytes":  2058,
+                     "sha256":  "e892ddcbbb5471b89c89e2b9910f92d0d7021bf03b9e578d9a488e5020049fd8",
+                     "sha512":  "33503af2e3ae036fe29c2ef8060a79fdacfcae03076618fc87206a2627da07c8659aecefbf2f32dfbf64dd5f2c8fcbc261c163b7bdfa2bcdd6ad9f391e00d61a",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "STRING_THEORY_72BAND_1OF1_SEAL.json",
+                     "bytes":  27971,
+                     "sha256":  "a357a9e3665f498be4d257c5835ced726d5a36d0ca8663a476231b65864dacdb",
+                     "sha512":  "a0dc374b830f3c73853cf9ddf241919923f44fb1aa65f5493ef84516b86a2266a1b9e6f22a29047edd7fa95dc56cca7f9c8c43567356b377390d0afc11c0e922",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "STRING_THEORY_72CRAWLER_1OF1_SEAL.json",
+                     "bytes":  54557,
+                     "sha256":  "89ba0a55bdac605dba854eb5125e253c3d160663f6a49b2598b25399731ce91e",
+                     "sha512":  "12d39f6f6e377903025068163b84e31da5eeb6d0dcd4eb9d0cb0ab64772b47e7f3d9321aece589f5b5457615ac545aa2ed0617cd1615a527fadc2837c46f9528",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "UNIFIED_BRIDGE_MERKLE_SEAL.json",
+                     "bytes":  6470,
+                     "sha256":  "077e8c4fc5a417000d31d353dbbf0ff3182bcf42e7c61627aea3fa038c9478ec",
+                     "sha512":  "cec5bbc15808f49ff7a20a0bdfe6c9dcb15a9388cf07331df6c568d7c6c5ed5ce84e69af4ed2d381c885a1b24f118e0fd68e2b97e5238e2851f63de5085c095e",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "WUSHU_QIDUE_REIKI_SEAL.json",
+                     "bytes":  7333,
+                     "sha256":  "2195dda19245551303898cec78af3d36364056b217ae8db90ff3457ffc2d7a9e",
+                     "sha512":  "acfddef2dff5588e4751b2d8f425b476f17dcb5a1f466f43cf4651a1260f7358992862e24ac30d65018122adc61af5e0be8e36d77ab5ea7eeab5a75d876cc64c",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 },
+                 {
+                     "artifact":  "YINYANG_BFT_BTREE_DAG_SEAL.json",
+                     "bytes":  2377,
+                     "sha256":  "efddc192f5bb2023edb070760f8752731d41d87c3f05d71875e20101fce8e82f",
+                     "sha512":  "75a0d472c413e5e1b0e9834b62b5e7c0d45b6b6f0eca7383bc7ca208369d4daeb55aa92d8b09fccc7ad516899153907dee8493a8e72f5a4d27fdc9db6d12e4e7",
+                     "sealed_utc":  "2026-12-19T19:52:52Z"
+                 }
+             ]
 }
