@@ -8,15 +8,15 @@
                            "trait_type":  "Sovereign Wallet"
                        },
                        {
-                           "value":  "02c18aa0f893fa3be384b76c8ddfe312c60c3ae014d0f6e0582d0083b29092e3",
+                           "value":  "0x02c18aa0f893fa3be384b76c8ddfe312c60c3ae014d0f6e0582d0083b29092e3",
                            "trait_type":  "B-Tree Root Hash"
                        },
                        {
-                           "value":  "b0630eee800c1a7e661c1d8db8b56d34d4555c6f959cbd558b5d4746f5048f89",
+                           "value":  "0xb0630eee800c1a7e661c1d8db8b56d34d4555c6f959cbd558b5d4746f5048f89",
                            "trait_type":  "XYO Bound Witness"
                        },
                        {
-                           "value":  "a1a0c405be55af103411eaf857d2a5250f1c0084",
+                           "value":  "fc79c42aebb8e909ff964947e86dffe99f008b9e",
                            "trait_type":  "Git Commit Seal"
                        },
                        {
