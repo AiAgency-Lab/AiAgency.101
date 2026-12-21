@@ -33,7 +33,7 @@
                         "kind":  "DNS",
                         "auto_mint":  true,
                         "resolves_to":  "aiagency101.xyo",
-                        "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "owner":  "0x1ae2af702063d304f8ebac2153c91d79c62e381c",
                         "coord":  "0,0,0"
                     },
                     {
@@ -41,7 +41,7 @@
                         "kind":  "DNS",
                         "auto_mint":  true,
                         "resolves_to":  "aiagency101.xyo",
-                        "owner":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                        "owner":  "0x1ae2af702063d304f8ebac2153c91d79c62e381c",
                         "coord":  "0,1,0"
                     },
                     {
@@ -49,7 +49,7 @@
                         "kind":  "DNS",
                         "auto_mint":  true,
                         "resolves_to":  "aiagency101.xyo",
-                        "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "owner":  "0x1ae2af702063d304f8ebac2153c91d79c62e381c",
                         "coord":  "1,0,0"
                     },
                     {
