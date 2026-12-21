@@ -1,11 +1,27 @@
 {
-    "name":  "Diamond Hut Sovereign Oracle Seal #67",
-    "description":  "ENGINE-5D Elemental Quartz Lattice anchored via Order-4 B-Tree Merkle Root, XYO Bound Witness, and Git Commit Seal.",
-    "external_url":  "https://aiagency101.pw",
+    "name":  "aiagency101.xyo // Diamond Hut Sovereign Seal #67",
+    "description":  "Web3 \u0026 Auto-Minted DNS Domain Registry resolving to aiagency101.xyo, anchored via Order-4 B-Tree Root and XYO Bound Witness.",
+    "external_url":  "https://aiagency101.xyo",
     "attributes":  [
                        {
-                           "value":  "0x1ae2af702063d304f8ebac2153c91d79c62e381c",
-                           "trait_type":  "Sovereign Wallet"
+                           "value":  "aiagency101.xyo",
+                           "trait_type":  "Resolves To"
+                       },
+                       {
+                           "value":  "ENABLED (robdoe.com, robertdoe.pw, aiagency101.pw)",
+                           "trait_type":  "DNS Auto-Mint"
+                       },
+                       {
+                           "value":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                           "trait_type":  "Self-Custody Vault 1"
+                       },
+                       {
+                           "value":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                           "trait_type":  "Self-Custody Vault 2"
+                       },
+                       {
+                           "value":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                           "trait_type":  "Custody Lite Signer"
                        },
                        {
                            "value":  "0x53ee08b13dc2a80dfdd3063b5eaf411f257ffca86f21fb9ccea9eaae5ac9a473",
@@ -16,16 +32,8 @@
                            "trait_type":  "XYO Bound Witness"
                        },
                        {
-                           "value":  "dfd5a16bc22601a11f6274e1a2958e9529042711",
+                           "value":  "57853646ff77f872984396aeb2b6bbd942a54483",
                            "trait_type":  "Git Commit Seal"
-                       },
-                       {
-                           "value":  "Depth 4 / 67 Leaves",
-                           "trait_type":  "B-Tree Depth / Leaves"
-                       },
-                       {
-                           "value":  "robdoe.com(0,0,0) -\u003e aiagency101.xyo(1,1,0)",
-                           "trait_type":  "Mesh Coordinates"
                        }
                    ]
 }
