@@ -1,7 +1,7 @@
 #Requires -Version 5.1
 param(
-    [string]$PolygonRpc = "https://publicnode.com",
-    [string]$EthRpc     = "https://publicnode.com",
+    [string]$PolygonRpc = "https://polygon-bor-rpc.publicnode.com",
+    [string]$EthRpc = "https://ethereum-rpc.publicnode.com",
     [string]$PrivateKey = $env:ORACLE_SIGNER_KEY,
     [switch]$Broadcast
 )

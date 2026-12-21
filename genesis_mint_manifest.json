@@ -1,0 +1,38 @@
+{
+    "genesis_event":  "ROBDOENET_ECOGEO_GENESIS_MINT",
+    "canonical_resolver":  "aiagency101.xyo",
+    "auto_mint_dns":  true,
+    "geo_anchor":  "151.0990,-33.7047 (Hornsby NSW)",
+    "server_a_record":  "34.68.218.70",
+    "genesis_wallets":  [
+                            {
+                                "tranche":  1,
+                                "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                "custody":  "Self-custody",
+                                "ecogeo_genesis":  "60000000",
+                                "deeds":  [
+                                              "robdoenet.com",
+                                              "robdoe.com",
+                                              "aiagency101.pw"
+                                          ]
+                            },
+                            {
+                                "tranche":  2,
+                                "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                "custody":  "Self-custody",
+                                "ecogeo_genesis":  "30000000",
+                                "deeds":  [
+                                              "robertdoe.pw"
+                                          ]
+                            },
+                            {
+                                "tranche":  3,
+                                "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                "custody":  "Custody Lite",
+                                "ecogeo_genesis":  "10000000",
+                                "deeds":  [
+                                              "aiagency101.xyo"
+                                          ]
+                            }
+                        ]
+}
