@@ -52,5 +52,7 @@
                         "owner":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
                         "coord":  "1,1,0"
                     }
-                ]
+                ],
+    "cloud_endpoint_ip":  "34.68.218.70",
+    "dns_a_record_target":  "34.68.218.70"
 }
