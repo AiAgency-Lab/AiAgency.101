@@ -1,0 +1,26 @@
+﻿{
+    "schema":  "e14-tri-anchor-witness-v1",
+    "dates":  {
+                  "utc_iso8601":  "2026-12-21T09:37:13.663Z",
+                  "sydney_aedt":  "2026-12-21T20:37:13.663+11:00",
+                  "unix_epoch_sec":  1797845835,
+                  "day_of_year":  355,
+                  "nist_pulse_time":  "2026-12-21T09:36:00.000Z"
+              },
+    "tri_anchor_hashes":  {
+                              "node_1_physical":  "25CA6264DE843FEE4D5C2ADD35D3EFB12DBDD268391A0A01595B7BE7045332E9",
+                              "node_2_registry":  "F9B39EA1F345EF492087D16CD2F48009F3BF5D70E8518835F9622CB43A0C5117",
+                              "node_3_consensus":  "F514B5FF01C9AB24E9AAD6A0A7FDF7250F73AC5CF070E3C0CE3A55B5AE3BFDBC",
+                              "tri_merkle_root":  "799A01FDD864575B73C5CD9D0B219E209DC1BC36389D8FE68BD92069A4FBB771"
+                          },
+    "telemetry_summary":  {
+                              "bom_station":  "Terrey Hills",
+                              "temp_c":  20.5,
+                              "humidity_pct":  80,
+                              "himawari_scan":  "HS_H09_20261221_0800_B01_FLDK_R10_S0310.DAT.bz2",
+                              "royal_tls_sha1":  "067a2a609c2fcf6dcf2c3e7a101084877e74fe34",
+                              "domains_count":  15,
+                              "bitcoin_height":  981047,
+                              "bitcoin_hash":  "00000000000000000000b4e6ec24ea7f3e39b95f61640d5c1b77925be97d84a1"
+                          }
+}
