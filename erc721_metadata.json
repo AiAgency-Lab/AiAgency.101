@@ -1,5 +1,5 @@
 {
-    "name":  "aiagency101.xyo // Diamond Hut Sovereign Seal #85",
+    "name":  "aiagency101.xyo // Diamond Hut Sovereign Seal #87",
     "description":  "Web3 \u0026 Auto-Minted DNS Domain Registry resolving to aiagency101.xyo, anchored via Order-4 B-Tree Root and XYO Bound Witness.",
     "external_url":  "https://aiagency101.xyo",
     "attributes":  [
@@ -24,15 +24,15 @@
                            "trait_type":  "Custody Lite Signer"
                        },
                        {
-                           "value":  "0xbe43f53155d9d8ed77de29e1fcce8dd314f300e44667af892354c880ff8505ea",
+                           "value":  "0x1d1f8fd243c37af8322e5c70efc0f0709a00c8fbd67cee400a5c846c38d25163",
                            "trait_type":  "B-Tree Root Hash"
                        },
                        {
-                           "value":  "0xbb3e316b7b1101dc51fb259bd2d8cd5da2bb553363a69fcaecd13eb3ebf8eb8c",
+                           "value":  "0x30cdea5c5da837114f40bd8ee2d1bf897f5998e227dbb535b52cba7383474a7d",
                            "trait_type":  "XYO Bound Witness"
                        },
                        {
-                           "value":  "e35e589884bf5d21b057cb62c2665dd90b92bf6b",
+                           "value":  "1da5359160ddd9fa2a528c9717dbfd1338eaff54",
                            "trait_type":  "Git Commit Seal"
                        }
                    ]
