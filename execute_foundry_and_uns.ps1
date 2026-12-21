@@ -18,6 +18,8 @@ $AtmHash = Get-Sha "$($CurAtm.time)|$($CurAtm.temperature_2m)|$($CurAtm.surface_
 $AtmSeal = [pscustomobject]@{ location="Hornsby NSW, Australia"; lat=-33.7047; lon=151.0990; observed_at=$CurAtm.time; temp_c=$CurAtm.temperature_2m; humidity_pct=$CurAtm.relative_humidity_2m; pressure_hpa=$CurAtm.surface_pressure; wind_kmh=$CurAtm.wind_speed_10m; atmospheric_sha256="0x$AtmHash" }
 [IO.File]::WriteAllText((Join-Path $BaseDir "atmospheric_truth_seal.json"), ($AtmSeal | ConvertTo-Json -Depth 3), (New-Object Text.UTF8Encoding($false)))
 
+if (Get-Command python -ErrorAction SilentlyContinue) { & python atmospheric_tensor_engine.py }
+
 # 2. COM5 Serial UART Hardware Handshake & Attestation
 $Seal = if (Test-Path .\btree_root_seal.json) { Get-Content .\btree_root_seal.json -Raw | ConvertFrom-Json } else { [pscustomobject]@{ btree_root="0x"+("0"*64) } }
 $Node = if (Test-Path .\sovereign_node_state.json) { Get-Content .\sovereign_node_state.json -Raw | ConvertFrom-Json } else { [pscustomobject]@{ ipfs_cid="bafybeiglocal" } }
