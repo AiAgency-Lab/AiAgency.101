@@ -1,0 +1,35 @@
+﻿{
+    "genesis_seal_hash":  "A8B06D7E91DEA58270F29C3B252D03574C525FB4BA0EB4D3E7AE50D65ED358D2",
+    "payload":  {
+                    "schema":  "xyo-genesis-multi-witness-v1",
+                    "witnessed_utc":  "2026-12-21T09:33:46.569Z",
+                    "ingested_feeds":  {
+                                           "bom_terrey_hills":  {
+                                                                    "rh":  77,
+                                                                    "temp_c":  20.8,
+                                                                    "sha256":  "480f7fc23b4ee717d62f96ec5798cf4a06534c4a4cfb657b10bf843b6ee3df1a"
+                                                                },
+                                           "himawari9_tile":  {
+                                                                  "key":  "AHI-L1b-FLDK/2026/12/21/0800/HS_H09_20261221_0800_B01_FLDK_R10_S0310.DAT.bz2",
+                                                                  "sha256":  "9ad45b93f9456b9caf898fd3fd6c4a9333ebe5e4a76e5f0673bb282bee78a123"
+                                                              }
+                                       },
+                    "external_witnesses":  {
+                                               "royal_uk":  {
+                                                                "host":  "www.royal.uk",
+                                                                "cert_serial":  "0ad5865b166a183d11f642c3727a258b",
+                                                                "tls_thumbprint":  "067a2a609c2fcf6dcf2c3e7a101084877e74fe34",
+                                                                "cf_ray":  "a6d5e32619fd6a5a-SYD",
+                                                                "http_date":  "Mon, 21 Dec 2026 09:33:47 GMT"
+                                                            },
+                                               "nist_beacon":  {
+                                                                   "time":  "2026-12-21T09:32:00.000Z",
+                                                                   "output_hash":  "91488522d74ca07bb150205188220ebc0b81849e7a78cb88ab66508b187579cf36567fe49bdc701593006dbfc0ee99542089e6d2c85929f0149b8d01d00dc765"
+                                                               },
+                                               "bitcoin_tip":  {
+                                                                   "height":  981047,
+                                                                   "block_hash":  "00000000000000000000b4e6ec24ea7f3e39b95f61640d5c1b77925be97d84a1"
+                                                               }
+                                           }
+                }
+}
