@@ -1,5 +1,5 @@
 {
-    "name":  "Diamond Hut Sovereign Oracle Seal #63",
+    "name":  "Diamond Hut Sovereign Oracle Seal #67",
     "description":  "ENGINE-5D Elemental Quartz Lattice anchored via Order-4 B-Tree Merkle Root, XYO Bound Witness, and Git Commit Seal.",
     "external_url":  "https://aiagency101.pw",
     "attributes":  [
@@ -8,7 +8,7 @@
                            "trait_type":  "Sovereign Wallet"
                        },
                        {
-                           "value":  "0x02c18aa0f893fa3be384b76c8ddfe312c60c3ae014d0f6e0582d0083b29092e3",
+                           "value":  "0x53ee08b13dc2a80dfdd3063b5eaf411f257ffca86f21fb9ccea9eaae5ac9a473",
                            "trait_type":  "B-Tree Root Hash"
                        },
                        {
@@ -16,11 +16,11 @@
                            "trait_type":  "XYO Bound Witness"
                        },
                        {
-                           "value":  "fc79c42aebb8e909ff964947e86dffe99f008b9e",
+                           "value":  "dfd5a16bc22601a11f6274e1a2958e9529042711",
                            "trait_type":  "Git Commit Seal"
                        },
                        {
-                           "value":  "Depth 3 / 63 Leaves",
+                           "value":  "Depth 4 / 67 Leaves",
                            "trait_type":  "B-Tree Depth / Leaves"
                        },
                        {
