@@ -1,15 +1,11 @@
 {
-    "name":  "aiagency101.xyo // Diamond Hut Sovereign Seal #87",
-    "description":  "Web3 \u0026 Auto-Minted DNS Domain Registry resolving to aiagency101.xyo, anchored via Order-4 B-Tree Root and XYO Bound Witness.",
+    "name":  "aiagency101.xyo // Diamond Hut Unified Seal #92",
+    "description":  "ENGINE-5D Elemental Quartz Lattice, XYO Bound Witness, and Reconciled Portfolio Truth anchored in an Order-4 B-Tree Root.",
     "external_url":  "https://aiagency101.xyo",
     "attributes":  [
                        {
                            "value":  "aiagency101.xyo",
                            "trait_type":  "Resolves To"
-                       },
-                       {
-                           "value":  "ENABLED (robdoe.com, robertdoe.pw, aiagency101.pw)",
-                           "trait_type":  "DNS Auto-Mint"
                        },
                        {
                            "value":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
@@ -24,15 +20,23 @@
                            "trait_type":  "Custody Lite Signer"
                        },
                        {
-                           "value":  "0x1d1f8fd243c37af8322e5c70efc0f0709a00c8fbd67cee400a5c846c38d25163",
+                           "value":  "0x77b5ea6ff4a322c1c728bd19d6e584af193b2d85683eab2c481427eae99f5bab",
                            "trait_type":  "B-Tree Root Hash"
                        },
                        {
-                           "value":  "0x30cdea5c5da837114f40bd8ee2d1bf897f5998e227dbb535b52cba7383474a7d",
+                           "value":  "0x667ac612383ed5f3deba5003cb2fa16e3364401993a2babd700a4e23cc416e25",
                            "trait_type":  "XYO Bound Witness"
                        },
                        {
-                           "value":  "1da5359160ddd9fa2a528c9717dbfd1338eaff54",
+                           "value":  "0x6ba5dd22204e33e9338425c6d49433b961217e83e088a177402288b199567204",
+                           "trait_type":  "Portfolio Truth SHA-256"
+                       },
+                       {
+                           "value":  "$73768355953.5",
+                           "trait_type":  "Reconciled Net NAV (USD)"
+                       },
+                       {
+                           "value":  "ea19c9c9be2a0fb26628ea3acb3e384c44f7a75d",
                            "trait_type":  "Git Commit Seal"
                        }
                    ]
