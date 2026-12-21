@@ -3,5 +3,4 @@ out/
 cache/
 lib/
 .ipfs_local/
-*.db
 *.log
