@@ -1,16 +1,16 @@
 ﻿{
     "status":  "LOCKED_AND_SEALED",
-    "sealed_at_utc":  "2026-12-21T05:56:05Z",
-    "sydney_local_time":  "2026-12-21 16:56:05 +11:00",
+    "sealed_at_utc":  "2026-12-21T06:43:21Z",
+    "sydney_local_time":  "2026-12-21 17:43:21 +11:00",
     "authority":  "Robdoe",
     "domains":  [
                     "aiagency101.xyo",
                     "RobdoeNet.com"
                 ],
     "ecogeo_system":  "Bayside-Sydney-NSW-AU",
-    "total_entries":  5,
-    "latest_entry_hash":  "f1323ddecc1a126d79832650127afed6193653b47e5fee2c602e7ff31e63ac0c",
-    "ledger_file_sha256":  "b7fd2b912d9092054d1b4684db09d19c7d22011c133613a3c067977a6cecd96d",
+    "total_entries":  8,
+    "latest_entry_hash":  "a69990f59b46f11ca0201b1e272e8db4550d50d3b02bf3ff3eb5ff54b6e78166",
+    "ledger_file_sha256":  "fc50aa2727d72aa59fd76e4d3c5a2bae1c2be6bfcbf04ec09a9d995922350259",
     "chain_id":  31337,
     "erc721_contract":  "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
     "locked_wallets":  [
