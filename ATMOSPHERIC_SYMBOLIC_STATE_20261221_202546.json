@@ -1,0 +1,33 @@
+﻿{
+    "state_hash":  "CCAD74240B84EAE91EB4720C662A58861556D537816E1AF67BE509B6969D980C",
+    "structure":  {
+                      "layer":  "ATMOSPHERIC_TRUTH_LAYER_V1",
+                      "timestamp_utc":  "2026-12-21T09:25:45.603Z",
+                      "spatial_anchor":  {
+                                             "station":  "Terrey Hills",
+                                             "satellite_scan":  "AHI-L1b-FLDK/2026/12/21/0800/HS_H09_20261221_0800_B01_FLDK_R10_S0310.DAT.bz2"
+                                         },
+                      "raw_telemetry":  {
+                                            "temp_c":  20.8,
+                                            "pressure_hpa":  1013.25,
+                                            "wind_kmh":  15,
+                                            "rel_humidity_pct":  77
+                                        },
+                      "derived_invariants":  {
+                                                 "act_vapor_press_hpa":  18.907,
+                                                 "air_density_kg_m3":  1.19234,
+                                                 "sat_vapor_press_hpa":  24.554,
+                                                 "dew_point_c":  16.614,
+                                                 "temp_dew_spread_c":  4.186
+                                             },
+                      "symbolic_vector":  {
+                                              "expression":  "STATE(THERMAL_NOMINAL ^ MOISTURE_ELEVATED ^ BARO_EQUILIBRIUM ^ KINETIC_LAMINAR_FLOW)",
+                                              "tokens":  [
+                                                             "THERMAL_NOMINAL",
+                                                             "MOISTURE_ELEVATED",
+                                                             "BARO_EQUILIBRIUM",
+                                                             "KINETIC_LAMINAR_FLOW"
+                                                         ]
+                                          }
+                  }
+}

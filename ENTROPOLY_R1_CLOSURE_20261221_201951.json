@@ -1,0 +1,24 @@
+﻿{
+    "doctrine":  "ENTROPOLY-R1",
+    "converged_cycle":  2,
+    "fixed_meta_entropy":  3.836592,
+    "attractor_sha256":  "E6ED120876959FB941C980B6349B4F00CF134BA216746AE8D60EE5F71774BA2D",
+    "audit_trace":  [
+                        {
+                            "cycle":  1,
+                            "surviving_bytes":  80,
+                            "pruned_bytes":  126,
+                            "state_entropy":  6.135566,
+                            "meta_entropy":  3.836592,
+                            "state_sha256":  "E6ED120876959FB941C980B6349B4F00CF134BA216746AE8D60EE5F71774BA2D"
+                        },
+                        {
+                            "cycle":  2,
+                            "surviving_bytes":  80,
+                            "pruned_bytes":  0,
+                            "state_entropy":  6.321928,
+                            "meta_entropy":  3.836592,
+                            "state_sha256":  "E6ED120876959FB941C980B6349B4F00CF134BA216746AE8D60EE5F71774BA2D"
+                        }
+                    ]
+}

@@ -1,0 +1,21 @@
+﻿{
+    "bound_witness_hash":  "959E7A4015FE52C9C6F74DAD6AFD6F3B18C823B593AEE967EEE07058767D2282",
+    "attestation":  {
+                        "schema":  "xyo-bound-witness-e14-oracle-v1",
+                        "witnessed_utc":  "2026-12-21T09:09:30.943Z",
+                        "working_dir":  "C:\\bitcoin-erc721",
+                        "codebase_root_hash":  "E7AD8E7D80425A1713ADFAA029737198411ED85C58BFDBA46BD963A4FBA30C89",
+                        "core_file_hashes":  {
+                                                 "docker-compose.yml":  "10c6404d85292addbc59d565a97c0c763fc4308fc96da690374dcb67e9dba1e1",
+                                                 ".env.lock":  "c30b575999726d31449b3967cf58854aedf1276dfa6a59f005240908be6ced43"
+                                             },
+                        "ingested_feeds":  {
+                                               "bom_official":  null,
+                                               "goes16_derived":  null
+                                           },
+                        "external_witnesses":  {
+                                                   "nist_beacon":  null,
+                                                   "blockchain_tip":  null
+                                               }
+                    }
+}

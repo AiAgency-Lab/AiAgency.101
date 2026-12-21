@@ -1,5 +1,5 @@
 ﻿$WorkingDir = "C:\bitcoin-erc721"
-$Prefix     = "http://127.0.0"
+$Prefix     = "http://127.0.0.1:8888/"
 $AnvilRpc   = "http://127.0.0.1:31337"
 $PrivKey    = "0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80"
 
@@ -62,5 +62,7 @@ while ($Listener.IsListening) {
         $Response.Close()
     }
 }
+
+
 
 

@@ -1,0 +1,30 @@
+﻿{
+    "bound_witness_hash":  "196A2572312135E96D4D1615A1B7E215B18E331C68F4FB0813074AC4B607DCFF",
+    "payload":  {
+                    "witnessed_utc":  "2026-12-21T09:13:47.882Z",
+                    "aiagency_root_hash":  "DE55B29515527DA8CC7C15DA4F5425FA24BA223F3AA19A3B7959DF17786DAA9F",
+                    "erc721_root_hash":  "E7AD8E7D80425A1713ADFAA029737198411ED85C58BFDBA46BD963A4FBA30C89",
+                    "bom_terrey_hills":  {
+                                             "station":  "Terrey Hills",
+                                             "temp_c":  20.8,
+                                             "sha256":  "480f7fc23b4ee717d62f96ec5798cf4a06534c4a4cfb657b10bf843b6ee3df1a",
+                                             "hum":  77
+                                         },
+                    "goes19_tile":  {
+                                        "key":  "ABI-L2-CMIPF/2026/355/08/OR_ABI-L2-CMIPF-M6C01_G19_s20263550840219_e20263550849528_c20263550849571.nc",
+                                        "sha256":  "c58dd4acf069236b6cfcb4e0990ba3f20423a5e03495963816dc516e47ed34f3"
+                                    },
+                    "himawari9_tile":  {
+                                           "key":  "AHI-L1b-FLDK/2026/12/21/0800/HS_H09_20261221_0800_B01_FLDK_R10_S0310.DAT.bz2",
+                                           "sha256":  "9ad45b93f9456b9caf898fd3fd6c4a9333ebe5e4a76e5f0673bb282bee78a123"
+                                       },
+                    "nist_witness":  {
+                                         "time":  "2026-12-21T09:12:00.000Z",
+                                         "output":  "36418ce43fd0a133396da9bed8ad16f526f639aeadbdb9dda89bd60949a629ed0ace0a9a270292771b034aa1ce49d4eb0ab9efbbd529ef8c253ab2ebe7b11462"
+                                     },
+                    "bitcoin_witness":  {
+                                            "height":  981047,
+                                            "hash":  "00000000000000000000b4e6ec24ea7f3e39b95f61640d5c1b77925be97d84a1"
+                                        }
+                }
+}
