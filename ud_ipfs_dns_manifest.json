@@ -1,0 +1,11 @@
+{
+    "mode":  "100_PERCENT_LOCAL_SOVEREIGN",
+    "domain":  "aiagency101.xyo",
+    "ipfs_cid":  "bafybeigaeb8b7a6f63dfbd1420fcde348ddb6e1c36e28dea38e219d4adb",
+    "local_gateway":  "http://127.0.0",
+    "dns_records":  {
+                        "dns.A":  "[\"34.68.218.70\"]",
+                        "crypto.ETH.address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "dweb.ipfs.hash":  "bafybeigaeb8b7a6f63dfbd1420fcde348ddb6e1c36e28dea38e219d4adb"
+                    }
+}
