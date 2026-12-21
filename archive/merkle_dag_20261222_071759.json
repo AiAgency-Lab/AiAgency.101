@@ -1,0 +1,52 @@
+﻿{
+    "TimestampAEDT":  "2026-12-22 07:17:59",
+    "GitHeadCommit":  "ff938a92a7865d6af9b513cb4c3d96e9d295dec4",
+    "GitTreeRoot":  "f6ca6f929dbbac7f75dd5e9213c1e72e7fa09e06",
+    "DagTipCID":  "bad9269abc9f44a6bd38cd9fd6f8c78f93b5c8b24b9954d091d4da2b602f3763",
+    "DagRootHash":  "0a782456d58c5ae961d24cb10170708d348aa54ecbd910e097a7994fc3ca2a8e",
+    "NodeCount":  7,
+    "Nodes":  [
+                  {
+                      "NodeName":  "btree_anchor_20261221_200941.json",
+                      "PayloadHash":  "004aa2d126fe491364d9dbe66354ecaadc310a9356a1fe01237feca9be724f01",
+                      "ParentEdge":  "0000000000000000000000000000000000000000000000000000000000000000",
+                      "NodeCID":  "48e85f0ae297719618a9f394a5891534f0f757fdad0c040c4fa0a1a54ed72e00"
+                  },
+                  {
+                      "NodeName":  "btree_ledger_20261222_071631.json",
+                      "PayloadHash":  "4060db40d182b087f0db6baa0a441060d4749ec549a650f6b7377d5bddf4d252",
+                      "ParentEdge":  "48e85f0ae297719618a9f394a5891534f0f757fdad0c040c4fa0a1a54ed72e00",
+                      "NodeCID":  "5c313ffe113231ca129f58fc22b5a47e0585b1f1fd34825179fa517eb11aa12e"
+                  },
+                  {
+                      "NodeName":  "ecogeo_split_20261221_200200.json",
+                      "PayloadHash":  "9039f46937b70026928258e53155ca14f5bbf2ba6a4eacd3e0d88436ff3e2244",
+                      "ParentEdge":  "5c313ffe113231ca129f58fc22b5a47e0585b1f1fd34825179fa517eb11aa12e",
+                      "NodeCID":  "01e7c755a047fae75ac63c2f0a56ba9b43fac571865df694e6afd0dc85eeef93"
+                  },
+                  {
+                      "NodeName":  "equal_split_7assets_20261221_200547.json",
+                      "PayloadHash":  "91b661d11c560b15bf696f11c72f97c8377b0ace0413d0344d65773cfc3bc450",
+                      "ParentEdge":  "01e7c755a047fae75ac63c2f0a56ba9b43fac571865df694e6afd0dc85eeef93",
+                      "NodeCID":  "62708d7482caeed8492fa3bdffc8ef20dfcdace80ca85f410cbbaa62fea55eae"
+                  },
+                  {
+                      "NodeName":  "equal_split_7assets_20261221_200646.json",
+                      "PayloadHash":  "5c2ed38f9a0f5e91c36566bf005b6a95ac9200a4e6300e529a3128d593f83f3c",
+                      "ParentEdge":  "62708d7482caeed8492fa3bdffc8ef20dfcdace80ca85f410cbbaa62fea55eae",
+                      "NodeCID":  "66ad1142a2a753d1fdaca82db0d8607e80833b057d8e3d24d785ac71a288a9aa"
+                  },
+                  {
+                      "NodeName":  "genesis_mint_20261221_201408.json",
+                      "PayloadHash":  "1c639d6f7458615ac0f6c609cda7b71a64b509509c46f8d73c4c5dedf22534bf",
+                      "ParentEdge":  "66ad1142a2a753d1fdaca82db0d8607e80833b057d8e3d24d785ac71a288a9aa",
+                      "NodeCID":  "351d306de2d6935ebac27c8feaaf60d71cc87afb1387eb54d082861b245be1cb"
+                  },
+                  {
+                      "NodeName":  "merkle_dag_20261221_201744.json",
+                      "PayloadHash":  "06460f29c8632276186b80d83f4b822e49a98ffc2596acc0a816e2bf24515c98",
+                      "ParentEdge":  "351d306de2d6935ebac27c8feaaf60d71cc87afb1387eb54d082861b245be1cb",
+                      "NodeCID":  "bad9269abc9f44a6bd38cd9fd6f8c78f93b5c8b24b9954d091d4da2b602f3763"
+                  }
+              ]
+}

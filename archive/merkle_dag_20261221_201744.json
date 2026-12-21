@@ -1,0 +1,324 @@
+{
+    "schema":  "robdoenet.merkle_dag.v1",
+    "dag_root":  "8ebf18cb760ef2cdd5d1f00a38c4864198e8b5c59a70ccad8c0bb3b77c8c2c19",
+    "git_head":  "ff938a92a7865d6af9b513cb4c3d96e9d295dec4",
+    "anchor_parent":  "1c639d6f7458615ac0f6c609cda7b71a64b509509c46f8d73c4c5dedf22534bf",
+    "ledger_root":  "05398f87053fd3d7bf0d48e5fa126a59a21b1a0e85f654549bc697760f44f318",
+    "cycle_free":  true,
+    "node_count":  19,
+    "nodes":  {
+                  "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787":  {
+                                                                                           "hash":  "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                           "id":  "git:ff938a92a7865d6af9b513cb4c3d96e9d295dec4",
+                                                                                           "kind":  "GIT_COMMIT",
+                                                                                           "parents":  [
+                                                                                                           "349ddf0816bf98ade524103b3a0698bde6505984"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "message":  "Anchor Merkle B-Tree bank ledger (2026-12-22 07:16:31 AEDT)",
+                                                                                                           "commit":  "ff938a92a7865d6af9b513cb4c3d96e9d295dec4"
+                                                                                                       }
+                                                                                       },
+                  "a8268d786c0fe2030c35340dd1996335927ccc572972fbfdc8b4164749e77f97":  {
+                                                                                           "hash":  "a8268d786c0fe2030c35340dd1996335927ccc572972fbfdc8b4164749e77f97",
+                                                                                           "id":  "anchor:1",
+                                                                                           "kind":  "ANCHOR_ENTRY",
+                                                                                           "parents":  [
+
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "snapshot_file":  "C:\\RobdoeNet\\archive\\btree_anchor_20261221_200941.json",
+                                                                                                           "merkle_root":  "0a34ece394a03de8c48b52d058c0c81b2c6bf27ac41c9c76e765c9dbda37939b",
+                                                                                                           "anchored_utc":  "2026-12-21T20:09:41.8958527Z",
+                                                                                                           "anchor_hash":  "c4c90227ee0e37943329c0159846f2cc9846a2427a369d7240646f633bca29c2",
+                                                                                                           "btree_root_hash":  "60976e5f7399810e6d19fabf82d4f1e7ad6aef387db4755b50aca12249e5c183"
+                                                                                                       }
+                                                                                       },
+                  "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc":  {
+                                                                                           "hash":  "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc",
+                                                                                           "id":  "anchor:2",
+                                                                                           "kind":  "ANCHOR_ENTRY",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "a8268d786c0fe2030c35340dd1996335927ccc572972fbfdc8b4164749e77f97"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "snapshot_file":  "C:\\RobdoeNet\\archive\\genesis_mint_20261221_201408.json",
+                                                                                                           "merkle_root":  "1c639d6f7458615ac0f6c609cda7b71a64b509509c46f8d73c4c5dedf22534bf",
+                                                                                                           "anchored_utc":  "2026-12-21T20:14:08.2917067Z",
+                                                                                                           "anchor_hash":  "c6b4625a01aa1143e9062ec7f24119db384bcfd31fb72ff87a8b52e58afc731f",
+                                                                                                           "btree_root_hash":  "1c639d6f7458615ac0f6c609cda7b71a64b509509c46f8d73c4c5dedf22534bf"
+                                                                                                       }
+                                                                                       },
+                  "87678ca7d1c9df71145cc5aa5c126c4571eaeca5a2f8c1904d363a07841625d2":  {
+                                                                                           "hash":  "87678ca7d1c9df71145cc5aa5c126c4571eaeca5a2f8c1904d363a07841625d2",
+                                                                                           "id":  "leaf:BNB",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "BNB",
+                                                                                                           "Amount":  500,
+                                                                                                           "PriceUSD":  438.3,
+                                                                                                           "ValueUSD":  219150,
+                                                                                                           "LeafHash":  "29e02af5b6c86de31046af541493b0cdd8c7e8e6d456d0576ff2ddbdf9c601df"
+                                                                                                       }
+                                                                                       },
+                  "505b3a8e88d4a3c8668a20f856534d087b7782509a09e5de6882cc3adbd9edff":  {
+                                                                                           "hash":  "505b3a8e88d4a3c8668a20f856534d087b7782509a09e5de6882cc3adbd9edff",
+                                                                                           "id":  "leaf:BTC",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "BTC",
+                                                                                                           "Amount":  1588907,
+                                                                                                           "PriceUSD":  44757.16,
+                                                                                                           "ValueUSD":  71114964824.12,
+                                                                                                           "LeafHash":  "94cb2dd3441a7f7f492b30a980a730cf991b2194eae479969516a2dc24e15d08"
+                                                                                                       }
+                                                                                       },
+                  "d248fc9b1dbcbe5e6fb66072a2e646b2ea87ee030c331ad9e30dfd315212cbf5":  {
+                                                                                           "hash":  "d248fc9b1dbcbe5e6fb66072a2e646b2ea87ee030c331ad9e30dfd315212cbf5",
+                                                                                           "id":  "leaf:BTC.b",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "BTC.b",
+                                                                                                           "Amount":  152,
+                                                                                                           "PriceUSD":  44757.16,
+                                                                                                           "ValueUSD":  6803088.32,
+                                                                                                           "LeafHash":  "e59583863611694f7a9225d6c87053514a4b3598c1a30ca2f351d2b5a718190e"
+                                                                                                       }
+                                                                                       },
+                  "6e32f776daf267046243193cba901ce0413f88d8a49b519bfd7bbbbf830e439c":  {
+                                                                                           "hash":  "6e32f776daf267046243193cba901ce0413f88d8a49b519bfd7bbbbf830e439c",
+                                                                                           "id":  "leaf:CHECK",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "CHECK",
+                                                                                                           "Amount":  -756,
+                                                                                                           "PriceUSD":  0.004335,
+                                                                                                           "ValueUSD":  -3.28,
+                                                                                                           "LeafHash":  "387614ea57c01450550459e74e0f52ad1923fb6b89e569b43fdfa0405cc027ea"
+                                                                                                       }
+                                                                                       },
+                  "7bbd03e25c5a2c14a5676af6830298169abb9790dd5341a330e8ebff5d4e5f94":  {
+                                                                                           "hash":  "7bbd03e25c5a2c14a5676af6830298169abb9790dd5341a330e8ebff5d4e5f94",
+                                                                                           "id":  "leaf:HYPE",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "HYPE",
+                                                                                                           "Amount":  4997661,
+                                                                                                           "PriceUSD":  64.8275,
+                                                                                                           "ValueUSD":  323985868.48,
+                                                                                                           "LeafHash":  "58fd2fe087ca83e44aa4e338a70ea193baba429cc91f29e019f48948c4a29b05"
+                                                                                                       }
+                                                                                       },
+                  "2176c7f5bd7e4ab082291c76e164a0a15702953ac4358806b28868a61af614d4":  {
+                                                                                           "hash":  "2176c7f5bd7e4ab082291c76e164a0a15702953ac4358806b28868a61af614d4",
+                                                                                           "id":  "leaf:LINK",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "LINK",
+                                                                                                           "Amount":  88666,
+                                                                                                           "PriceUSD":  7.633,
+                                                                                                           "ValueUSD":  676787.58,
+                                                                                                           "LeafHash":  "8192d6a72fd1700a45bcdd297f4d101782db031d9402f7581ded5ba77c335db6"
+                                                                                                       }
+                                                                                       },
+                  "538272fa65eff11f39327a01a72105bcf1705f0062d68927970b123a49cd140a":  {
+                                                                                           "hash":  "538272fa65eff11f39327a01a72105bcf1705f0062d68927970b123a49cd140a",
+                                                                                           "id":  "leaf:OKB",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "OKB",
+                                                                                                           "Amount":  85602,
+                                                                                                           "PriceUSD":  78.05,
+                                                                                                           "ValueUSD":  6681236.1,
+                                                                                                           "LeafHash":  "d2ef999ffdbb9dc1029ef605664a3637565d47a99aa2a6e1169f986b940d309e"
+                                                                                                       }
+                                                                                       },
+                  "e75cc9c63262d8d5a7a1621e368dc81c59a0997ca89346c1cbebaed3442da250":  {
+                                                                                           "hash":  "e75cc9c63262d8d5a7a1621e368dc81c59a0997ca89346c1cbebaed3442da250",
+                                                                                           "id":  "leaf:SOL",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "SOL",
+                                                                                                           "Amount":  -197,
+                                                                                                           "PriceUSD":  57.15,
+                                                                                                           "ValueUSD":  -11258.55,
+                                                                                                           "LeafHash":  "d76b157f23e1393e9d94a67c5f0747e6b0a88a4a400513f3e910712fe5afb357"
+                                                                                                       }
+                                                                                       },
+                  "6cc9fd462d78dc4ec75fec7545dd88f0938480ed79c8ac937fa2ced7a6b1ce13":  {
+                                                                                           "hash":  "6cc9fd462d78dc4ec75fec7545dd88f0938480ed79c8ac937fa2ced7a6b1ce13",
+                                                                                           "id":  "leaf:TFUEL",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "TFUEL",
+                                                                                                           "Amount":  548,
+                                                                                                           "PriceUSD":  0.00569,
+                                                                                                           "ValueUSD":  3.12,
+                                                                                                           "LeafHash":  "26a44fe8d003f0ab16eff4bc3d1170285779648d08b36c0a796ff6e532c1451e"
+                                                                                                       }
+                                                                                       },
+                  "dbad9ec95a5df0cc27e4c1c170c0b3f432518c413f7b5651022dd8d398db5679":  {
+                                                                                           "hash":  "dbad9ec95a5df0cc27e4c1c170c0b3f432518c413f7b5651022dd8d398db5679",
+                                                                                           "id":  "leaf:THETA",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "THETA",
+                                                                                                           "Amount":  -5534,
+                                                                                                           "PriceUSD":  0.1083,
+                                                                                                           "ValueUSD":  -599.33,
+                                                                                                           "LeafHash":  "97df2009d15774679e76671e6e226f4005d3dacef745eb901e5ea7654846849e"
+                                                                                                       }
+                                                                                       },
+                  "7c6f82535026bc9c7a47beaa8432dcab8c37d61ce2d667db67ad4a9d7407eb08":  {
+                                                                                           "hash":  "7c6f82535026bc9c7a47beaa8432dcab8c37d61ce2d667db67ad4a9d7407eb08",
+                                                                                           "id":  "leaf:UNI",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "UNI",
+                                                                                                           "Amount":  5522,
+                                                                                                           "PriceUSD":  4.268,
+                                                                                                           "ValueUSD":  23567.9,
+                                                                                                           "LeafHash":  "c032cc519321f9a8746b496a60a618d4ad04f3e64b7288312d79a2a2a17e80fa"
+                                                                                                       }
+                                                                                       },
+                  "ed0ed4576bb665e7da09763865adba337651c483f3f88894a54e5c35c4094e1c":  {
+                                                                                           "hash":  "ed0ed4576bb665e7da09763865adba337651c483f3f88894a54e5c35c4094e1c",
+                                                                                           "id":  "leaf:USDC",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "USDC",
+                                                                                                           "Amount":  3474268,
+                                                                                                           "PriceUSD":  1,
+                                                                                                           "ValueUSD":  3474268,
+                                                                                                           "LeafHash":  "eb42b03eefb199604a3c28878c2de58f5ea3c1f8a93feed6686bda9180d5bc99"
+                                                                                                       }
+                                                                                       },
+                  "acd7890f2f03f22370c1dc94b639ba19c146714254f279f457628b8a0cec887f":  {
+                                                                                           "hash":  "acd7890f2f03f22370c1dc94b639ba19c146714254f279f457628b8a0cec887f",
+                                                                                           "id":  "leaf:USDT",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "USDT",
+                                                                                                           "Amount":  -35,
+                                                                                                           "PriceUSD":  1,
+                                                                                                           "ValueUSD":  -35,
+                                                                                                           "LeafHash":  "404e31c3e26478a720fb4613b0703a8cd665aff68c7b60bbb6a3bd723d35edec"
+                                                                                                       }
+                                                                                       },
+                  "4e3a10c9e1dba0c26058e5dff0aa951bdefc42f7a75ab95b8dd77546401a3f69":  {
+                                                                                           "hash":  "4e3a10c9e1dba0c26058e5dff0aa951bdefc42f7a75ab95b8dd77546401a3f69",
+                                                                                           "id":  "leaf:XL1",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "XL1",
+                                                                                                           "Amount":  -70,
+                                                                                                           "PriceUSD":  0.000101,
+                                                                                                           "ValueUSD":  -0.01,
+                                                                                                           "LeafHash":  "981b6dc55dfba20104df040e51b4a16d149b53d69adc8214cfbad5c3ca13bc7d"
+                                                                                                       }
+                                                                                       },
+                  "54152737740e66d3f878e6b30d485be00995ea01db2939aeb4058d101c08a713":  {
+                                                                                           "hash":  "54152737740e66d3f878e6b30d485be00995ea01db2939aeb4058d101c08a713",
+                                                                                           "id":  "leaf:XYO",
+                                                                                           "kind":  "LEDGER_LEAF",
+                                                                                           "parents":  [
+                                                                                                           "348a687a9474e016f3877296e888bfc126579b8798a82b407313055c911f1787",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "Key":  "XYO",
+                                                                                                           "Amount":  -915,
+                                                                                                           "PriceUSD":  0.002197,
+                                                                                                           "ValueUSD":  -2.01,
+                                                                                                           "LeafHash":  "9c3e8b7d0d93b8f2d2553a4ce504f8bdffeecf9fbe7497b853982b1f0997d765"
+                                                                                                       }
+                                                                                       },
+                  "8ebf18cb760ef2cdd5d1f00a38c4864198e8b5c59a70ccad8c0bb3b77c8c2c19":  {
+                                                                                           "hash":  "8ebf18cb760ef2cdd5d1f00a38c4864198e8b5c59a70ccad8c0bb3b77c8c2c19",
+                                                                                           "id":  "dag:root",
+                                                                                           "kind":  "DAG_ROOT",
+                                                                                           "parents":  [
+                                                                                                           "2176c7f5bd7e4ab082291c76e164a0a15702953ac4358806b28868a61af614d4",
+                                                                                                           "4e3a10c9e1dba0c26058e5dff0aa951bdefc42f7a75ab95b8dd77546401a3f69",
+                                                                                                           "505b3a8e88d4a3c8668a20f856534d087b7782509a09e5de6882cc3adbd9edff",
+                                                                                                           "538272fa65eff11f39327a01a72105bcf1705f0062d68927970b123a49cd140a",
+                                                                                                           "54152737740e66d3f878e6b30d485be00995ea01db2939aeb4058d101c08a713",
+                                                                                                           "6cc9fd462d78dc4ec75fec7545dd88f0938480ed79c8ac937fa2ced7a6b1ce13",
+                                                                                                           "6e32f776daf267046243193cba901ce0413f88d8a49b519bfd7bbbbf830e439c",
+                                                                                                           "7bbd03e25c5a2c14a5676af6830298169abb9790dd5341a330e8ebff5d4e5f94",
+                                                                                                           "7c6f82535026bc9c7a47beaa8432dcab8c37d61ce2d667db67ad4a9d7407eb08",
+                                                                                                           "87678ca7d1c9df71145cc5aa5c126c4571eaeca5a2f8c1904d363a07841625d2",
+                                                                                                           "acd7890f2f03f22370c1dc94b639ba19c146714254f279f457628b8a0cec887f",
+                                                                                                           "d248fc9b1dbcbe5e6fb66072a2e646b2ea87ee030c331ad9e30dfd315212cbf5",
+                                                                                                           "d9f227751d84948f8c6159994dd7903c6111befd52cae177f0c7b98e8e0aeddc",
+                                                                                                           "dbad9ec95a5df0cc27e4c1c170c0b3f432518c413f7b5651022dd8d398db5679",
+                                                                                                           "e75cc9c63262d8d5a7a1621e368dc81c59a0997ca89346c1cbebaed3442da250",
+                                                                                                           "ed0ed4576bb665e7da09763865adba337651c483f3f88894a54e5c35c4094e1c"
+                                                                                                       ],
+                                                                                           "payload":  {
+                                                                                                           "generated_utc":  "2026-12-21T20:17:44.1532834Z",
+                                                                                                           "git_head":  "ff938a92a7865d6af9b513cb4c3d96e9d295dec4",
+                                                                                                           "node_count":  19,
+                                                                                                           "repo":  "bitcoin-erc721",
+                                                                                                           "ledger_file":  "btree_ledger_20261222_071631.json"
+                                                                                                       }
+                                                                                       }
+              }
+}
