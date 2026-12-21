@@ -1,4 +1,4 @@
-#Requires -Version 5.1
+﻿#Requires -Version 5.1
 param([int]$ProveTick = 0)
 $ErrorActionPreference = "Stop"; $BaseDir = (Get-Location).Path
 $PrimarySelfCustody = "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"; $SecondSelfCustody = "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD"; $CustodyLiteWallet = "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"
@@ -23,4 +23,4 @@ $MintPayload = [pscustomobject]@{ contract_file="DiamondHutOracleNFT.sol"; resol
 if (Get-Command git -ErrorAction SilentlyContinue) { git add erc721_metadata.json erc721_onchain_mint_payload.json 2>$null; git commit --allow-empty -q -m "ERC721-UNIFIED::$BTreeRoot" }
 Write-Host "================================================================================" -ForegroundColor DarkGray; Write-Host " UNIFIED B-TREE + PORTFOLIO TRUTH + XYO + ERC-721 SEAL COMPLETE" -ForegroundColor Green; Write-Host "  B-Tree Root     : 0x$BTreeRoot (Leaves: $($Leaves.Count) | Depth: $Depth)" -ForegroundColor Cyan; Write-Host "  Portfolio Truth : 0x$TruthHash (NAV: `$$($TruthObj.net_portfolio_usd))" -ForegroundColor Yellow; Write-Host "  XYO Witness     : 0x$XyoBw" -ForegroundColor White; Write-Host "  Git Commit      : $GitCommit" -ForegroundColor Magenta; Write-Host "================================================================================" -ForegroundColor DarkGray
 
-if (Test-Path .\ecogeo_robdoenet_bridge.ps1 -PushRemote) { .\ecogeo_robdoenet_bridge.ps1 -PushRemote }
+if (Test-Path .\ecogeo_robdoenet_bridge.ps1) { .\ecogeo_robdoenet_bridge.ps1 -PushRemote }
