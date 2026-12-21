@@ -1,0 +1,9 @@
+﻿{
+    "chain_id":  31337,
+    "ecogeo_region":  "Bayside-Sydney-NSW-AU",
+    "primary_custody_wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "SovereignDomainERC721":  "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+    "SovereignCompoundVault":  "0x09635F643e140090A9A8Dcd712eD6285858ceBef",
+    "RobdoeNetGeoEco1of1":  "0xE6E340D132b5f46d1e472DebcD681B2aBc16e57E",
+    "SovereignStringTheory1of1":  "0xc3e53F4d16Ae77Db1c982e75a937B9f60FE63690"
+}
