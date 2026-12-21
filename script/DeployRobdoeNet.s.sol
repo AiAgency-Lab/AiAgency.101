@@ -12,7 +12,7 @@ contract DeployRobdoeNet is Script {
         string memory cid = vm.envString("IPFS_CID");
 
         vm.startBroadcast();
-        RobdoeNetEcoGeoToken erc20   = new RobdoeNetEcoGeoToken(primary, lite);
+        RobdoeNetEcoGeoToken erc20   = new RobdoeNetEcoGeoToken(primary, secondary, lite);
         RobdoeNetSovereign721 erc721 = new RobdoeNetSovereign721(primary, lite);
         RobdoeNetEcoGeo1155 erc1155  = new RobdoeNetEcoGeo1155(primary, lite, string(abi.encodePacked("ipfs://", cid, "/{id}.json")));
 
