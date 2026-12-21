@@ -1,7 +1,7 @@
 {
     "schema":  "com.robdoenet.ecogeo.v1",
     "system":  "RobdoeNet.com EcoGeo Sovereign Telemetry Bridge",
-    "timestamp_aedt":  "2026-12-22T09:51:07.9459447+11:00",
+    "timestamp_aedt":  "2026-12-22T09:51:53.7245240+11:00",
     "anchor_geo":  {
                        "type":  "Feature",
                        "geometry":  {

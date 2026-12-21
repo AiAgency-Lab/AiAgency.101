@@ -23,4 +23,4 @@ $MintPayload = [pscustomobject]@{ contract_file="DiamondHutOracleNFT.sol"; resol
 if (Get-Command git -ErrorAction SilentlyContinue) { git add erc721_metadata.json erc721_onchain_mint_payload.json 2>$null; git commit --allow-empty -q -m "ERC721-UNIFIED::$BTreeRoot" }
 Write-Host "================================================================================" -ForegroundColor DarkGray; Write-Host " UNIFIED B-TREE + PORTFOLIO TRUTH + XYO + ERC-721 SEAL COMPLETE" -ForegroundColor Green; Write-Host "  B-Tree Root     : 0x$BTreeRoot (Leaves: $($Leaves.Count) | Depth: $Depth)" -ForegroundColor Cyan; Write-Host "  Portfolio Truth : 0x$TruthHash (NAV: `$$($TruthObj.net_portfolio_usd))" -ForegroundColor Yellow; Write-Host "  XYO Witness     : 0x$XyoBw" -ForegroundColor White; Write-Host "  Git Commit      : $GitCommit" -ForegroundColor Magenta; Write-Host "================================================================================" -ForegroundColor DarkGray
 
-if (Test-Path .\ecogeo_robdoenet_bridge.ps1) { .\ecogeo_robdoenet_bridge.ps1 }
+if (Test-Path .\ecogeo_robdoenet_bridge.ps1 -PushRemote) { .\ecogeo_robdoenet_bridge.ps1 -PushRemote }
