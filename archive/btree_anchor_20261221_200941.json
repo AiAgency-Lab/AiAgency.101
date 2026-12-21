@@ -1,0 +1,126 @@
+{
+    "anchored_utc":  "2026-12-21T20:09:41.8958527Z",
+    "btree_order":  4,
+    "leaf_count":  5,
+    "prev_anchor_hash":  "GENESIS",
+    "merkle_root":  "0a34ece394a03de8c48b52d058c0c81b2c6bf27ac41c9c76e765c9dbda37939b",
+    "btree_root_hash":  "60976e5f7399810e6d19fabf82d4f1e7ad6aef387db4755b50aca12249e5c183",
+    "anchor_hash":  "c4c90227ee0e37943329c0159846f2cc9846a2427a369d7240646f633bca29c2",
+    "leaves":  [
+                   {
+                       "Key":  "ecogeo_split_20261221_200200.json",
+                       "Path":  "C:\\RobdoeNet\\archive\\ecogeo_split_20261221_200200.json",
+                       "Bytes":  1043,
+                       "ModifiedUtc":  "2026-12-21T20:02:00.6908951Z",
+                       "Sha256":  "9039f46937b70026928258e53155ca14f5bbf2ba6a4eacd3e0d88436ff3e2244"
+                   },
+                   {
+                       "Key":  "equal_split_7assets_20261221_200547.json",
+                       "Path":  "C:\\RobdoeNet\\archive\\equal_split_7assets_20261221_200547.json",
+                       "Bytes":  1848,
+                       "ModifiedUtc":  "2026-12-21T20:05:47.6241570Z",
+                       "Sha256":  "91b661d11c560b15bf696f11c72f97c8377b0ace0413d0344d65773cfc3bc450"
+                   },
+                   {
+                       "Key":  "equal_split_7assets_20261221_200646.json",
+                       "Path":  "C:\\RobdoeNet\\archive\\equal_split_7assets_20261221_200646.json",
+                       "Bytes":  1848,
+                       "ModifiedUtc":  "2026-12-21T20:06:46.4831832Z",
+                       "Sha256":  "5c2ed38f9a0f5e91c36566bf005b6a95ac9200a4e6300e529a3128d593f83f3c"
+                   },
+                   {
+                       "Key":  "live_tracker.jsonl",
+                       "Path":  "C:\\RobdoeNet\\archive\\live_tracker.jsonl",
+                       "Bytes":  18636,
+                       "ModifiedUtc":  "2026-12-21T20:09:30.4787894Z",
+                       "Sha256":  "d3c26accfa9dc7bda82d476384460c8dd787d88a5c5a8d66eaf91201ed34f4cb"
+                   },
+                   {
+                       "Key":  "robdoenet_chain_1of1.jsonl",
+                       "Path":  "C:\\RobdoeNet\\robdoenet_chain_1of1.jsonl",
+                       "Bytes":  3471,
+                       "ModifiedUtc":  "2026-12-21T19:50:07.2207816Z",
+                       "Sha256":  "507caac842d9baaf0b82233e04cc5b21b2929bb611c03bdbec3757b8e60b4c2f"
+                   }
+               ],
+    "btree":  {
+                  "NodeId":  "BT-I0",
+                  "Depth":  0,
+                  "IsLeaf":  false,
+                  "Keys":  [
+                               "robdoenet_chain_1of1.jsonl"
+                           ],
+                  "Entries":  [
+
+                              ],
+                  "Children":  [
+                                   {
+                                       "NodeId":  "BT-C0-L0",
+                                       "Depth":  1,
+                                       "IsLeaf":  true,
+                                       "Keys":  [
+                                                    "ecogeo_split_20261221_200200.json",
+                                                    "equal_split_7assets_20261221_200547.json",
+                                                    "equal_split_7assets_20261221_200646.json",
+                                                    "live_tracker.jsonl"
+                                                ],
+                                       "Entries":  [
+                                                       {
+                                                           "Key":  "ecogeo_split_20261221_200200.json",
+                                                           "Path":  "C:\\RobdoeNet\\archive\\ecogeo_split_20261221_200200.json",
+                                                           "Bytes":  1043,
+                                                           "ModifiedUtc":  "2026-12-21T20:02:00.6908951Z",
+                                                           "Sha256":  "9039f46937b70026928258e53155ca14f5bbf2ba6a4eacd3e0d88436ff3e2244"
+                                                       },
+                                                       {
+                                                           "Key":  "equal_split_7assets_20261221_200547.json",
+                                                           "Path":  "C:\\RobdoeNet\\archive\\equal_split_7assets_20261221_200547.json",
+                                                           "Bytes":  1848,
+                                                           "ModifiedUtc":  "2026-12-21T20:05:47.6241570Z",
+                                                           "Sha256":  "91b661d11c560b15bf696f11c72f97c8377b0ace0413d0344d65773cfc3bc450"
+                                                       },
+                                                       {
+                                                           "Key":  "equal_split_7assets_20261221_200646.json",
+                                                           "Path":  "C:\\RobdoeNet\\archive\\equal_split_7assets_20261221_200646.json",
+                                                           "Bytes":  1848,
+                                                           "ModifiedUtc":  "2026-12-21T20:06:46.4831832Z",
+                                                           "Sha256":  "5c2ed38f9a0f5e91c36566bf005b6a95ac9200a4e6300e529a3128d593f83f3c"
+                                                       },
+                                                       {
+                                                           "Key":  "live_tracker.jsonl",
+                                                           "Path":  "C:\\RobdoeNet\\archive\\live_tracker.jsonl",
+                                                           "Bytes":  18636,
+                                                           "ModifiedUtc":  "2026-12-21T20:09:30.4787894Z",
+                                                           "Sha256":  "d3c26accfa9dc7bda82d476384460c8dd787d88a5c5a8d66eaf91201ed34f4cb"
+                                                       }
+                                                   ],
+                                       "Children":  [
+
+                                                    ],
+                                       "NodeHash":  "24b5182f61a77d6771fbe7717884508c1b9f7a5ed4e117db0d6e273a8895bc44"
+                                   },
+                                   {
+                                       "NodeId":  "BT-C1-L0",
+                                       "Depth":  1,
+                                       "IsLeaf":  true,
+                                       "Keys":  [
+                                                    "robdoenet_chain_1of1.jsonl"
+                                                ],
+                                       "Entries":  [
+                                                       {
+                                                           "Key":  "robdoenet_chain_1of1.jsonl",
+                                                           "Path":  "C:\\RobdoeNet\\robdoenet_chain_1of1.jsonl",
+                                                           "Bytes":  3471,
+                                                           "ModifiedUtc":  "2026-12-21T19:50:07.2207816Z",
+                                                           "Sha256":  "507caac842d9baaf0b82233e04cc5b21b2929bb611c03bdbec3757b8e60b4c2f"
+                                                       }
+                                                   ],
+                                       "Children":  [
+
+                                                    ],
+                                       "NodeHash":  "ff64547646f93459364cf31bef534f4856e71d660af2c6e362be1a5463616e3d"
+                                   }
+                               ],
+                  "NodeHash":  "60976e5f7399810e6d19fabf82d4f1e7ad6aef387db4755b50aca12249e5c183"
+              }
+}

@@ -1,0 +1,29 @@
+{
+    "schema":  "robdoenet.genesis_mint.v1",
+    "workspace":  "C:\\GenesisMint",
+    "snapshot_aed_t":  "2026-12-22 07:11:19",
+    "snapshot_utc":  "2026-12-21T20:11:19Z",
+    "total_usd":  71454864602.85,
+    "pnl_usd":  -19821221383.85,
+    "fx_aud":  1.3789,
+    "parent_anchor_hash":  "c4c90227ee0e37943329c0159846f2cc9846a2427a369d7240646f633bca29c2",
+    "assets_included":  [
+                            "BTC",
+                            "HYPE",
+                            "BTC.b",
+                            "OKB",
+                            "USDC",
+                            "LINK",
+                            "BNB",
+                            "UNI",
+                            "TFUEL"
+                        ],
+    "shorts_excluded":  [
+                            "XL1",
+                            "XYO",
+                            "CHECK",
+                            "USDT",
+                            "THETA",
+                            "SOL"
+                        ]
+}

@@ -1,0 +1,50 @@
+{
+    "mode":  "LOCAL_EQUAL_WEIGHT_TARGETS",
+    "source_total":  46019394.58,
+    "currency":  "USD",
+    "recorded_utc":  "2026-12-21T20:06:46.4821835Z",
+    "targets":  [
+                    {
+                        "Symbol":  "HYPE",
+                        "Venue":  "hyperliquid",
+                        "WeightPct":  14.2857,
+                        "TargetUSD":  6574199.23
+                    },
+                    {
+                        "Symbol":  "ETH",
+                        "Venue":  "coinbase",
+                        "WeightPct":  14.2857,
+                        "TargetUSD":  6574199.23
+                    },
+                    {
+                        "Symbol":  "SOL",
+                        "Venue":  "coinbase",
+                        "WeightPct":  14.2857,
+                        "TargetUSD":  6574199.23
+                    },
+                    {
+                        "Symbol":  "BTC",
+                        "Venue":  "coinbase",
+                        "WeightPct":  14.2857,
+                        "TargetUSD":  6574199.23
+                    },
+                    {
+                        "Symbol":  "LINK",
+                        "Venue":  "coinbase",
+                        "WeightPct":  14.2857,
+                        "TargetUSD":  6574199.23
+                    },
+                    {
+                        "Symbol":  "UNI",
+                        "Venue":  "coinbase",
+                        "WeightPct":  14.2857,
+                        "TargetUSD":  6574199.23
+                    },
+                    {
+                        "Symbol":  "BNB",
+                        "Venue":  "binance",
+                        "WeightPct":  14.2857,
+                        "TargetUSD":  6574199.20
+                    }
+                ]
+}

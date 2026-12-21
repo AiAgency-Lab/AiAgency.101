@@ -1,0 +1,28 @@
+{
+    "mode":  "LOCAL_ALLOCATION_PLAN",
+    "source_total":  46019394.58,
+    "currency":  "USD",
+    "recorded_utc":  "2026-12-21T20:02:00.6888952Z",
+    "allocations":  [
+                        {
+                            "Node":  "Eco",
+                            "SharePct":  25.0000,
+                            "AllocatedUSD":  11504848.64
+                        },
+                        {
+                            "Node":  "Geo",
+                            "SharePct":  25.0000,
+                            "AllocatedUSD":  11504848.64
+                        },
+                        {
+                            "Node":  "Anchor",
+                            "SharePct":  25.0000,
+                            "AllocatedUSD":  11504848.64
+                        },
+                        {
+                            "Node":  "Chain",
+                            "SharePct":  25.0000,
+                            "AllocatedUSD":  11504848.66
+                        }
+                    ]
+}
