@@ -1,0 +1,56 @@
+{
+    "resolves_to":  "aiagency101.xyo",
+    "web3_domain_always_minted":  true,
+    "auto_mint_new_dns_domains":  true,
+    "wallets":  [
+                    {
+                        "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "type":  "Self-custody",
+                        "role":  "PRIMARY_VAULT_OWNER"
+                    },
+                    {
+                        "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                        "type":  "Self-custody",
+                        "role":  "SECONDARY_VAULT_BACKUP"
+                    },
+                    {
+                        "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                        "type":  "Custody Lite",
+                        "role":  "ACTIVE_XYO_WITNESS_SIGNER"
+                    }
+                ],
+    "domains":  [
+                    {
+                        "domain":  "robdoe.com",
+                        "kind":  "DNS",
+                        "auto_mint":  true,
+                        "resolves_to":  "aiagency101.xyo",
+                        "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "coord":  "0,0,0"
+                    },
+                    {
+                        "domain":  "robertdoe.pw",
+                        "kind":  "DNS",
+                        "auto_mint":  true,
+                        "resolves_to":  "aiagency101.xyo",
+                        "owner":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                        "coord":  "0,1,0"
+                    },
+                    {
+                        "domain":  "aiagency101.pw",
+                        "kind":  "DNS",
+                        "auto_mint":  true,
+                        "resolves_to":  "aiagency101.xyo",
+                        "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "coord":  "1,0,0"
+                    },
+                    {
+                        "domain":  "aiagency101.xyo",
+                        "kind":  "Web3",
+                        "auto_mint":  true,
+                        "resolves_to":  "aiagency101.xyo",
+                        "owner":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                        "coord":  "1,1,0"
+                    }
+                ]
+}

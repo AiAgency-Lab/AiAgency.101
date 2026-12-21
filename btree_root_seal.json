@@ -1,8 +1,10 @@
 {
-    "timestamp":  "2026-12-22T09:22:32.9725039+11:00",
-    "btree_order":  4,
-    "btree_depth":  4,
-    "leaf_count":  67,
+    "timestamp":  "2026-12-22T09:23:42.9117112+11:00",
+    "resolves_to":  "aiagency101.xyo",
+    "auto_mint_dns":  true,
+    "primary_vault":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "secondary_vault":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+    "custody_lite":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
     "btree_root_hash":  "53ee08b13dc2a80dfdd3063b5eaf411f257ffca86f21fb9ccea9eaae5ac9a473",
     "xyo_witness_hash":  "b0630eee800c1a7e661c1d8db8b56d34d4555c6f959cbd558b5d4746f5048f89"
 }
