@@ -1,0 +1,114 @@
+{
+    "timestamp":  "2026-12-22T09:39:06.3306509+11:00",
+    "net_portfolio_usd":  73768355953.5,
+    "gross_positive_usd":  73768367819.2,
+    "btc_concentration_pct":  99.9318,
+    "reconciliation_sha256":  "6ba5dd22204e33e9338425c6d49433b961217e83e088a177402288b199567204",
+    "assets":  [
+                   {
+                       "token":  "BTC",
+                       "snapshot_qty":  1588907,
+                       "ledger_qty":  1588907,
+                       "usd_value":  73718087051.29,
+                       "status":  "EXACT_MATCH"
+                   },
+                   {
+                       "token":  "HYPE",
+                       "snapshot_qty":  547084,
+                       "ledger_qty":  547084,
+                       "usd_value":  32015355.68,
+                       "status":  "EXACT_MATCH"
+                   },
+                   {
+                       "token":  "BTC.b",
+                       "snapshot_qty":  152,
+                       "ledger_qty":  152,
+                       "usd_value":  7059559.44,
+                       "status":  "EXACT_MATCH"
+                   },
+                   {
+                       "token":  "OKB",
+                       "snapshot_qty":  85602,
+                       "ledger_qty":  85602,
+                       "usd_value":  6871272.54,
+                       "status":  "EXACT_MATCH"
+                   },
+                   {
+                       "token":  "USDC",
+                       "snapshot_qty":  3474268,
+                       "ledger_qty":  3474268,
+                       "usd_value":  3473573.1464,
+                       "status":  "EXACT_MATCH"
+                   },
+                   {
+                       "token":  "LINK",
+                       "snapshot_qty":  88666,
+                       "ledger_qty":  88666,
+                       "usd_value":  621406.7944,
+                       "status":  "EXACT_MATCH"
+                   },
+                   {
+                       "token":  "BNB",
+                       "snapshot_qty":  500,
+                       "ledger_qty":  500,
+                       "usd_value":  219210,
+                       "status":  "EXACT_MATCH"
+                   },
+                   {
+                       "token":  "UNI",
+                       "snapshot_qty":  5522,
+                       "ledger_qty":  5522,
+                       "usd_value":  20387.224,
+                       "status":  "EXACT_MATCH"
+                   },
+                   {
+                       "token":  "TFUEL",
+                       "snapshot_qty":  548,
+                       "ledger_qty":  548,
+                       "usd_value":  3.0858,
+                       "status":  "EXACT_MATCH"
+                   },
+                   {
+                       "token":  "XL1",
+                       "snapshot_qty":  -70,
+                       "ledger_qty":  -70,
+                       "usd_value":  -0.007,
+                       "status":  "MISSING_PRIOR_BUY_IN_CSV"
+                   },
+                   {
+                       "token":  "XYO",
+                       "snapshot_qty":  -915,
+                       "ledger_qty":  -915,
+                       "usd_value":  -2.0103,
+                       "status":  "MISSING_PRIOR_BUY_IN_CSV"
+                   },
+                   {
+                       "token":  "CHECK",
+                       "snapshot_qty":  -756,
+                       "ledger_qty":  -756,
+                       "usd_value":  -3.2773,
+                       "status":  "MISSING_PRIOR_BUY_IN_CSV"
+                   },
+                   {
+                       "token":  "USDT",
+                       "snapshot_qty":  -35,
+                       "ledger_qty":  -35,
+                       "usd_value":  -34.972,
+                       "status":  "MISSING_PRIOR_BUY_IN_CSV"
+                   },
+                   {
+                       "token":  "THETA",
+                       "snapshot_qty":  -5534,
+                       "ledger_qty":  -5534,
+                       "usd_value":  -653.5654,
+                       "status":  "MISSING_PRIOR_BUY_IN_CSV"
+                   },
+                   {
+                       "token":  "SOL",
+                       "snapshot_qty":  -197,
+                       "ledger_qty":  -197,
+                       "usd_value":  -11171.87,
+                       "status":  "MISSING_PRIOR_BUY_IN_CSV"
+                   }
+               ]
+}
