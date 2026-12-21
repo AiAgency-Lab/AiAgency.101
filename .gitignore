@@ -1,11 +1,7 @@
-
-anvil_state.json
+node_modules/
 out/
 cache/
-atmospheric_truth_telemetry.log
-
-# RobdoeNet build & heavy telemetry hygiene
-node_modules/
-artifacts/
-monolithic_ledger_archive_*.zip
-.gitattributes.bak
+lib/
+.ipfs_local/
+*.db
+*.log
