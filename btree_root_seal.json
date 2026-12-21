@@ -1,9 +1,10 @@
 {
-    "timestamp":  "2026-12-22T10:37:02.0898653+11:00",
+    "timestamp":  "2026-12-22T10:47:14.3853176+11:00",
     "algorithm":  "SHA1296000ARCS",
-    "btree_root":  "0xfdc1f7b1bca8b406b197351416a64a800edb2804a5c04ed92de81ae5714a9212",
+    "git_tag":  "DAG-1296000ARC-ENTRY-7-8b387809f2cc",
+    "btree_root":  "0x8b387809f2cca7153faae673d72b60a6bb919a381cbe21a49d7b5820e3f31f0c",
     "atmospheric_arcs_hash":  "0x54a7f2ce3779c76f5eb251818b2e1ff93424e82c52de2dc8711aad76ae6c7d28",
     "xyo_witness_hash":  "0x904c30be5e4df1c862bd3d3e3532e2089b1a6e71c40fbd2f9192104d04da4330",
-    "royal_uk_meta_witness":  "0x6db3924ba00ae651d1247435f1d61cbfe5299c5b177c376c2ff2499360987147",
-    "com5_hardware_sig":  "0xd8fd83153013a28d2fa37a87519ad073a7e58b80fde4b1b9e4d2b5ca267050c9"
+    "royal_uk_meta_witness":  "0x17a25628b10774c9265423b808309e16dee7e9ad906ff558956f67341c4874cd",
+    "com5_hardware_sig":  "0xd712d6a5aa612237272499738fd86f39f6e4cd32caa17b6951365bd22e829bf7"
 }
