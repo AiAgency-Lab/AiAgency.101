@@ -1,15 +1,17 @@
 {
-    "timestamp":  "2026-12-22T10:30:41.8615011+11:00",
+    "timestamp":  "2026-12-22T10:33:44.9257374+11:00",
+    "com_port":  "COM5",
+    "com5_hardware_sig":  "0xfa735a5fe52066ce5c847bcf13d521bbd1548ba6a89c06992bf59c4877e20da3",
     "satellite_source":  "OPEN_METEO_SATELLITE_GRID",
     "tier1_google_atm_witness":  "0x1520873487946c510e8ed88b2e24bbbf37ab0c2ac7b3845500b28f78282c5e58",
     "tier2_aiagency101_xyo_witness":  "0xc4514e9555e0c3a5b323f52b2754a7d33f32ae180178201448f921ef1ba10650",
     "tier3_royal_uk_meta_witness":  {
                                         "domain":  "royal.uk",
                                         "http_status":  200,
-                                        "server_date":  "Mon, 21 Dec 2026 23:30:42 GMT",
-                                        "witness_hash":  "0x29a106076c4c4f6fb21542d1b67fc28bb6bf1d39fd10a5fe5edd5ccc5e4c7942"
+                                        "server_date":  "Mon, 21 Dec 2026 23:33:44 GMT",
+                                        "witness_hash":  "0x9f2cb5855d4ca6b1ba8251e14d0f3b3d60e4a466723d566f5550adf61a2abada"
                                     },
-    "order4_btree_root":  "0x58e58c3fe6c0d520c7aa0f85ea04760b9b920d28061af8ce1979f145694daf8a",
+    "order4_btree_root":  "0xf2a2ee0ae0b50b88cb40d08c465f692f374c2ad78747f8e7aa57800499fc7efc",
     "genesis_mint_wallets":  [
                                  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
                                  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",

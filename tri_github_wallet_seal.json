@@ -1,6 +1,6 @@
 {
-    "timestamp":  "2026-12-22T10:30:43.5607468+11:00",
-    "btree_root":  "0x58e58c3fe6c0d520c7aa0f85ea04760b9b920d28061af8ce1979f145694daf8a",
+    "timestamp":  "2026-12-22T10:33:46.4255982+11:00",
+    "btree_root":  "0xf2a2ee0ae0b50b88cb40d08c465f692f374c2ad78747f8e7aa57800499fc7efc",
     "resolver":  "aiagency101.xyo",
     "mirrors":  [
                     {
@@ -8,21 +8,21 @@
                         "wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
                         "role":  "Primary Self-Custody Vault",
                         "repo_url":  "https://github.com/LadbotOneLad/BioMerkleOracle.git",
-                        "binding_sha256":  "0x07527dbac274161dac6eee62dda39d6bf37a0b9816082ace7b449388abc4a819"
+                        "binding_sha256":  "0x2f9b86577070e4469777045a0b724da1f78aaf02ae8113a2238ef434550970bc"
                     },
                     {
                         "remote":  "gh_vault2",
                         "wallet":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
                         "role":  "Secondary Self-Custody Vault",
                         "repo_url":  "https://github.com/LadbotOneLad/RobclawD-Monolith.git",
-                        "binding_sha256":  "0xd176c4b2c18005b6be082a7f4178bc015afb6cae7aa8b717a283a48032629638"
+                        "binding_sha256":  "0x4ce44f90bc66e5357f1ad080b5ab502fc9063c232f56aa88f5f4fa6de3f31c32"
                     },
                     {
                         "remote":  "gh_vault3",
                         "wallet":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
                         "role":  "Custody Lite XYO Signer",
                         "repo_url":  "https://github.com/LadbotOneLad/RobDoe-Merkle-Core.git",
-                        "binding_sha256":  "0x670871101dd28c7b43d3e0517567e0935347288494c279ea6bb00658abc6593f"
+                        "binding_sha256":  "0xe4c07fd88185e289808ced54b57f41d02ffc595ac7c21bca6dfd598a7362c79c"
                     }
                 ]
 }
