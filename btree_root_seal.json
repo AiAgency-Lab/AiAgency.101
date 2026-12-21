@@ -1,0 +1,8 @@
+{
+    "timestamp":  "2026-12-22T09:16:48.6865814+11:00",
+    "btree_order":  4,
+    "btree_depth":  3,
+    "leaf_count":  63,
+    "btree_root_hash":  "02c18aa0f893fa3be384b76c8ddfe312c60c3ae014d0f6e0582d0083b29092e3",
+    "xyo_witness_hash":  "b0630eee800c1a7e661c1d8db8b56d34d4555c6f959cbd558b5d4746f5048f89"
+}
