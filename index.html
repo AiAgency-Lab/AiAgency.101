@@ -2,137 +2,42 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>SOVEREIGN MONOLITH HUD | Bayside-Sydney-NSW-AU</title>
+<title>RobdoeNet.com | BFT-14 Air-Bend & Zodiac Loom Witness</title>
 <style>
-  :root { --bg: #070b12; --card: #0e1624; --border: #1e2d4a; --cyan: #00f0ff; --green: #00ff88; --amber: #ffb800; --text: #e2e8f0; --muted: #8492a6; }
-  * { box-sizing: border-box; font-family: 'Consolas', 'Courier New', monospace; }
-  body { background: var(--bg); color: var(--text); margin: 0; padding: 24px; }
-  .header { border: 1px solid var(--cyan); background: linear-gradient(90deg, #0b192c, #070b12); padding: 18px 24px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
-  .header h1 { margin: 0; font-size: 18px; color: var(--cyan); letter-spacing: 1px; }
-  .badge { background: rgba(0, 255, 136, 0.15); border: 1px solid var(--green); color: var(--green); padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 16px; margin-bottom: 20px; }
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 16px; }
-  .card h2 { margin: 0 0 12px 0; font-size: 14px; color: var(--amber); border-bottom: 1px solid var(--border); padding-bottom: 8px; text-transform: uppercase; }
-  .row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px dashed #162238; font-size: 12px; gap: 12px; }
-  .row:last-child { border-bottom: none; }
-  .key { color: var(--muted); white-space: nowrap; }
-  .val { color: var(--cyan); word-break: break-all; text-align: right; }
-  .val.green { color: var(--green); font-weight: bold; }
-  .actions { display: flex; gap: 12px; margin-bottom: 20px; }
-  button { background: #10243e; color: var(--cyan); border: 1px solid var(--cyan); padding: 10px 16px; border-radius: 4px; cursor: pointer; font-weight: bold; font-size: 12px; }
-  button:hover { background: var(--cyan); color: #000; }
-  table { width: 100%; border-collapse: collapse; font-size: 12px; }
-  th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--border); }
-  th { color: var(--amber); }
+  body { background:#0a0c10; color:#e6edf3; font-family:Consolas,monospace; padding:2rem; }
+  .card { border:1px solid #30363d; border-radius:8px; padding:1.5rem; background:#161b22; max-width:900px; margin:auto; }
+  h1 { color:#58a6ff; margin-top:0; }
+  .badge { display:inline-block; padding:0.25rem 0.6rem; background:#238636; color:#fff; border-radius:4px; font-size:0.85rem; }
+  pre { background:#0d1117; padding:1rem; border-radius:6px; overflow-x:auto; color:#7ee787; border:1px solid #21262d; }
 </style>
 </head>
 <body>
-  <div class="header">
-    <div>
-      <h1>CONTINUUM SOVEREIGN MONOLITH HUD // CHAIN 31337</h1>
-      <div style="font-size:12px; color:#8492a6; margin-top:4px;">AUTHORITY: Robdoe | DOMAINS: aiagency101.xyo, RobdoeNet.com | ECOGEO: Bayside-Sydney-NSW-AU</div>
-    </div>
-    <div id="statusBadge" class="badge">SYNCING ANVIL 31337...</div>
-  </div>
-
-  <div class="actions">
-    <button onclick="triggerAction('compound')">⚡ TRIGGER COMPOUND CYCLE</button>
-    <button onclick="refreshAll()">🔄 REFRESH LIVE TELEMETRY</button>
-  </div>
-
-  <div class="grid">
-    <div class="card">
-      <h2>Deployed Quad-Contract Registry</h2>
-      <div id="contractsBox">Loading...</div>
-    </div>
-    <div class="card">
-      <h2>Self-Sustaining Compound Vault & Wallets</h2>
-      <div id="vaultBox">Loading...</div>
-    </div>
-    <div class="card">
-      <h2>SHA-1296000-Arc DAG & 14-Engine PBFT Quorum</h2>
-      <div id="dagBftBox">Loading...</div>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>Tamper-Evident Sovereign Ledger (SOVEREIGN_LEDGER.jsonl)</h2>
-    <table>
-      <thead><tr><th>Index</th><th>Timestamp (UTC)</th><th>Protocol / Scope</th><th>Entry Chain Hash</th><th>Link Status</th></tr></thead>
-      <tbody id="ledgerBody"></tbody>
-    </table>
-  </div>
-
-<script>
-async function rpc(method, params = []) {
-  const res = await fetch('/rpc', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', id: Date.now(), method, params }) });
-  return res.json();
+<div class="card">
+  <h1>RobdoeNet.com // BFT-14 Air-Bend Witness Portal</h1>
+  <p><span class="badge">ANCHOR: aiagency101.pty</span> &nbsp; <span class="badge">INVARIANT: 4x13=52 | 0.052x10=0.520</span></p>
+  <h3>Latest Cryptographic Seal Artifact (GENESIS_MINT_SEAL_20261222T140654Z.json)</h3>
+  <pre>{
+    "mintType":  "ROBDOENET_GENESIS_MINT_ATTESTATION",
+    "status":  "GENESIS_MINTED",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnesses":  [
+                      {
+                          "role":  "WITNESS_PRIMARY",
+                          "domain":  "robdoe.com"
+                      },
+                      {
+                          "role":  "WITNESS_SECONDARY",
+                          "domain":  "robdertdoe.pw"
+                      }
+                  ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T14:06:54.2171352Z",
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520",
+    "priorLedgerHash":  "A24E256E4907A8A0EE0AF57A294CFBD961A36440B6329A7504CB9B84F574CBB4",
+    "genesisMintRoot":  "70f97a77724a8a78d897f95411974856362544207bc89f7fa1cf4c24458a1022"
 }
-function hexToEth(hexWei) {
-  if (!hexWei) return '0.0000';
-  const wei = BigInt(hexWei);
-  const eth = Number(wei / 100000000000000n) / 10000;
-  return eth.toLocaleString('en-US', { minimumFractionDigits: 4, maximumFractionDigits: 4 }) + ' ETH';
-}
-async function triggerAction(type) {
-  document.getElementById('statusBadge').innerText = 'EXECUTING COMPOUND...';
-  await fetch('/action/' + type, { method: 'POST' });
-  await refreshAll();
-}
-async function refreshAll() {
-  try {
-    const state = await (await fetch('/api/state')).json();
-    const c = state.contracts || {};
-    document.getElementById('contractsBox').innerHTML = `
-      <div class="row"><span class="key">SovereignDomainERC721</span><span class="val">${c.SovereignDomainERC721 || 'N/A'}</span></div>
-      <div class="row"><span class="key">SovereignCompoundVault</span><span class="val">${c.SovereignCompoundVault || 'N/A'}</span></div>
-      <div class="row"><span class="key">RobdoeNetGeoEco1of1</span><span class="val">${c.RobdoeNetGeoEco1of1 || 'N/A'}</span></div>
-      <div class="row"><span class="key">SovereignStringTheory1of1</span><span class="val">${c.SovereignStringTheory1of1 || 'N/A'}</span></div>
-    `;
-
-    const wallets = [
-      '0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018',
-      '0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD',
-      '0x1AE2AF702063d304F8EBAC2153c91D79c62E381c'
-    ];
-    let vaultHtml = '';
-    if (c.SovereignCompoundVault) {
-      const cyc = await rpc('eth_call', [{ to: c.SovereignCompoundVault, data: '0x045d8663' }, 'latest']);
-      const pool = await rpc('eth_call', [{ to: c.SovereignCompoundVault, data: '0x2d4103d6' }, 'latest']);
-      vaultHtml += `<div class="row"><span class="key">Compound Cycles Executed</span><span class="val green">${cyc.result ? parseInt(cyc.result, 16) : 0}</span></div>`;
-      vaultHtml += `<div class="row"><span class="key">Vault Principal Pool</span><span class="val green">${hexToEth(pool.result)}</span></div>`;
-    }
-    for (const w of wallets) {
-      const bal = await rpc('eth_getBalance', [w, 'latest']);
-      vaultHtml += `<div class="row"><span class="key">${w.slice(0,10)}...${w.slice(-6)}</span><span class="val green">${hexToEth(bal.result)}</span></div>`;
-    }
-    document.getElementById('vaultBox').innerHTML = vaultHtml;
-
-    const dag = state.dag || {};
-    const bft = state.bft || {};
-    document.getElementById('dagBftBox').innerHTML = `
-      <div class="row"><span class="key">Arc Resolution</span><span class="val">${dag.total_arcseconds || 1296000} Arcsec (Order B=${dag.btree_branch_factor || 16})</span></div>
-      <div class="row"><span class="key">B-Tree Merkle DAG Root</span><span class="val">${dag.btree_merkle_dag_root || 'N/A'}</span></div>
-      <div class="row"><span class="key">14-Engine PBFT Quorum</span><span class="val green">${bft.commit_votes || 14} / ${bft.total_engines || 14} COMMITTED (K=${bft.achieved_k_value || '0.998+'})</span></div>
-      <div class="row"><span class="key">BFT Quorum Root</span><span class="val">${bft.bft_quorum_root || 'N/A'}</span></div>
-    `;
-
-    let rows = '';
-    let prev = '0000000000000000000000000000000000000000000000000000000000000000';
-    for (const e of (state.ledger || [])) {
-      const ok = e.prev_entry_hash === prev;
-      prev = e.entry_hash;
-      const scope = e.consensus_protocol || e.arc_protocol || (e.domains ? e.domains.join(', ') : 'ATTESTATION');
-      rows += `<tr><td>#${e.index}</td><td>${e.timestamp_utc}</td><td>${scope}</td><td style="color:#00f0ff">${e.entry_hash.slice(0,24)}...</td><td style="color:${ok ? '#00ff88' : '#ff4444'}">${ok ? 'VERIFIED OK' : 'MISMATCH'}</td></tr>`;
-    }
-    document.getElementById('ledgerBody').innerHTML = rows;
-    document.getElementById('statusBadge').innerText = 'CHAIN 31337 ONLINE // LOCKED';
-  } catch (err) {
-    document.getElementById('statusBadge').innerText = 'ANVIL OFFLINE';
-  }
-}
-refreshAll();
-setInterval(refreshAll, 15000);
-</script>
+</pre>
+</div>
 </body>
 </html>

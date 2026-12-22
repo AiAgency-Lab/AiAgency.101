@@ -1,0 +1,10 @@
+﻿{
+    "schema":  "E14-ORACLE-SELF-SEAL-V1",
+    "repository":  "bitcoin-erc721",
+    "path":  "C:\\bitcoin-erc721",
+    "timestampUtc":  "2026-12-22T04:44:49Z",
+    "gitHead":  "7c94d643c1b8e07ba530831dcb6af1feb980e374",
+    "fileCount":  1174,
+    "merkleDepth":  11,
+    "rootHash":  "29d262f15c0efbe4efd038acdc1fdc8e530b8f40f440b5b2f5516dec114542d5"
+}
