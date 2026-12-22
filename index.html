@@ -2,39 +2,88 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>RobdoeNet.com | Master Unified Witness Portal</title>
+<title>RobdoeNet.com // GOD'S EYE VIEW &amp; JARVIS 2026 HUD</title>
 <style>
-  body { background:#090d16; color:#e6edf3; font-family:Consolas,monospace; padding:2rem; }
-  .box { border:1px solid #30363d; border-radius:8px; padding:1.5rem; background:#111827; max-width:960px; margin:auto; }
-  h1 { color:#38bdf8; margin-top:0; }
-  .pill { display:inline-block; padding:0.25rem 0.65rem; background:#059669; color:#fff; border-radius:4px; font-size:0.85rem; margin-right:0.5rem; }
-  pre { background:#030712; padding:1rem; border-radius:6px; overflow-x:auto; color:#4ade80; border:1px solid #1f2937; }
+  :root { --bg:#04070d; --panel:rgba(9,15,28,0.92); --border:#1e293b; --cyan:#38bdf8; --green:#4ade80; --amber:#fbbf24; --text:#e2e8f0; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; padding:0; width:100%; height:100%; background:var(--bg); color:var(--text); font-family:Consolas,'Courier New',monospace; overflow:hidden; }
+  .layout { display:flex; width:100vw; height:100vh; }
+  .globe-pane { flex:1; position:relative; height:100%; background:#000; }
+  iframe { width:100%; height:100%; border:none; display:block; }
+  .top-bar { position:absolute; top:10px; left:10px; right:10px; z-index:20; background:var(--panel); border:1px solid var(--cyan); border-radius:6px; padding:0.5rem 0.9rem; display:flex; justify-content:space-between; align-items:center; pointer-events:auto; backdrop-filter:blur(6px); }
+  .top-bar h1 { margin:0; font-size:0.95rem; color:var(--cyan); letter-spacing:1px; }
+  .badges span { display:inline-block; background:#0f291e; color:var(--green); border:1px solid var(--green); padding:0.15rem 0.45rem; border-radius:4px; font-size:0.72rem; margin-left:0.35rem; }
+  .sidebar { width:410px; height:100%; background:var(--panel); border-left:1px solid var(--border); overflow-y:auto; padding:0.9rem; z-index:25; }
+  .card { background:rgba(15,23,42,0.85); border:1px solid var(--border); border-radius:6px; padding:0.75rem; margin-bottom:0.8rem; }
+  .card h2 { margin:0 0 0.45rem 0; font-size:0.82rem; color:var(--amber); border-bottom:1px solid var(--border); padding-bottom:0.3rem; }
+  .kv { font-size:0.75rem; line-height:1.5; word-break:break-all; }
+  .kv b { color:var(--cyan); }
+  .hi { color:var(--green); font-weight:bold; }
+  table { width:100%; border-collapse:collapse; font-size:0.72rem; }
+  th, td { border:1px solid var(--border); padding:0.28rem; text-align:center; }
+  th { background:#090d16; color:var(--cyan); }
+  a.btn { color:var(--cyan); text-decoration:none; border:1px solid var(--cyan); padding:0.15rem 0.45rem; border-radius:4px; font-size:0.72rem; }
 </style>
 </head>
 <body>
-<div class="box">
-  <h1>RobdoeNet.com // Master Unified Cryptographic & Physics Portal</h1>
-  <p>
-    <span class="pill">ANCHOR: aiagency101.pty</span>
-    <span class="pill">WITNESSES: robdoe.com + robdertdoe.pw</span>
-    <span class="pill">4x13=52 | 0.052x10=0.520</span>
-  </p>
-  <h3>Master Unified Seal (MASTER_UNIFIED_SEAL_20261222T141840Z.json)</h3>
-  <pre>{
-    "sealType":  "ROBDOENET_MASTER_UNIFIED_ATTESTATION",
-    "primaryHost":  "RobdoeNet.com",
-    "domainAnchor":  "aiagency101.pty",
-    "witnesses":  [
-                      "robdoe.com",
-                      "robdertdoe.pw"
-                  ],
-    "engineeredBy":  "robdoe",
-    "timestampUTC":  "2026-12-22T14:18:40.9751537Z",
-    "mathInvariants":  "4x13=52 | 0.052x10=0.520 | 5.20GHz Qubit | 1200kg PureAero",
-    "artifactsFolded":  43,
-    "masterUnifiedRoot":  "c871cfe45e06afa2af9743e882115c7b58df0a668a159beb2e7fda9c90716001"
-}
-</pre>
+<div class="layout">
+  <div class="globe-pane">
+    <div class="top-bar">
+      <h1>RobdoeNet.com // GOD'S EYE VIEW LIVE SPATIAL &amp; CRYPTOGRAPHIC HUD</h1>
+      <div class="badges">
+        <span>1-OF-1 .COM</span>
+        <span>SSH SIGNED</span>
+        <span>4x13=52 | 0.052x10=0.520</span>
+        <a class="btn" href="http://localhost:4173" target="_blank">OPEN GLOBE TAB</a>
+      </div>
+    </div>
+    <iframe src="http://localhost:4173" title="God's Eye View 3D Globe" allow="geolocation; microphone; fullscreen"></iframe>
+  </div>
+
+  <div class="sidebar">
+    <div class="card">
+      <h2>1-OF-1 BLOCKCHAIN .COM DOMAIN</h2>
+      <div class="kv">
+        <b>ASSET:</b> RobdoeNet.com (1 of 1)<br>
+        <b>ANCHOR:</b> aiagency101.pty | <b>BY:</b> robdoe<br>
+        <b>WITNESSES:</b> robdoe.com + robdertdoe.pw<br>
+        <b>GENESIS HASH:</b> <span class="hi">ec098336127be35094ff44fc31350ff8f9d1ba963091cc3997175a1ee1a4776c</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>MARKOV CHAIN MATRIX (247 STEPS)</h2>
+      <table>
+        <thead><tr><th>STATE</th><th>FIRE</th><th>EARTH</th><th>WIND</th><th>WATER</th><th>&pi;</th></tr></thead>
+        <tbody><tr><td><b>FIRE</b></td><td>0.924883</td><td>0.065728</td><td>0.004695</td><td>0.004695</td><td class='hi'>0.805406</td></tr>
+<tr><td><b>EARTH</b></td><td>0.058824</td><td>0.058824</td><td>0.823529</td><td>0.058824</td><td class='hi'>0.064623</td></tr>
+<tr><td><b>WIND</b></td><td>0.058824</td><td>0.058824</td><td>0.058824</td><td>0.823529</td><td class='hi'>0.064885</td></tr>
+<tr><td><b>WATER</b></td><td>0.8125</td><td>0.0625</td><td>0.0625</td><td>0.0625</td><td class='hi'>0.065085</td></tr>
+</tbody>
+      </table>
+      <div class="kv" style="margin-top:0.4rem;"><b>ROOT:</b> <span class="hi">8483f8f6e51b2dcb8c65a74f54a321d0cbc85fe8a62b61979bc2f8970d5a8b9d</span></div>
+    </div>
+
+    <div class="card">
+      <h2>5.20 GHZ QUBIT KINETIC SEAL</h2>
+      <div class="kv">
+        <b>TRANSMON (4E_C):</b> 5.8309E-025 J<br>
+        <b>ZERO-POINT KIN:</b> 8.6139E-025 J<br>
+        <b>SPEED LIMIT:</b> 0.0962 ns | <b>15mK:</b> 1.4355E-025 J<br>
+        <b>QUBIT ROOT:</b> <span class="hi">db0fe7bcfbda0af341e918a78661444be0ddf583bab59f4731cdc9da3784b221</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>AIR-BEND &amp; PORTFOLIO WITNESS</h2>
+      <div class="kv">
+        <b>STATION:</b> Sydney Airport (NE @ 13 km/h | 1010.9 hPa)<br>
+        <b>HOLDINGS:</b> Hyperliquid (HYPE) (4450577.00)<br>
+        <b>SNAPSHOT USD:</b> <span class="hi">$260441656.85</span><br>
+        <b>UPDATED UTC:</b> 2026-12-22T14:19:17.1243560Z
+      </div>
+    </div>
+  </div>
 </div>
 </body>
 </html>
