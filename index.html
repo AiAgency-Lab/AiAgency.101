@@ -2,73 +2,39 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RobdoeNet.com // Public ERC-721 &amp; XYO Witness Ledger</title>
+<title>RobdoeNet.com | Master Unified Witness Portal</title>
 <style>
-  :root { --bg:#050811; --panel:#0b1221; --border:#1e293b; --cyan:#38bdf8; --green:#4ade80; --amber:#fbbf24; --text:#e2e8f0; }
-  body { background:var(--bg); color:var(--text); font-family:Consolas,'Courier New',monospace; margin:0; padding:1.5rem; }
-  .wrap { max-width:980px; margin:auto; }
-  .hero { border:1px solid var(--cyan); background:linear-gradient(135deg,#091528,#050811); border-radius:10px; padding:1.4rem; margin-bottom:1.2rem; }
-  .hero h1 { margin:0 0 0.4rem 0; color:var(--cyan); font-size:1.3rem; }
-  .pills span { display:inline-block; background:#0f291e; color:var(--green); border:1px solid var(--green); border-radius:4px; padding:0.2rem 0.55rem; font-size:0.78rem; margin:0.2rem 0.3rem 0 0; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(420px,1fr)); gap:1rem; }
-  .card { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:1.1rem; }
-  .card h2 { margin:0 0 0.6rem 0; font-size:0.95rem; color:var(--amber); border-bottom:1px solid var(--border); padding-bottom:0.4rem; }
-  .kv { font-size:0.82rem; line-height:1.55; word-break:break-all; }
-  .kv b { color:var(--cyan); }
-  .ok { color:var(--green); font-weight:bold; }
-  .links a { display:inline-block; color:var(--cyan); border:1px solid var(--cyan); padding:0.35rem 0.7rem; border-radius:5px; text-decoration:none; font-size:0.8rem; margin:0.3rem 0.4rem 0 0; }
-  .links a:hover { background:var(--cyan); color:#050811; font-weight:bold; }
-  pre { background:#04070e; border:1px solid #1e293b; padding:0.8rem; border-radius:6px; overflow-x:auto; font-size:0.75rem; color:#94a3b8; }
+  body { background:#090d16; color:#e6edf3; font-family:Consolas,monospace; padding:2rem; }
+  .box { border:1px solid #30363d; border-radius:8px; padding:1.5rem; background:#111827; max-width:960px; margin:auto; }
+  h1 { color:#38bdf8; margin-top:0; }
+  .pill { display:inline-block; padding:0.25rem 0.65rem; background:#059669; color:#fff; border-radius:4px; font-size:0.85rem; margin-right:0.5rem; }
+  pre { background:#030712; padding:1rem; border-radius:6px; overflow-x:auto; color:#4ade80; border:1px solid #1f2937; }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="hero">
-    <h1>RobdoeNet.com // PUBLIC 1-OF-1 ERC-721 &amp; XYO BOUND WITNESS PORTAL</h1>
-    <div style="color:#94a3b8;font-size:0.85rem;">Engineered by robdoe &bull; Free Public Cryptographic Verification Endpoint</div>
-    <div class="pills">
-      <span>1-OF-1 .COM DOMAIN</span>
-      <span>XYO BOUND WITNESS</span>
-      <span>TMR 2-OF-3 VERIFIED</span>
-      <span>SSH ED25519 SIGNED</span>
-      <span>4x13=52 | 0.052x10=0.520</span>
-    </div>
-    <div class="links" style="margin-top:0.8rem;">
-      <a href="./erc721.json" target="_blank">VIEW ERC-721 METADATA JSON</a>
-      <a href="./allowed_signers" target="_blank">PUBLIC SSH VERIFICATION KEY</a>
-      <a href="./Matrix-Ledger/" target="_blank">BROWSE LEDGER DIRECTORY</a>
-    </div>
-  </div>
-
-  <div class="grid">
-    <div class="card">
-      <h2>1-OF-1 BLOCKCHAIN .COM ATTESTATION</h2>
-      <div class="kv">
-        <b>PRIMARY DOMAIN:</b> RobdoeNet.com<br>
-        <b>LINKED DOMAIN:</b> ERC721.com (Token ID #1)<br>
-        <b>DOMAIN ANCHOR:</b> aiagency101.pty<br>
-        <b>DUAL WITNESSES:</b> robdoe.com + robdertdoe.pw<br>
-        <b>GENESIS ROOT:</b> <span class="ok">ec098336127be35094ff44fc31350ff8f9d1ba963091cc3997175a1ee1a4776c</span>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>LIVE XYO SATELLITE &amp; TMR ROOTS</h2>
-      <div class="kv">
-        <b>XYO BOUND WITNESS:</b> <span class="ok">PENDING</span><br>
-        <b>TMR 2-OF-3 BLACKBOX:</b> <span class="ok">216db8c8ec6dc7660e078646a9dc18dbeff14d24218054d584c6af0e289f58f8</span><br>
-        <b>MARKOV CHAIN ROOT:</b> <span class="ok">8483f8f6e51b2dcb8c65a74f54a321d0cbc85fe8a62b61979bc2f8970d5a8b9d</span><br>
-        <b>PUBLISHED UTC:</b> 2026-12-22T15:34:22.2388240Z
-      </div>
-    </div>
-  </div>
-
-  <div class="card" style="margin-top:1rem;">
-    <h2>INDEPENDENT COMMAND-LINE VERIFICATION (ANY USER)</h2>
-    <pre># Verify any .sig artifact in Matrix-Ledger using the published public key:
-ssh-keygen -Y verify -f allowed_signers -I robdoe -n robdoenet-xyo-satellite-bound-witness -s &lt;file.json.sig&gt; &lt; &lt;file.json&gt;</pre>
-  </div>
+<div class="box">
+  <h1>RobdoeNet.com // Master Unified Cryptographic & Physics Portal</h1>
+  <p>
+    <span class="pill">ANCHOR: aiagency101.pty</span>
+    <span class="pill">WITNESSES: robdoe.com + robdertdoe.pw</span>
+    <span class="pill">4x13=52 | 0.052x10=0.520</span>
+  </p>
+  <h3>Master Unified Seal (MASTER_UNIFIED_SEAL_20261222T154241Z.json)</h3>
+  <pre>{
+    "sealType":  "ROBDOENET_MASTER_UNIFIED_ATTESTATION",
+    "primaryHost":  "RobdoeNet.com",
+    "domainAnchor":  "aiagency101.pty",
+    "witnesses":  [
+                      "robdoe.com",
+                      "robdertdoe.pw"
+                  ],
+    "engineeredBy":  "robdoe",
+    "timestampUTC":  "2026-12-22T15:42:41.1885676Z",
+    "mathInvariants":  "4x13=52 | 0.052x10=0.520 | 5.20GHz Qubit | 1200kg PureAero",
+    "artifactsFolded":  68,
+    "masterUnifiedRoot":  "190c3f695bc0b5416cf76b21fb87a1bcc75e6a08757c541b1ffecd56fa0dfe1b"
+}
+</pre>
 </div>
 </body>
 </html>
