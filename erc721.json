@@ -1,0 +1,59 @@
+﻿{
+    "name":  "RobdoeNet.com // 1-of-1 Genesis Domain Asset",
+    "description":  "Permanent 1-of-1 Blockchain .COM Domain Attestation (RobdoeNet.com / ERC721.com) anchored to aiagency101.pty and witnessed by robdoe.com \u0026 robdertdoe.pw.",
+    "external_url":  "https://RobdoeNet.com",
+    "attributes":  [
+                       {
+                           "value":  "1 of 1",
+                           "trait_type":  "Edition"
+                       },
+                       {
+                           "value":  "RobdoeNet.com",
+                           "trait_type":  "Primary Domain"
+                       },
+                       {
+                           "value":  "ERC721.com",
+                           "trait_type":  "Linked Domain"
+                       },
+                       {
+                           "value":  "aiagency101.pty",
+                           "trait_type":  "Domain Anchor"
+                       },
+                       {
+                           "value":  "robdoe.com",
+                           "trait_type":  "Witness 1"
+                       },
+                       {
+                           "value":  "robdertdoe.pw",
+                           "trait_type":  "Witness 2"
+                       },
+                       {
+                           "value":  "robdoe",
+                           "trait_type":  "Engineered By"
+                       },
+                       {
+                           "value":  "4x13=52 | 0.052x10=0.520",
+                           "trait_type":  "Math Invariants"
+                       },
+                       {
+                           "value":  "ec098336127be35094ff44fc31350ff8f9d1ba963091cc3997175a1ee1a4776c",
+                           "trait_type":  "Genesis Mint SHA256"
+                       },
+                       {
+                           "value":  "PENDING",
+                           "trait_type":  "XYO Satellite Root"
+                       },
+                       {
+                           "value":  "216db8c8ec6dc7660e078646a9dc18dbeff14d24218054d584c6af0e289f58f8",
+                           "trait_type":  "TMR BlackBox Root"
+                       },
+                       {
+                           "value":  "8483f8f6e51b2dcb8c65a74f54a321d0cbc85fe8a62b61979bc2f8970d5a8b9d",
+                           "trait_type":  "Markov Chain Root"
+                       },
+                       {
+                           "value":  "2026-12-22T15:28:36.7061638Z",
+                           "trait_type":  "Published UTC"
+                       }
+                   ]
+}
