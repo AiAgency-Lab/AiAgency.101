@@ -57,5 +57,16 @@
                            "name":  "RobdoeNet Sovereign Suite v1.0.0 - 20 USD Lifetime Subscription",
                            "bundlePath":  "./releases/RobdoeNet_Sovereign_Suite_v1.0.0.zip",
                            "billing":  "One-Time Lifetime Access"
-                       }
+                       },
+    "ecoGeoMarkovChain":  {
+                              "root256":  "2175d24f7ed430bb49778793d5d8ecc278a597215a6ad1fba518e478c293fae5",
+                              "terminalState":  "WATER",
+                              "steps":  247,
+                              "stationary":  {
+                                                 "FIRE":  0.237872,
+                                                 "EARTH":  0.231466,
+                                                 "WIND":  0.23841,
+                                                 "WATER":  0.292252
+                                             }
+                          }
 }
