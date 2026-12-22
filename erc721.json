@@ -70,6 +70,14 @@
                        {
                            "value":  "000055ed2a334dd2ab103cc12cd181d752d9c4e495eeedd1d96cc36992d516d1",
                            "trait_type":  "BlockDAG PoW Hash"
+                       },
+                       {
+                           "value":  "6b87028b74d9476cb13e031f25c4eead58f8e19b9a1eb0c04773aef1ad5ad1eb",
+                           "trait_type":  "SHA512+256 Merkle Root"
+                       },
+                       {
+                           "value":  "000063becc9cc43deebeb130bc0ae9a1d9eca2e9c4c0930b134122acb3663f4c",
+                           "trait_type":  "BlockDAG PoW SHA256"
                        }
                    ]
 }
