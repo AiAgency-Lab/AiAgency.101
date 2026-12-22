@@ -76,7 +76,7 @@
                            "trait_type":  "SHA512+256 Merkle Root"
                        },
                        {
-                           "value":  "000063becc9cc43deebeb130bc0ae9a1d9eca2e9c4c0930b134122acb3663f4c",
+                           "value":  "00002c2a788b4fffca31aa8de80f3250ae5d8da4062b3af27660d118e3bd3f03",
                            "trait_type":  "BlockDAG PoW SHA256"
                        }
                    ]
