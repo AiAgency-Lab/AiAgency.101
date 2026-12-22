@@ -59,13 +59,13 @@
                            "billing":  "One-Time Lifetime Access"
                        },
     "ecoGeoMarkovChain":  {
-                              "root256":  "2175d24f7ed430bb49778793d5d8ecc278a597215a6ad1fba518e478c293fae5",
+                              "root256":  "ac0b9321aef3c9db415019e1c994d20f9227fb45a3d15a8395b9dcd6c2d449a0",
                               "terminalState":  "WATER",
                               "steps":  247,
                               "stationary":  {
-                                                 "FIRE":  0.237872,
+                                                 "FIRE":  0.237882,
                                                  "EARTH":  0.231466,
-                                                 "WIND":  0.23841,
+                                                 "WIND":  0.2384,
                                                  "WATER":  0.292252
                                              }
                           }
