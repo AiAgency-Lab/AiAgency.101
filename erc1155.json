@@ -1,0 +1,11 @@
+﻿{
+    "standard":  "ERC-1155",
+    "host":  "RobdoeNet.com",
+    "ecosystem":  "ecogeo",
+    "uri":  "https://RobdoeNet.com/erc1155/{id}.json",
+    "seasons":  4,
+    "weeksPerSeason":  13,
+    "totalUnits":  52,
+    "seed":  "0.052x10=0.520",
+    "rootSha256":  "842cc462ee2f09f6f837220302aefd4594bbbdee915691a6be43a98aa3a3cd9a"
+}

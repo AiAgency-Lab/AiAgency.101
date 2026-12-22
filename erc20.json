@@ -1,0 +1,10 @@
+﻿{
+    "standard":  "ERC-20",
+    "host":  "RobdoeNet.com",
+    "ecosystem":  "ecogeo",
+    "name":  "RobdoeNet EcoGeo Token",
+    "symbol":  "RDN",
+    "decimals":  18,
+    "totalSupply":  "52000000",
+    "rootSha256":  "842cc462ee2f09f6f837220302aefd4594bbbdee915691a6be43a98aa3a3cd9a"
+}
