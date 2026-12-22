@@ -2,39 +2,82 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>RobdoeNet.com | Master Unified Witness Portal</title>
+<title>RobdoeNet.com // JARVIS 2026 TACTICAL WITNESS HUD</title>
 <style>
-  body { background:#090d16; color:#e6edf3; font-family:Consolas,monospace; padding:2rem; }
-  .box { border:1px solid #30363d; border-radius:8px; padding:1.5rem; background:#111827; max-width:960px; margin:auto; }
-  h1 { color:#38bdf8; margin-top:0; }
-  .pill { display:inline-block; padding:0.25rem 0.65rem; background:#059669; color:#fff; border-radius:4px; font-size:0.85rem; margin-right:0.5rem; }
-  pre { background:#030712; padding:1rem; border-radius:6px; overflow-x:auto; color:#4ade80; border:1px solid #1f2937; }
+  :root { --bg:#05080f; --panel:#0b1220; --border:#1e293b; --cyan:#38bdf8; --green:#4ade80; --amber:#fbbf24; --text:#e2e8f0; }
+  body { background:var(--bg); color:var(--text); font-family:Consolas,'Courier New',monospace; margin:0; padding:1.5rem; }
+  .header { border:1px solid var(--cyan); background:linear-gradient(90deg,#091526,#05080f); padding:1.2rem 1.5rem; border-radius:8px; margin-bottom:1.5rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+  .header h1 { margin:0; color:var(--cyan); font-size:1.35rem; letter-spacing:1px; }
+  .badges span { display:inline-block; background:#0f291e; color:var(--green); border:1px solid var(--green); padding:0.2rem 0.6rem; border-radius:4px; font-size:0.8rem; margin-left:0.4rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(420px,1fr)); gap:1.2rem; }
+  .card { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:1.2rem; }
+  .card h2 { margin-top:0; font-size:1rem; color:var(--amber); border-bottom:1px solid var(--border); padding-bottom:0.5rem; }
+  table { width:100%; border-collapse:collapse; font-size:0.85rem; margin-top:0.5rem; }
+  th, td { border:1px solid var(--border); padding:0.45rem; text-align:center; }
+  th { background:#0f172a; color:var(--cyan); }
+  .hi { color:var(--green); font-weight:bold; }
+  .kv { font-size:0.85rem; line-height:1.6; word-break:break-all; }
+  .kv b { color:var(--cyan); }
 </style>
 </head>
 <body>
-<div class="box">
-  <h1>RobdoeNet.com // Master Unified Cryptographic & Physics Portal</h1>
-  <p>
-    <span class="pill">ANCHOR: aiagency101.pty</span>
-    <span class="pill">WITNESSES: robdoe.com + robdertdoe.pw</span>
-    <span class="pill">4x13=52 | 0.052x10=0.520</span>
-  </p>
-  <h3>Master Unified Seal (MASTER_UNIFIED_SEAL_20261222T141301Z.json)</h3>
-  <pre>{
-    "sealType":  "ROBDOENET_MASTER_UNIFIED_ATTESTATION",
-    "primaryHost":  "RobdoeNet.com",
-    "domainAnchor":  "aiagency101.pty",
-    "witnesses":  [
-                      "robdoe.com",
-                      "robdertdoe.pw"
-                  ],
-    "engineeredBy":  "robdoe",
-    "timestampUTC":  "2026-12-22T14:13:01.0213914Z",
-    "mathInvariants":  "4x13=52 | 0.052x10=0.520 | 5.20GHz Qubit | 1200kg PureAero",
-    "artifactsFolded":  35,
-    "masterUnifiedRoot":  "b223c60b9406329a1336efca66ab8be47b5bae8453e1979d306d86e4807390dc"
-}
-</pre>
-</div>
+  <div class="header">
+    <div>
+      <h1>RobdoeNet.com // JARVIS 2026 CRYPTOGRAPHIC &amp; PHYSICS HUD</h1>
+      <div style="font-size:0.8rem;color:#94a3b8;margin-top:0.3rem;">ENGINEERED BY: robdoe | ANCHOR: aiagency101.pty | WITNESSES: robdoe.com + robdertdoe.pw</div>
+    </div>
+    <div class="badges">
+      <span>1-OF-1 .COM VERIFIED</span>
+      <span>SSH SIGNED</span>
+      <span>4x13=52 | 0.052x10=0.520</span>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>1-OF-1 BLOCKCHAIN .COM DOMAIN ASSET</h2>
+      <div class="kv">
+        <b>DOMAIN:</b> RobdoeNet.com (1 of 1)<br>
+        <b>STANDARD:</b> ERC-721 / Hybrid DNS + Web3 Domain Asset<br>
+        <b>GENESIS HASH:</b> <span class="hi">ec098336127be35094ff44fc31350ff8f9d1ba963091cc3997175a1ee1a4776c</span><br>
+        <b>MINTED UTC:</b> 2026-12-22T14:14:04.7960718Z
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>SIGNED MARKOV CHAIN MATRIX (247 TRANSITIONS)</h2>
+      <table>
+        <thead><tr><th>STATE</th><th>FIRE</th><th>EARTH</th><th>WIND</th><th>WATER</th><th>STATIONARY &pi;</th></tr></thead>
+        <tbody><tr><td><strong>FIRE</strong></td><td>0.924883</td><td>0.065728</td><td>0.004695</td><td>0.004695</td><td class='hi'>0.805406</td></tr>
+<tr><td><strong>EARTH</strong></td><td>0.058824</td><td>0.058824</td><td>0.823529</td><td>0.058824</td><td class='hi'>0.064623</td></tr>
+<tr><td><strong>WIND</strong></td><td>0.058824</td><td>0.058824</td><td>0.058824</td><td>0.823529</td><td class='hi'>0.064885</td></tr>
+<tr><td><strong>WATER</strong></td><td>0.8125</td><td>0.0625</td><td>0.0625</td><td>0.0625</td><td class='hi'>0.065085</td></tr>
+</tbody>
+      </table>
+      <div class="kv" style="margin-top:0.6rem;"><b>MARKOV ROOT:</b> <span class="hi">8483f8f6e51b2dcb8c65a74f54a321d0cbc85fe8a62b61979bc2f8970d5a8b9d</span></div>
+    </div>
+
+    <div class="card">
+      <h2>5.20 GHZ QUBIT KINETIC &amp; BLOCH PHYSICS</h2>
+      <div class="kv">
+        <b>TRANSMON KINETIC (4E_C):</b> 5.8309E-025 J<br>
+        <b>ZERO-POINT KINETIC:</b> 8.6139E-025 J<br>
+        <b>QUANTUM SPEED LIMIT:</b> 0.0962 ns<br>
+        <b>LANDAUER RESET (15 mK):</b> 1.4355E-025 J<br>
+        <b>QUANTUM ROOT:</b> <span class="hi">db0fe7bcfbda0af341e918a78661444be0ddf583bab59f4731cdc9da3784b221</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>LIVE AIR-BEND TELEMETRY &amp; PORTFOLIO WITNESS</h2>
+      <div class="kv">
+        <b>STATION:</b> Sydney Airport (BoM_JSON)<br>
+        <b>WIND / QNH / TEMP:</b> NE @ 13 km/h | 1011.3 hPa | 23.1 &deg;C<br>
+        <b>PORTFOLIO ASSET:</b> Hyperliquid (HYPE) (4450577.00 tokens)<br>
+        <b>SNAPSHOT VALUE:</b> <span class="hi">$260441656.85 USD</span><br>
+        <b>HUD RENDERED UTC:</b> 2026-12-22T14:17:24.3466059Z
+      </div>
+    </div>
+  </div>
 </body>
 </html>
