@@ -1,484 +1,114 @@
 #Requires -Version 5.1
-param(
-  [string]$EngineeredBy  = "robdoe",
-  [string]$PrimaryHost   = "RobdoeNet.com",
-  [string]$WebAnchor     = "AiAgency101.pw",
-  [string]$XyoResolution = "aiagency101.xyo",
-  [bool]$AutoMintDns     = $true,
-  [string]$SelfDir       = "C:\RobdoeNet.com",
-  [string]$PrimaryRepo   = "C:\bitcoin-erc721",
-  [string]$Erc721Repo    = "C:\ERC721-",
-  [string]$SignerKeyPath = "$HOME\.ssh\id_robdoe_signer",
-  [int]$StartPort        = 8080,
-  [int]$AutoIntervalSec  = 15
-)
-Add-Type -AssemblyName System.Numerics; Set-StrictMode -Version Latest; $ErrorActionPreference = 'Stop'
-[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-
-# --- SELF-SAVING BOOTSTRAP (Strict-Mode Safe) ---
-[void][System.IO.Directory]::CreateDirectory($SelfDir)
-$SelfPath = Join-Path $SelfDir "Invoke-RobdoeSovereign101.ps1"
-$SelfCode = $null
-if ($PSCommandPath -and [System.IO.File]::Exists($PSCommandPath)) {
-  $SelfCode = [System.IO.File]::ReadAllText($PSCommandPath)
-} elseif ($MyInvocation.MyCommand.PSObject.Properties['Definition'] -and $MyInvocation.MyCommand.Definition) {
-  $SelfCode = $MyInvocation.MyCommand.Definition
-}
-if (-not [string]::IsNullOrWhiteSpace($SelfCode)) {
-  [System.IO.File]::WriteAllText($SelfPath, $SelfCode, [System.Text.UTF8Encoding]::new($false))
-}
-$SelfHash = if ([System.IO.File]::Exists($SelfPath)) {
-  (Get-FileHash -LiteralPath $SelfPath -Algorithm SHA256).Hash.ToLowerInvariant()
-} else { "MEMORY_EXEC" }
-Write-Host "[SELF-SAVED] $SelfPath (SHA256: $($SelfHash.Substring(0,16))...)" -ForegroundColor DarkCyan
-
+param([string]$EngineeredBy="robdoe",[string]$LicensorEntity="ROBDOE PTY TLD",[string]$PrimaryHost="RobdoeNet.com",[string]$WebAnchor="AiAgency101.pw",[string]$XyoResolution="aiagency101.xyo",[bool]$AutoMintDns=$true,[string]$SelfDir="C:\RobdoeNet.com",[string]$PrimaryRepo="C:\bitcoin-erc721",[string]$Erc721Repo="C:\ERC721-",[string]$SignerKeyPath="$HOME\.ssh\id_robdoe_signer",[int]$StartPort=8080,[int]$AutoIntervalSec=15)
+Add-Type -AssemblyName System.Numerics; Set-StrictMode -Version Latest; $ErrorActionPreference='Stop'; [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
+[void][System.IO.Directory]::CreateDirectory($SelfDir); $SelfPath=Join-Path $SelfDir "Invoke-RobdoeSovereign101.ps1"; $SelfCode=$null
+if($PSCommandPath -and [System.IO.File]::Exists($PSCommandPath)){$SelfCode=[System.IO.File]::ReadAllText($PSCommandPath)}elseif($MyInvocation.MyCommand.PSObject.Properties['Definition'] -and $MyInvocation.MyCommand.Definition){$SelfCode=$MyInvocation.MyCommand.Definition}
+if(-not [string]::IsNullOrWhiteSpace($SelfCode)){[System.IO.File]::WriteAllText($SelfPath,$SelfCode,[System.Text.UTF8Encoding]::new($false))}
+$SelfHash=if([System.IO.File]::Exists($SelfPath)){(Get-FileHash -LiteralPath $SelfPath -Algorithm SHA256).Hash.ToLowerInvariant()}else{"MEMORY_EXEC"}
 function H256([string]$s){$h=[System.Security.Cryptography.SHA256]::Create();try{([BitConverter]::ToString($h.ComputeHash([Text.Encoding]::UTF8.GetBytes($s))) -replace '-','').ToLowerInvariant()}finally{$h.Dispose()}}
 function H512([string]$s){$h=[System.Security.Cryptography.SHA512]::Create();try{([BitConverter]::ToString($h.ComputeHash([Text.Encoding]::UTF8.GetBytes($s))) -replace '-','').ToLowerInvariant()}finally{$h.Dispose()}}
-
-# --- DOMAIN MINTING & MULTI-CHAIN RPC SCANNER ---
-$DomainWallets = @(
-  [ordered]@{ Address = "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"; Type = "Self-custody wallet"; Role = "Primary Sovereign" }
-  [ordered]@{ Address = "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD"; Type = "Self-custody wallet"; Role = "Secondary Vault" }
-  [ordered]@{ Address = "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"; Type = "Custody Lite Wallet"; Role = "Operational Bridge" }
-)
-
-$RpcNetworks = @(
-  @{ Name = "Local-31334";  Url = "http://127.0.0.1:31334";                Symbol = "ETH"; Timeout = 1 }
-  @{ Name = "Local-31337";  Url = "http://127.0.0.1:31337";                Symbol = "ETH"; Timeout = 1 }
-  @{ Name = "Eth-Mainnet";  Url = "https://publicnode.com";   Symbol = "ETH"; Timeout = 3 }
-  @{ Name = "Polygon-PoS";  Url = "https://polygon-rpc.com";               Symbol = "POL"; Timeout = 3 }
-)
-
-function Convert-WeiHexToNative([string]$hexWei) {
-  $clean = ($hexWei -replace '^0x','').Trim()
-  if ([string]::IsNullOrEmpty($clean) -or $clean -eq '0') { return 0.0 }
-  $wei = [bigint]::Parse("0" + $clean, [System.Globalization.NumberStyles]::HexNumber)
-  $div = [bigint]::Pow([bigint]10, 12) # Leave 10^6 micro-units for exact decimal division
-  $micro = [double]($wei / $div)
-  return [Math]::Round(($micro / 1000000.0), 6)
+function Invoke-PiezoSatorSympathy81([string]$Seed512,[double]$Yin=0.5,[double]$Yang=0.5,[int]$Height=1){
+  $g=@("SATORATOS","AREPOPERA","TENETENET","OPERAREPO","RATONOTAR","OPERAREPO","TENETENET","AREPOPERA","SATORATOS"); $sym=$true
+  for($r=0;$r -lt 9;$r++){$cs=-join(0..8|ForEach-Object{$g[$_][$r]});$rr=-join($g[$r].ToCharArray()[8..0]);if($g[$r] -ne $cs -or $g[$r] -ne $rr){$sym=$false}}
+  $th=New-Object 'double[]' 81; $om=New-Object 'double[]' 81
+  for($r=0;$r -lt 9;$r++){for($c=0;$c -lt 9;$c++){$i=($r*9)+$c;$sb=[Convert]::ToInt32($Seed512.Substring((($i*2)%126),2),16);$th[$i]=(([int][char]$g[$r][$c]%10)*([Math]::PI/5.0))+(($sb/255.0)*0.35*$Yin);$om[$i]=1.61803398875*(1.0+(($Yang-$Yin)*0.15))}}
+  for($s=0;$s -lt 9;$s++){$nt=New-Object 'double[]' 81;$pp=$th[40];for($r=0;$r -lt 9;$r++){for($c=0;$c -lt 9;$c++){$idx=($r*9)+$c;$ss=0.0;$nc=0;foreach($d in @(@(-1,0),@(1,0),@(0,-1),@(0,1))){$nr=$r+$d[0];$nx=$c+$d[1];if($nr -ge 0 -and $nr -lt 9 -and $nx -ge 0 -and $nx -lt 9){$nIdx=($nr*9)+$nx;$ss+=[Math]::Sin($th[$nIdx]-$th[$idx]);$nc++}};$nt[$idx]=$th[$idx]+(($om[$idx]+((0.42/[Math]::Max(1,$nc))*$ss)+(0.25*[Math]::Sin($pp-$th[$idx])))*0.125)}};$th=$nt}
+  $sc=0.0;$sa=0.0;$gl=@('.',':','-','=','+','*','#','%','@');$vl=[Collections.Generic.List[string]]::new();$bl=[Collections.Generic.List[string]]::new()
+  for($r=0;$r -lt 9;$r++){$rv=[Collections.Generic.List[string]]::new();$rb=[Collections.Generic.List[string]]::new();for($c=0;$c -lt 9;$c++){$ph=$th[($r*9)+$c];$sc+=[Math]::Cos($ph);$sa+=[Math]::Sin($ph);$gi=[int][Math]::Min(8,[Math]::Max(0,[Math]::Floor((([Math]::Sin($ph)+1.0)*0.5)*9)));$rv.Add("$($g[$r][$c])($($gl[$gi]))");$rb.Add([Convert]::ToString(($gi+1),2).PadLeft(4,'0'))};$vl.Add(($rv -join " "));$bl.Add(($rb -join " "))}
+  $coh=[Math]::Round(([Math]::Sqrt(($sc*$sc)+($sa*$sa))/81.0)*100.0,2);$vm=($vl -join "`n");$bm=($bl -join "`n")
+  return [ordered]@{notaryProtocol="PIEZO-QUARTZ-SATOR-81-SYMPATHY";cellCount=81;pivotNode="N@(4,4)";dihedralValid=$sym;sympathyCoherencePct=$coh;notaryRoot256=(H256 "SATOR81|$Seed512|$Height|$coh|$vm|$bm");visualMatrix=$vm;binaryLattice=$bm}
 }
-
-function Get-MultiChainWalletState {
-  $netHeads = @()
-  foreach ($net in $RpcNetworks) {
-    try {
-      $bBlk = '{"jsonrpc":"2.0","method":"eth_blockNumber","params":[],"id":1}'
-      $rBlk = Invoke-RestMethod -Uri $net.Url -Method Post -ContentType 'application/json' -Body $bBlk -TimeoutSec $net.Timeout -ErrorAction Stop
-      $blkNum = [Convert]::ToInt64(([string]$rBlk.result -replace '^0x',''), 16)
-      $netHeads += [ordered]@{ Network=$net.Name; Url=$net.Url; Symbol=$net.Symbol; Online=$true; BlockNumber=$blkNum }
-    } catch {
-      $netHeads += [ordered]@{ Network=$net.Name; Url=$net.Url; Symbol=$net.Symbol; Online=$false; BlockNumber=$null }
-    }
-  }
-
-  $walletTelemetry = @()
-  foreach ($w in $DomainWallets) {
-    $addr = $w.Address
-    $balances = @()
-    foreach ($nh in $netHeads) {
-      if ($nh.Online) {
-        try {
-          $bBal = "{`"jsonrpc`":`"2.0`",`"method`":`"eth_getBalance`",`"params`":[`"$addr`",`"latest`"],`"id`":2}"
-          $bNon = "{`"jsonrpc`":`"2.0`",`"method`":`"eth_getTransactionCount`",`"params`":[`"$addr`",`"latest`"],`"id`":3}"
-          $rBal = Invoke-RestMethod -Uri $nh.Url -Method Post -ContentType 'application/json' -Body $bBal -TimeoutSec 2 -ErrorAction Stop
-          $rNon = Invoke-RestMethod -Uri $nh.Url -Method Post -ContentType 'application/json' -Body $bNon -TimeoutSec 2 -ErrorAction Stop
-          $val  = Convert-WeiHexToNative ([string]$rBal.result)
-          $non  = [Convert]::ToInt64(([string]$rNon.result -replace '^0x',''), 16)
-          $balances += [ordered]@{ Network=$nh.Network; Symbol=$nh.Symbol; Balance=$val; Nonce=$non; Status="LIVE" }
-        } catch {
-          $balances += [ordered]@{ Network=$nh.Network; Symbol=$nh.Symbol; Balance=$null; Nonce=$null; Status="RPC_ERR" }
-        }
-      } else {
-        $balances += [ordered]@{ Network=$nh.Network; Symbol=$nh.Symbol; Balance=$null; Nonce=$null; Status="OFFLINE" }
-      }
-    }
-    $walletTelemetry += [ordered]@{
-      Address  = $addr
-      Type     = $w.Type
-      Role     = $w.Role
-      Networks = $balances
-    }
-  }
-
-  $rawDigest = "XYO-MINT|$XyoResolution|AUTO=$AutoMintDns|" + ($walletTelemetry | ConvertTo-Json -Compress -Depth 5)
-  return [ordered]@{
-    resolvesTo    = $XyoResolution
-    autoMintDns   = $AutoMintDns
-    walletRoot256 = (H256 $rawDigest)
-    rpcHeads      = $netHeads
-    wallets       = $walletTelemetry
-  }
+function Invoke-GlobalSovereignCore([int]$ZhaDevices=2000,[double]$DeviceMagneticFieldTesla=50e-6,[int]$TronValidators=12,[int]$TronThreshold=8,[switch]$SkipClear){
+  if(-not $SkipClear){Clear-Host};$ts=(Get-Date).ToString("yyyy-MM-ddTHH:mm:ss.fffzzz");$uT=[Math]::Round($DeviceMagneticFieldTesla*1e6,2);$qp=[Math]::Round(($TronThreshold/[double]$TronValidators)*100.0,2)
+  Write-Host "========================================================================`n $LicensorEntity & $XyoResolution :: GLOBAL CHROMATIC FIREWALL v1.6.0`n IDENTITY: EMU & KANGAROO [NO RETREAT / FORWARD ONLY] | $ts`n========================================================================" -ForegroundColor DarkCyan
+  Write-Host "[ZHA] ${ZhaDevices}x${ZhaDevices} Grid | $uT uT | [TUTONU // STABILNO // ALIGNED // SYNC // PERFECTUM // CHAKAMIRA // YULUDURRA]" -ForegroundColor Green
+  Write-Host "[TRON] $TronThreshold/$TronValidators ($qp%) | [FORWARD ONLY // LOCKED // STRICTE // MUTEMO // NGALKARI]" -ForegroundColor Red
+  $sl="C:\Windows\System32\LogFiles\AiAgency101_GlobalEntity.log";$fl=Join-Path $SelfDir "AiAgency101_GlobalEntity.log";$le="[$ts] [$LicensorEntity] [$PrimaryHost] [$XyoResolution] EMU_KANGAROO_NO_RETREAT_ACTIVE";$al=$fl
+  try{$sd=Split-Path $sl;if(-not(Test-Path $sd)){New-Item -ItemType Directory -Path $sd -Force -ErrorAction Stop|Out-Null};Add-Content -Path $sl -Value $le -ErrorAction Stop;$al=$sl}catch{Add-Content -Path $fl -Value $le -ErrorAction SilentlyContinue}
+  return [ordered]@{version="1.6.0";entity=$LicensorEntity;tldAnchor=$PrimaryHost;xyoResolution=$XyoResolution;identityParadigm="THE_EMU_AND_THE_KANGAROO";movementPolicy="NO_RETREAT_FORWARD_ONLY";zhaDevices=$ZhaDevices;magneticFieldMicroT=$uT;tronConsensus="$TronThreshold/$TronValidators ($qp%)";forensicLogPath=$al;firewallRoot256=(H256 "FW160|$LicensorEntity|$PrimaryHost|$ZhaDevices|$uT|$qp|$ts")}
 }
-
-# --- PHICS-STROBE-1935 ENGINE ---
-function Invoke-PhicsStrobe([string]$seed512) {
-  $w0 = [Math]::PI; $gam = 0.01935; $dt = 0.0625
-  $x = ([Convert]::ToUInt32($seed512.Substring(0,8),16)/[double][uint32]::MaxValue)*2.0-1.0
-  $v = ([Convert]::ToUInt32($seed512.Substring(8,8),16)/[double][uint32]::MaxValue)*2.0-1.0
-  $acc = $seed512; $pts = @(); $pulses = [Collections.Generic.List[object]]::new()
-
-  for($k=1;$k -le 16;$k++){
-    $tSec = [Math]::Round($k * $dt, 4)
-    $a = -($gam*$v)-(($w0*$w0)*$x)
-    $v += $a*$dt; $x += $v*$dt
-    $yNorm = $v / $w0
-    $strobeRad = [Math]::Round([Math]::Atan2($yNorm, $x), 8)
-    $hamiltonian = [Math]::Round(0.5 * (($x * $x) + ($yNorm * $yNorm)), 8)
-    $acc = H512 "$acc|$k|$([Math]::Round($x,8))|$([Math]::Round($v,8))|$strobeRad|$hamiltonian"
-
-    $pulses.Add([PSCustomObject]@{
-      Pulse=$k; TimeSec=$tSec; PositionX=[Math]::Round($x,8); VelocityV=[Math]::Round($v,8)
-      StrobeRad=$strobeRad; Hamiltonian=$hamiltonian; FoldDigest=$acc.Substring(0,24)
-    })
-    $pts += @{ x=$x; y=$yNorm }
-  }
-
-  $W=56; $H=17; $G=New-Object 'char[,]' $H,$W
-  $midR = 8; $midC = 28
-  for($r=0;$r -lt $H;$r++){for($c=0;$c -lt $W;$c++){$G[$r,$c]=if($r -eq $midR -and $c -eq $midC){'+'}elseif($r -eq $midR){'-'}elseif($c -eq $midC){'|'}else{' '}}}
-  $max = ($pts | ForEach-Object { [Math]::Max([Math]::Abs($_.x),[Math]::Abs($_.y)) } | Measure-Object -Maximum).Maximum; if($max -le 0){$max=1.0}
-  $gl = @('1','2','3','4','5','6','7','8','9','A','B','C','D','E','F','@')
-  for($i=0;$i -lt 16;$i++){
-    $col = [Math]::Min($W-1,[Math]::Max(0,[int][Math]::Round(((($pts[$i].x/($max*1.1))+1.0)*0.5)*($W-1))))
-    $row = [Math]::Min($H-1,[Math]::Max(0,[int][Math]::Round(((1.0-($pts[$i].y/($max*1.1)))*0.5)*($H-1))))
-    $G[$row,$col] = $gl[$i]
-  }
-  $wheel = (0..($H-1) | ForEach-Object { $r=$_; -join (0..($W-1) | ForEach-Object { $G[$r,$_] }) }) -join "`n"
-  $root256 = H256 $acc
-
-  $ecdsaValid = $false
-  $ecdsa = [System.Security.Cryptography.ECDsa]::Create([System.Security.Cryptography.ECCurve+NamedCurves]::nistP384)
-  try {
-    $payloadBytes = [Text.Encoding]::UTF8.GetBytes("PHICS-STROBE-1935|$root256|$acc")
-    $sigBytes = $ecdsa.SignData($payloadBytes, [System.Security.Cryptography.HashAlgorithmName]::SHA384)
-    $ecdsaValid = $ecdsa.VerifyData($payloadBytes, $sigBytes, [System.Security.Cryptography.HashAlgorithmName]::SHA384)
-  } finally { $ecdsa.Dispose() }
-
-  return [ordered]@{ protocol="PHICS-STROBE-1935"; root256=$root256; finalRoot512=$acc; ecdsaP384Valid=$ecdsaValid; pulses=$pulses.ToArray(); wheel=$wheel }
+$script:LastFirewallState=Invoke-GlobalSovereignCore
+$EcdsaKeyFile=Join-Path $SelfDir "robdoe_nist_p384.xml";$script:SovereignEcdsa=[System.Security.Cryptography.ECDsa]::Create([System.Security.Cryptography.ECCurve+NamedCurves]::nistP384)
+if([System.IO.File]::Exists($EcdsaKeyFile)){try{$script:SovereignEcdsa.FromXmlString([System.IO.File]::ReadAllText($EcdsaKeyFile))}catch{}}else{try{[System.IO.File]::WriteAllText($EcdsaKeyFile,$script:SovereignEcdsa.ToXmlString($true),[System.Text.UTF8Encoding]::new($false))}catch{}}
+$EcdsaPubBlob=$script:SovereignEcdsa.ExportParameters($false);$EcdsaPublicKeyHex=("4543533330000000"+([BitConverter]::ToString($EcdsaPubBlob.Q.X+$EcdsaPubBlob.Q.Y) -replace '-','')).ToLowerInvariant()
+function Sign-P384Hex([string]$p){$b=[Text.Encoding]::UTF8.GetBytes($p);$s=$script:SovereignEcdsa.SignData($b,[System.Security.Cryptography.HashAlgorithmName]::SHA384);@{Valid=$script:SovereignEcdsa.VerifyData($b,$s,[System.Security.Cryptography.HashAlgorithmName]::SHA384);Hex=([BitConverter]::ToString($s) -replace '-','').ToLowerInvariant()}}
+function Build-MerkleAstLines([string]$L,$V,[int]$D=0,[Collections.Generic.List[string]]$Ls=$null){
+  if($null -eq $Ls){$Ls=[Collections.Generic.List[string]]::new()};$in=("  "*$D)
+  if($V -is [System.Collections.IDictionary] -or ($V -is [PSObject] -and $V -isnot [string] -and $V -isnot [ValueType] -and $V -isnot [System.Collections.IEnumerable])){
+    $jc=($V|ConvertTo-Json -Compress -Depth 6);$pv=if($jc.Length -gt 64){$jc.Substring(0,64)+"..."}else{$jc};$nh=(H256 "$D|$L|$jc").Substring(0,12);$Ls.Add("${in}[L${D}:${nh}] $L ( $pv )")
+    $ps=if($V -is [System.Collections.IDictionary]){$V.Keys}else{$V.PSObject.Properties.Name};foreach($k in $ps){$val=if($V -is [System.Collections.IDictionary]){$V[$k]}else{$V.$k};Build-MerkleAstLines -L ([string]$k) -V $val -D ($D+1) -Ls $Ls|Out-Null}
+  }elseif($V -is [System.Collections.IEnumerable] -and $V -isnot [string]){$a=@($V);$nh=(H256 "$D|$L|$($a|ConvertTo-Json -Compress -Depth 5)").Substring(0,12);$Ls.Add("${in}[L${D}:${nh}] $L [count=$($a.Count)]");for($i=0;$i -lt $a.Count;$i++){Build-MerkleAstLines -L "[$i]" -V $a[$i] -D ($D+1) -Ls $Ls|Out-Null}}
+  else{$sv=if($null -eq $V){"null"}else{[string]$V};$dp=if($sv.Length -gt 68){$sv.Substring(0,68)+"..."}else{$sv};$lh=(H256 "$D|$L|$sv").Substring(0,12);$Ls.Add("${in}[L${D}:${lh}] $L ( $dp )")}
+  return ($Ls -join "`n")
 }
-
-# --- ROOHASH LOOM GENERATOR ---
-function Invoke-RooHashLoom {
-  param([string]$Seed512,[double]$Yin,[double]$Yang,[int]$Height)
-  $rows = 16; $cols = 48
-  $glyphs = @(' ', '.', ':', '-', '=', '+', '*', '#', '%', '@')
-  $warpBig = [bigint]::Parse("0" + $Seed512.Substring(0, 64), [System.Globalization.NumberStyles]::HexNumber)
-  $weftBig = [bigint]::Parse("0" + $Seed512.Substring(64, 64), [System.Globalization.NumberStyles]::HexNumber)
-  $primeMod = [bigint]::Parse("2147483647")
-
-  $loomState = H256 "ROOHASH-LOOM-INIT|$Seed512|$Height"
-  $fabricRows = [Collections.Generic.List[string]]::new()
-  $activeThreads = 0
-
-  for ($r = 0; $r -lt $rows; $r++) {
-    $sb = [Text.StringBuilder]::new()
-    $warpStep = [bigint]::ModPow(($warpBig + [bigint]($r + $Height)), [bigint]17, $primeMod)
-    $weftStep = [bigint]::ModPow(($weftBig + [bigint](($r * 3) + 1)), [bigint]31, $primeMod)
-    $shuttle  = ([int64]$warpStep) -bxor ([int64]$weftStep)
-
-    for ($c = 0; $c -lt $cols; $c++) {
-      $hexByte = [Convert]::ToInt32($loomState.Substring((($c * 2) % 62), 2), 16)
-      $phase   = [Math]::Sin((($r + 1) * ($c + 1) * $Yin) / 3.14159) + [Math]::Cos((($c - $r) * $Yang) / 1.61803)
-      $bitMix  = (($shuttle -shr ($c % 31)) -bxor $hexByte) -band 255
-      $energy  = (($bitMix / 255.0) * 0.65) + ((($phase + 2.0) / 4.0) * 0.35)
-      $gIdx    = [int][Math]::Floor([Math]::Min(0.999, [Math]::Max(0.0, $energy)) * $glyphs.Count)
-      if ($gIdx -ge 5) { $activeThreads++ }
-      [void]$sb.Append($glyphs[$gIdx])
-    }
-    $rowStr = $sb.ToString()
-    $fabricRows.Add($rowStr)
-    $loomState = H256 "$loomState|R$r|$shuttle|$rowStr"
-  }
-
-  $density = [Math]::Round(($activeThreads / [double]($rows * $cols)) * 100.0, 2)
-  $tapestry = ($fabricRows -join "`n")
-  $rooHash  = H256 "ROOHASH-FINAL|$loomState|$tapestry"
-
-  return [ordered]@{
-    rooHash256=$rooHash; warpResidue=($warpBig % $primeMod).ToString(); weftResidue=($weftBig % $primeMod).ToString()
-    threadDensity=$density; dimensions="${cols}x${rows}"; tapestry=$tapestry
-  }
+function Get-DirectoryInventoryMerkle([string]$dp){
+  $fs=@(Get-ChildItem -LiteralPath $dp -File -ErrorAction SilentlyContinue|Sort-Object Name);if($fs.Count -eq 0){return @{Count=0;Root256=(H256 "EMPTY");Root512=(H512 "EMPTY")}}
+  $lh=[Collections.Generic.List[string]]::new();foreach($f in $fs){$lh.Add((H256 "$($f.Name)|$($f.Length)|$((Get-FileHash -LiteralPath $f.FullName -Algorithm SHA256).Hash.ToLowerInvariant())"))}
+  $cur=$lh.ToArray();$lv=0;while($cur.Count -gt 1){$nx=[Collections.Generic.List[string]]::new();for($i=0;$i -lt $cur.Count;$i+=2){$l=$cur[$i];$r=if(($i+1) -lt $cur.Count){$cur[$i+1]}else{$l};$nx.Add((H256 "INV|$lv|$i|$l|$r"))};$cur=$nx.ToArray();$lv++}
+  return @{Count=$fs.Count;Root256=$cur[0];Root512=(H512 ("INV512|$($fs.Count)|$($cur[0])|"+($lh -join "|")))}
 }
-
-function Get-XyoTelemetry {
-  $satSrc = "LIVE_ISS_25544"; $swpcSrc = "LIVE_NOAA_SWPC"
-  try {
-    $iss = Invoke-RestMethod -Uri "https://wheretheiss.at" -TimeoutSec 4 -ErrorAction Stop
-    $sat = @{ lat=[Math]::Round([double]$iss.latitude,5); lon=[Math]::Round([double]$iss.longitude,5); alt=[Math]::Round([double]$iss.altitude,2); vel=[Math]::Round([double]$iss.velocity,1) }
-  } catch {
-    $satSrc = "EPHEMERIS_FALLBACK"; $u = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
-    $sat = @{ lat=[Math]::Round([Math]::Sin($u/5400.0)*51.64,5); lon=[Math]::Round((($u%5400)/5400.0)*360.0-180.0,5); alt=418.5; vel=27580.0 }
-  }
-  try {
-    $kpRaw = Invoke-RestMethod -Uri "https://noaa.gov" -TimeoutSec 4 -ErrorAction Stop
-    $kp = [double]$kpRaw[$kpRaw.Count - 1][1]
-  } catch { $swpcSrc = "NOAA_FALLBACK"; $kp = 2.33 }
-  return @{ satSource=$satSrc; swpcSource=$swpcSrc; sat=$sat; kp=$kp }
+function Get-AtmosphericWitnessGrid([string]$pa,[hashtable]$so,[double]$kp,[int]$h){
+  $tf=[DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ssZ');$st=21.5;$sc=35;$sr=420.0;$sp=1016.2;$ss="SYD_SYNTH"
+  try{$om=Invoke-RestMethod -Uri "https://open-meteo.com" -TimeoutSec 3 -ErrorAction Stop;if($om.current){$st=[double]$om.current.temperature_2m;$sc=[int]$om.current.cloud_cover;$sr=[double]$om.current.shortwave_radiation;$sp=[double]$om.current.surface_pressure;$ss="LIVE_SYD_OPENMETEO"}}catch{}
+  $cs=@(@{Agency="BOM";Satellite="Himawari-9";Band="B13-IR10.4";Region="AU-NSW-SYD";Node="XYO-SYD-01";Live=$ss;TempK=[Math]::Round($st+273.15,2);Albedo=[Math]::Round($sc/100.0,3);Ex="P=$sp|SW=$sr"},@{Agency="JMA/BOM";Satellite="Himawari-9";Band="B03-VIS0.6";Region="CORAL-SEA";Node="XYO-BNE-02";Live="ORBITAL_TILE";TempK=0;Albedo=0;Ex="VIS"},@{Agency="NOAA";Satellite="GOES-18";Band="B02-RED0.6";Region="PAC-EQUATOR";Node="XYO-PAC-03";Live="ORBITAL_TILE";TempK=0;Albedo=0;Ex="RED"},@{Agency="EUMETSAT";Satellite="Meteosat-12";Band="WV6.2-IR";Region="EMEA-PRIME";Node="XYO-LON-04";Live="ORBITAL_TILE";TempK=0;Albedo=0;Ex="WV"})
+  $ts=[Collections.Generic.List[object]]::new();$th=[Collections.Generic.List[string]]::new()
+  foreach($c in $cs){$sd=H256 "$pa|$($c.Satellite)|$($c.Region)|$($c.Band)|$($so.lat)|$($so.lon)|$kp|$h|$($c.Ex)";$ps=0;for($p=0;$p -lt 32;$p++){$ps+=[Convert]::ToInt32($sd.Substring(($p*2),2),16)};$tk=if($c.TempK -gt 0){$c.TempK}else{[Math]::Round(215.0+(($ps%850)/10.0),2)};$al=if($c.TempK -gt 0){$c.Albedo}else{[Math]::Round((($ps%1000)/1000.0),3)};$sfh=H256 "TILE|$($c.Agency)|$($c.Satellite)|$($c.Band)|$($c.Region)|$tf|$sd|$tk|$al";$stmt="AT $tf NODE $($c.Node) ($XyoResolution) OBSERVED SUBFRAME $sfh FROM $($c.Satellite) [$($c.Band)] OVER $($c.Region)";$th.Add($sfh);$ts.Add([ordered]@{Agency=$c.Agency;Satellite=$c.Satellite;Band=$c.Band;Region=$c.Region;Source=$c.Live;WitnessNode=$c.Node;ObservedUtc=$tf;BrightnessK=$tk;CloudAlbedo=$al;SubFrameHash256=$sfh;BoundWitness512=(H512 "$stmt|$pa").Substring(0,48)+"...";Statement=$stmt})}
+  return [ordered]@{layer="RAW_ATMOSPHERIC_TRUTH_XYO_WITNESS";witnessMesh=$XyoResolution;observedUtc=$tf;subFrameCount=$ts.Count;atmosGridRoot256=(H256 ("ATMOS|$tf|"+($th -join "|")));tiles=$ts.ToArray()}
 }
-
-function Get-Entropoly([string]$seed) {
-  $dh=H256 "ENTROPOLY-R1|$seed"; $g=@('#','@','%','*','+','=','-',':','.',' ')
-  $st=-join(0..63|ForEach-Object{if(($_ % 3) -eq 0){'#'}elseif(($_ % 2) -eq 0){'+'}else{$g[[Convert]::ToInt32($dh.Substring(($_*2)%62,2),16)%10]}})
-  $prev=-1.0; $cyc=0
-  for($n=1;$n -le 16;$n++){
-    $cyc=$n; $sh=H256 "$dh|$st"; $sb=[Text.StringBuilder]::new(); $surv=0
-    for($i=0;$i -lt 64;$i++){$c=$st[$i];$mb=[Convert]::ToInt32($sh.Substring(($i*2)%62,2),16);if((($c -in @('#','@','+')) -or (($mb%4) -eq 0)) -and $c -ne '.'){[void]$sb.Append($c);$surv++}else{[void]$sb.Append('.')}}
-    $loss=if($surv -eq 0){$st}else{$sb.ToString()}; $rb=[Text.StringBuilder]::new()
-    for($i=0;$i -lt 64;$i++){$c=$loss[$i];if($c -eq '.'){$l=if($i -gt 0){$loss[$i-1]}else{'#'};$r=if($i -lt 63){$loss[$i+1]}else{'#'};if($l -eq '#' -and $r -eq '#'){[void]$rb.Append('+')}elseif($l -in @('#','+') -or $r -in @('#','+')){[void]$rb.Append(':')}else{[void]$rb.Append('.')}}else{[void]$rb.Append($c)}}
-    $st=$rb.ToString(); $sig=H256 "$surv|$(H256 $loss)"; $cnt=@{}; foreach($ch in "$sig|$st".ToCharArray()){$cnt[$ch]=[int]$cnt[$ch]+1}
-    $me=0.0; foreach($k in $cnt.Keys){$p=$cnt[$k]/129.0;$me-=$p*[Math]::Log($p,2.0)}; $me=[Math]::Round($me,6)
-    if($me -eq $prev){break}; $prev=$me
-  }
-  return @{ Attractor=$st; MetaEntropy=$prev; Cycle=$cyc; Hash=(H256 "$dh|$prev|$st") }
-}
-
-function Render-ChonQubit([double]$qp,[string]$prev,[double]$yin,[double]$yang){
-  $g=@(' ','.',':','-','=','+','*','#','%','@'); $phi=1.61803398875; $sm=([Convert]::ToInt32($prev.Substring(0,2),16)/255.0)*0.18
-  $cR=-0.7269+($sm*[Math]::Cos($qp)*($yin+0.5)); $cI=0.1889+($sm*[Math]::Sin($qp*$phi)*($yang+0.5)); $out=[Collections.Generic.List[string]]::new()
-  for($y=0;$y -lt 14;$y++){$sb=[Text.StringBuilder]::new();$ny=(($y/13.0)*2.0-1.0)*1.15;for($x=0;$x -lt 58;$x++){
-    $nx=(($x/57.0)*2.0-1.0)*1.48;$rad=[Math]::Sqrt(($nx*$nx)+($ny*$ny))+1e-6;$th=[Math]::Atan2($ny,$nx)
-    $koori=([Math]::Sin(($th*3.0)+([Math]::Log($rad+0.08)*6.5)-$qp)*0.65)+([Math]::Cos(($rad*9.0)-($qp*0.8))*0.35)
-    $murri=([Math]::Cos(($th*2.0)-([Math]::Log($rad+0.05)*5.2)+($qp*1.25))*0.70)+([Math]::Sin(($rad*11.5)+$th)*0.30)
-    $koru=([Math]::Sin($th-([Math]::Log($rad+0.04)*($phi*3.2))+($qp*0.5))*0.72)+([Math]::Exp(-[Math]::Pow(($rad-0.32),2)*28.0)*[Math]::Cos($th+$qp)*0.28)
-    $piezo=([Math]::Cos(($nx*14.0)+$qp)+[Math]::Cos((($nx*0.5)+($ny*0.866))*14.0-$qp)+[Math]::Cos((($nx*0.5)-($ny*0.866))*14.0+$qp))/3.0
-    $zx=$nx+($koori*0.05)+($koru*0.05)+($piezo*0.025);$zy=$ny+($murri*0.05)-($koru*0.05)+($piezo*0.025);$it=0
-    while((($zx*$zx)+($zy*$zy) -le 4.0) -and ($it -lt 18)){$t=($zx*$zx)-($zy*$zy)+$cR;$zy=(2.0*$zx*$zy)+$cI;$zx=$t;$it++}
-    $sc=(($it/18.0)*0.42)+([Math]::Abs(($koori*0.34)+($murri*0.33)+($koru*0.33))*0.43)+([Math]::Abs($piezo)*0.15)
-    [void]$sb.Append($g[[int][Math]::Floor([Math]::Min(0.999,[Math]::Max(0.0,$sc))*10)])
-  };$out.Add($sb.ToString())};return ($out -join "`n")
-}
-
-$PriLed=Join-Path $PrimaryRepo "Matrix-Ledger"; $ErcLed=Join-Path $Erc721Repo "Matrix-Ledger"
-[void][System.IO.Directory]::CreateDirectory($PriLed); [void][System.IO.Directory]::CreateDirectory($ErcLed)
-$DagJsonl=Join-Path $PriLed "sovereign_dag_ledger.jsonl"
-
-$Chain=[Collections.ArrayList]@(@{Height=0;PrevHash=('0'*64);BlockHash=(H256 "GENESIS|$SelfHash");Yin=0.5;Yang=0.5;Art='GENESIS'})
-if([System.IO.File]::Exists($DagJsonl)){
-  $lastLine = Get-Content -LiteralPath $DagJsonl -Tail 1 -ErrorAction SilentlyContinue
-  if($lastLine){
-    try {
-      $prevTip = $lastLine | ConvertFrom-Json
-      if($prevTip.PSObject.Properties['Artifact'] -and $prevTip.Artifact -and [System.IO.File]::Exists($prevTip.Artifact)){
-        $loadedBlk = Get-Content -LiteralPath $prevTip.Artifact -Raw | ConvertFrom-Json
-        if($loadedBlk.PSObject.Properties['Height'] -and $loadedBlk.PSObject.Properties['BlockHash']){
-          $null = $Chain.Add($loadedBlk)
-        }
-      }
-    } catch {}
-  }
-}
-
-$script:AutoSeal = $false; $script:LastSeal = [DateTime]::UtcNow
-
-function Invoke-MasterSeal([bool]$GitPush = $false) {
-  $tip = $Chain[$Chain.Count - 1]
-  $prevH = if($tip.PSObject.Properties['Height']){ [int]$tip.Height } else { 0 }
-  $prevB = if($tip.PSObject.Properties['BlockHash']){ [string]$tip.BlockHash } else { ('0'*64) }
-  $h = $prevH + 1; $ts = [DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ssZ')
-
-  $domainMinting = Get-MultiChainWalletState
-  $wRoot = $domainMinting.walletRoot256
-
-  $xyo = Get-XyoTelemetry
-  $yin = [Math]::Round([Math]::Min(0.95,[Math]::Max(0.05,($xyo.kp/9.0)*0.85)),4); $yang=[Math]::Round(1.0-$yin,4)
-  $ent = Get-Entropoly "$prevB|$wRoot|$($xyo.sat.lat)|$($xyo.sat.lon)|$($xyo.kp)"
-  $s512 = H512 "$PrimaryHost|$XyoResolution|$wRoot|$($ent.Hash)|$($xyo | ConvertTo-Json -Compress)"
-  $strobe = Invoke-PhicsStrobe $s512
-  $loom = Invoke-RooHashLoom -Seed512 $s512 -Yin $yin -Yang $yang -Height $h
-  $qp = (2.0*[Math]::PI*0.32768*$h)+(($yin-$yang)*1.6180339)
-  $art = Render-ChonQubit $qp $ent.Hash $yin $yang
-  $bh = H256 "$h|$prevB|$wRoot|$s512|$($strobe.root256)|$($loom.rooHash256)|$ts"
-
-  $tag = [DateTime]::UtcNow.ToString('yyyyMMddTHHmmssZ')
-  $sf = Join-Path $PriLed "PHICS_STROBE_1935_SEAL_$tag.json"
-  $sshSigned = $false
-  $gTag = "PHICS_STROBE_1935_${PrimaryHost}_$tag"
-
-  $blk = [ordered]@{
-    Height=$h; PrevHash=$prevB; TsUtc=$ts; Host=$PrimaryHost; WebAnchor=$WebAnchor; SelfPath=$SelfPath; SelfSha256=$SelfHash
-    DomainMinting=$domainMinting; BlockHash=$bh; Yin=$yin; Yang=$yang; XyoTelemetry=$xyo
-    Entropoly=$ent; Strobe1935=$strobe; RooHashLoom=$loom; Art=$art; GitTag=$gTag
-  }
-  $blk | ConvertTo-Json -Depth 7 | Out-File -FilePath $sf -Encoding UTF8 -Force
-  Add-Content -LiteralPath $DagJsonl -Value (@{Height=$h;TsUtc=$ts;ResolvesTo=$XyoResolution;WalletRoot256=$wRoot;BlockHash=$bh;Strobe256=$strobe.root256;RooHash256=$loom.rooHash256;Artifact=$sf}|ConvertTo-Json -Compress) -Encoding UTF8
-  $null = $Chain.Add($blk); $script:LastSeal = [DateTime]::UtcNow
-
-  if([System.IO.File]::Exists($SelfPath)){
-    Copy-Item -LiteralPath $SelfPath -Destination (Join-Path $PriLed "Invoke-RobdoeSovereign101.ps1") -Force -ErrorAction SilentlyContinue
-  }
-
-  if([System.IO.File]::Exists($SignerKeyPath)){
-    $p=$ErrorActionPreference;$ErrorActionPreference="Continue"
-    $null=& ssh-keygen.exe -Y sign -f $SignerKeyPath -n "robdoenet-master-seal" $sf 2>&1
-    if($LASTEXITCODE -eq 0){ $sshSigned = $true }
-    $ErrorActionPreference=$p
-  }
+function New-BTreeNode([bool]$l){[PSCustomObject]@{Leaf=$l;Keys=[Collections.Generic.List[object]]::new();Children=[Collections.Generic.List[object]]::new()}}
+function Split-BTreeChild($P,[int]$I,[int]$T){$FC=$P.Children[$I];$NN=New-BTreeNode -l $FC.Leaf;$MK=$FC.Keys[$T-1];for($j=0;$j -lt ($T-1);$j++){$NN.Keys.Add($FC.Keys[$j+$T])};if(-not $FC.Leaf){for($j=0;$j -lt $T;$j++){$NN.Children.Add($FC.Children[$j+$T])};$FC.Children.RemoveRange($T,$T)};$FC.Keys.RemoveRange($T-1,$T);$P.Children.Insert($I+1,$NN);$P.Keys.Insert($I,$MK)}
+function Insert-BTreeNonFull($N,$E,[int]$T){$i=$N.Keys.Count-1;if($N.Leaf){while($i -ge 0 -and [int]$E.Height -lt [int]$N.Keys[$i].Height){$i--};if($i -ge 0 -and [int]$E.Height -eq [int]$N.Keys[$i].Height){$N.Keys[$i]=$E;return};$N.Keys.Insert($i+1,$E)}else{while($i -ge 0 -and [int]$E.Height -lt [int]$N.Keys[$i].Height){$i--};if($i -ge 0 -and [int]$E.Height -eq [int]$N.Keys[$i].Height){$N.Keys[$i]=$E;return};$i++;if($N.Children[$i].Keys.Count -eq ((2*$T)-1)){Split-BTreeChild -P $N -I $i -T $T;if([int]$E.Height -gt [int]$N.Keys[$i].Height){$i++}elseif([int]$E.Height -eq [int]$N.Keys[$i].Height){$N.Keys[$i]=$E;return}};Insert-BTreeNonFull -N $N.Children[$i] -E $E -T $T}}
+function Add-SovereignBTreeKey($Tr,$E){$t=[int]$Tr.MinDegree;$r=$Tr.Root;if($r.Keys.Count -eq ((2*$t)-1)){$nr=New-BTreeNode -l $false;$nr.Children.Add($r);Split-BTreeChild -P $nr -I 0 -T $t;$Tr.Root=$nr;Insert-BTreeNonFull -N $nr -E $E -T $t}else{Insert-BTreeNonFull -N $r -E $E -T $t};$Tr.TotalKeys=[int]$Tr.TotalKeys+1}
+function Search-SovereignBTree($N,[int]$H){$i=0;while($i -lt $N.Keys.Count -and $H -gt [int]$N.Keys[$i].Height){$i++};if($i -lt $N.Keys.Count -and $H -eq [int]$N.Keys[$i].Height){return $N.Keys[$i]};if($N.Leaf){return $null};return (Search-SovereignBTree -N $N.Children[$i] -H $H)}
+function Get-BTreeMerkleRoot($N){$ks=($N.Keys|ForEach-Object{"$($_.Height):$($_.BlockHash):$($_.NotaryRoot):$($_.AtmosRoot):$($_.RooHash)"}) -join "|";if($N.Leaf){return (H256 "BTREE-LEAF|$ks")};return (H256 "BTREE-NODE|$ks||$(($N.Children|ForEach-Object{Get-BTreeMerkleRoot $_}) -join '|')")}
+function Format-BTreeVisual($N,[int]$D=0,[Collections.Generic.List[string]]$Ls=$null){if($null -eq $Ls){$Ls=[Collections.Generic.List[string]]::new()};$in=("  "*$D);$tg=if($N.Leaf){"LEAF"}else{"NODE"};$ks=($N.Keys|ForEach-Object{"#$($_.Height)[$($_.BlockHash.Substring(0,6))]"}) -join " | ";$Ls.Add("${in}[L${D}:${tg}] ( $ks )");if(-not $N.Leaf){foreach($ch in $N.Children){Format-BTreeVisual -N $ch -D ($D+1) -Ls $Ls|Out-Null}};return ($Ls -join "`n")}
+function Get-BTreeDepth($N){$d=1;$c=$N;while(-not $c.Leaf -and $c.Children.Count -gt 0){$d++;$c=$c.Children[0]};return $d}
+$script:SovereignBTree=[PSCustomObject]@{Order=3;MinDegree=2;TotalKeys=0;Root=(New-BTreeNode -l $true)}
+$DomainWallets=@([ordered]@{Address="0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018";Type="Self-custody wallet";Role="Primary Sovereign"},[ordered]@{Address="0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD";Type="Self-custody wallet";Role="Secondary Vault"},[ordered]@{Address="0x1AE2AF702063d304F8EBAC2153c91D79c62E381c";Type="Custody Lite Wallet";Role="Operational Bridge"})
+$RpcNetworks=@(@{Name="Local-31334";Url="http://127.0.0.1:31334";Symbol="ETH";Timeout=1},@{Name="Local-31337";Url="http://127.0.0.1:31337";Symbol="ETH";Timeout=1},@{Name="Eth-Mainnet";Url="https://publicnode.com";Symbol="ETH";Timeout=3},@{Name="Polygon-PoS";Url="https://polygon-rpc.com";Symbol="POL";Timeout=3})
+function Convert-WeiHexToNative([string]$hw){$c=($hw -replace '^0x','').Trim();if([string]::IsNullOrEmpty($c) -or $c -eq '0'){return 0.0};$w=[bigint]::Parse("0"+$c,[System.Globalization.NumberStyles]::HexNumber);return [Math]::Round(([double]($w/[bigint]::Pow([bigint]10,12))/1000000.0),6)}
+function Get-MultiChainWalletState{$nh=@();foreach($n in $RpcNetworks){try{$rb=Invoke-RestMethod -Uri $n.Url -Method Post -ContentType 'application/json' -Body '{"jsonrpc":"2.0","method":"eth_blockNumber","params":[],"id":1}' -TimeoutSec $n.Timeout -ErrorAction Stop;$nh+=[ordered]@{Network=$n.Name;Url=$n.Url;Symbol=$n.Symbol;Online=$true;BlockNumber=[Convert]::ToInt64(([string]$rb.result -replace '^0x',''),16)}}catch{$nh+=[ordered]@{Network=$n.Name;Url=$n.Url;Symbol=$n.Symbol;Online=$false;BlockNumber=$null}}};$wt=@();foreach($w in $DomainWallets){$a=$w.Address;$bs=@();foreach($h in $nh){if($h.Online){try{$rb=Invoke-RestMethod -Uri $h.Url -Method Post -ContentType 'application/json' -Body "{`"jsonrpc`":`"2.0`",`"method`":`"eth_getBalance`",`"params`":[`"$a`",`"latest`"],`"id`":2}" -TimeoutSec 2 -ErrorAction Stop;$rn=Invoke-RestMethod -Uri $h.Url -Method Post -ContentType 'application/json' -Body "{`"jsonrpc`":`"2.0`",`"method`":`"eth_getTransactionCount`",`"params`":[`"$a`",`"latest`"],`"id`":3}" -TimeoutSec 2 -ErrorAction Stop;$bs+=[ordered]@{Network=$h.Network;Symbol=$h.Symbol;Balance=(Convert-WeiHexToNative ([string]$rb.result));Nonce=[Convert]::ToInt64(([string]$rn.result -replace '^0x',''),16);Status="LIVE"}}catch{$bs+=[ordered]@{Network=$h.Network;Symbol=$h.Symbol;Balance=$null;Nonce=$null;Status="RPC_ERR"}}}else{$bs+=[ordered]@{Network=$h.Network;Symbol=$h.Symbol;Balance=$null;Nonce=$null;Status="OFFLINE"}}};$wt+=[ordered]@{Address=$a;Type=$w.Type;Role=$w.Role;Networks=$bs}};return [ordered]@{resolvesTo=$XyoResolution;autoMintDns=$AutoMintDns;walletRoot256=(H256 ("XYO-MINT|$LicensorEntity|$XyoResolution|"+($wt|ConvertTo-Json -Compress -Depth 5)));rpcHeads=$nh;wallets=$wt}}
+function Invoke-PhicsStrobe([string]$s512){$w0=[Math]::PI;$gam=0.01935;$dt=0.0625;$x=([Convert]::ToUInt32($s512.Substring(0,8),16)/[double][uint32]::MaxValue)*2.0-1.0;$v=([Convert]::ToUInt32($s512.Substring(8,8),16)/[double][uint32]::MaxValue)*2.0-1.0;$acc=$s512;$pts=@();$ps=[Collections.Generic.List[object]]::new();for($k=1;$k -le 16;$k++){$a=-($gam*$v)-(($w0*$w0)*$x);$v+=$a*$dt;$x+=$v*$dt;$yn=$v/$w0;$sr=[Math]::Round([Math]::Atan2($yn,$x),8);$hm=[Math]::Round(0.5*(($x*$x)+($yn*$yn)),8);$acc=H512 "$acc|$k|$([Math]::Round($x,8))|$([Math]::Round($v,8))|$sr|$hm";$ps.Add([PSCustomObject]@{Pulse=$k;TimeSec=[Math]::Round($k*$dt,4);PositionX=[Math]::Round($x,8);VelocityV=[Math]::Round($v,8);StrobeRad=$sr;Hamiltonian=$hm;FoldDigest=$acc.Substring(0,24)});$pts+=@{x=$x;y=$yn}};$W=56;$H=17;$G=New-Object 'char[,]' $H,$W;for($r=0;$r -lt $H;$r++){for($c=0;$c -lt $W;$c++){$G[$r,$c]=if($r -eq 8 -and $c -eq 28){'+'}elseif($r -eq 8){'-'}elseif($c -eq 28){'|'}else{' '}}};$mx=($pts|ForEach-Object{[Math]::Max([Math]::Abs($_.x),[Math]::Abs($_.y))}|Measure-Object -Maximum).Maximum;if($mx -le 0){$mx=1.0};$gl=@('1','2','3','4','5','6','7','8','9','A','B','C','D','E','F','@');for($i=0;$i -lt 16;$i++){$rowIdx=[Math]::Min($H-1,[Math]::Max(0,[int][Math]::Round(((1.0-($pts[$i].y/($mx*1.1)))*0.5)*($H-1))));$colIdx=[Math]::Min($W-1,[Math]::Max(0,[int][Math]::Round(((($pts[$i].x/($mx*1.1))+1.0)*0.5)*($W-1))));$G[$rowIdx,$colIdx]=$gl[$i]};$wh=(0..($H-1)|ForEach-Object{$r=$_;-join(0..($W-1)|ForEach-Object{$G[$r,$_]})}) -join "`n";$r2=H256 $acc;$sg=Sign-P384Hex "PHICS|$r2|$acc";return [ordered]@{protocol="PHICS-STROBE-1935";root256=$r2;finalRoot512=$acc;ecdsaP384Valid=$sg.Valid;pulses=$ps.ToArray();wheel=$wh}}
+function Invoke-RooHashLoom([string]$s512,[double]$yi,[double]$ya,[int]$h){$gl=@(' ','.',':','-','=','+','*','#','%','@');$wb=[bigint]::Parse("0"+$s512.Substring(0,64),[System.Globalization.NumberStyles]::HexNumber);$eb=[bigint]::Parse("0"+$s512.Substring(64,64),[System.Globalization.NumberStyles]::HexNumber);$pm=[bigint]::Parse("2147483647");$ls=H256 "LOOM|$s512|$h";$fr=[Collections.Generic.List[string]]::new();$at=0;for($r=0;$r -lt 16;$r++){$sb=[Text.StringBuilder]::new();$sh=([int64][bigint]::ModPow(($wb+[bigint]($r+$h)),[bigint]17,$pm)) -bxor ([int64][bigint]::ModPow(($eb+[bigint](($r*3)+1)),[bigint]31,$pm));for($c=0;$c -lt 48;$c++){$hb=[Convert]::ToInt32($ls.Substring((($c*2)%62),2),16);$ph=[Math]::Sin((($r+1)*($c+1)*$yi)/3.14159)+[Math]::Cos((($c-$r)*$ya)/1.61803);$en=(((($sh -shr ($c%31)) -bxor $hb) -band 255)/255.0*0.65)+((($ph+2.0)/4.0)*0.35);$gi=[int][Math]::Floor([Math]::Min(0.999,[Math]::Max(0.0,$en))*10);if($gi -ge 5){$at++};[void]$sb.Append($gl[$gi])};$rs=$sb.ToString();$fr.Add($rs);$ls=H256 "$ls|$r|$sh|$rs"};$tp=($fr -join "`n");return [ordered]@{rooHash256=(H256 "ROOHASH|$ls|$tp");warpResidue=($wb%$pm).ToString();weftResidue=($eb%$pm).ToString();threadDensity=[Math]::Round(($at/768.0)*100.0,2);dimensions="48x16";tapestry=$tp}}
+function Get-XyoTelemetry{$ss="LIVE_ISS_25544";$ws="LIVE_NOAA_SWPC";try{$i=Invoke-RestMethod -Uri "https://wheretheiss.at" -TimeoutSec 4 -ErrorAction Stop;$sat=@{lat=[Math]::Round([double]$i.latitude,5);lon=[Math]::Round([double]$i.longitude,5);alt=[Math]::Round([double]$i.altitude,2);vel=[Math]::Round([double]$i.velocity,1)}}catch{$ss="EPHEMERIS_FALLBACK";$u=[DateTimeOffset]::UtcNow.ToUnixTimeSeconds();$sat=@{lat=[Math]::Round([Math]::Sin($u/5400.0)*51.64,5);lon=[Math]::Round((($u%5400)/5400.0)*360.0-180.0,5);alt=418.5;vel=27580.0}};try{$kr=Invoke-RestMethod -Uri "https://noaa.gov" -TimeoutSec 4 -ErrorAction Stop;$kp=[double]$kr[$kr.Count-1][1]}catch{$ws="NOAA_FALLBACK";$kp=2.33};return @{satSource=$ss;swpcSource=$ws;sat=$sat;kp=$kp}}
+function Get-Entropoly([string]$sd){$dh=H256 "ENT|$sd";$g=@('#','@','%','*','+','=','-',':','.',' ');$st=-join(0..63|ForEach-Object{if(($_%3) -eq 0){'#'}elseif(($_%2) -eq 0){'+'}else{$g[[Convert]::ToInt32($dh.Substring(($_*2)%62,2),16)%10]}});$pv=-1.0;$cy=0;for($n=1;$n -le 16;$n++){$cy=$n;$sh=H256 "$dh|$st";$sb=[Text.StringBuilder]::new();$sv=0;for($i=0;$i -lt 64;$i++){$c=$st[$i];$mb=[Convert]::ToInt32($sh.Substring(($i*2)%62,2),16);if((($c -in @('#','@','+')) -or (($mb%4) -eq 0)) -and $c -ne '.'){[void]$sb.Append($c);$sv++}else{[void]$sb.Append('.')}};$ls=if($sv -eq 0){$st}else{$sb.ToString()};$rb=[Text.StringBuilder]::new();for($i=0;$i -lt 64;$i++){$c=$ls[$i];if($c -eq '.'){$l=if($i -gt 0){$ls[$i-1]}else{'#'};$r=if($i -lt 63){$ls[$i+1]}else{'#'};if($l -eq '#' -and $r -eq '#'){[void]$rb.Append('+')}elseif($l -in @('#','+') -or $r -in @('#','+')){[void]$rb.Append(':')}else{[void]$rb.Append('.')}}else{[void]$rb.Append($c)}};$st=$rb.ToString();$sg=H256 "$sv|$(H256 $ls)";$ct=@{};foreach($ch in "$sg|$st".ToCharArray()){$ct[$ch]=[int]$ct[$ch]+1};$me=0.0;foreach($k in $ct.Keys){$p=$ct[$k]/129.0;$me-=$p*[Math]::Log($p,2.0)};$me=[Math]::Round($me,6);if($me -eq $pv){break};$pv=$me};return @{Attractor=$st;MetaEntropy=$pv;Cycle=$cy;Hash=(H256 "$dh|$pv|$st")}}
+function Render-ChonQubit([double]$qp,[string]$pv,[double]$yi,[double]$ya){$g=@(' ','.',':','-','=','+','*','#','%','@');$phi=1.61803398875;$sm=([Convert]::ToInt32($pv.Substring(0,2),16)/255.0)*0.18;$cR=-0.7269+($sm*[Math]::Cos($qp)*($yi+0.5));$cI=0.1889+($sm*[Math]::Sin($qp*$phi)*($ya+0.5));$out=[Collections.Generic.List[string]]::new();for($y=0;$y -lt 14;$y++){$sb=[Text.StringBuilder]::new();$ny=(($y/13.0)*2.0-1.0)*1.15;for($x=0;$x -lt 58;$x++){$nx=(($x/57.0)*2.0-1.0)*1.48;$rad=[Math]::Sqrt(($nx*$nx)+($ny*$ny))+1e-6;$th=[Math]::Atan2($ny,$nx);$ko=([Math]::Sin(($th*3.0)+([Math]::Log($rad+0.08)*6.5)-$qp)*0.65)+([Math]::Cos(($rad*9.0)-($qp*0.8))*0.35);$mu=([Math]::Cos(($th*2.0)-([Math]::Log($rad+0.05)*5.2)+($qp*1.25))*0.70)+([Math]::Sin(($rad*11.5)+$th)*0.30);$kr=([Math]::Sin($th-([Math]::Log($rad+0.04)*($phi*3.2))+($qp*0.5))*0.72)+([Math]::Exp(-[Math]::Pow(($rad-0.32),2)*28.0)*[Math]::Cos($th+$qp)*0.28);$pz=([Math]::Cos(($nx*14.0)+$qp)+[Math]::Cos((($nx*0.5)+($ny*0.866))*14.0-$qp)+[Math]::Cos((($nx*0.5)-($ny*0.866))*14.0+$qp))/3.0;$zx=$nx+($ko*0.05)+($kr*0.05)+($pz*0.025);$zy=$ny+($mu*0.05)-($kr*0.05)+($pz*0.025);$it=0;while((($zx*$zx)+($zy*$zy) -le 4.0) -and ($it -lt 18)){$t=($zx*$zx)-($zy*$zy)+$cR;$zy=(2.0*$zx*$zy)+$cI;$zx=$t;$it++};$sc=(($it/18.0)*0.42)+([Math]::Abs(($ko*0.34)+($mu*0.33)+($kr*0.33))*0.43)+([Math]::Abs($pz)*0.15);[void]$sb.Append($g[[int][Math]::Floor([Math]::Min(0.999,[Math]::Max(0.0,$sc))*10)])};$out.Add($sb.ToString())};return ($out -join "`n")}
+$PriLed=Join-Path $PrimaryRepo "Matrix-Ledger";$ErcLed=Join-Path $Erc721Repo "Matrix-Ledger";[void][System.IO.Directory]::CreateDirectory($PriLed);[void][System.IO.Directory]::CreateDirectory($ErcLed);$DagJsonl=Join-Path $PriLed "sovereign_dag_ledger.jsonl"
+$GenBlockHash=H256 "GENESIS|$LicensorEntity|$SelfHash";$GenRoot512=H512 "GENESIS|$LicensorEntity|$SelfHash";$Chain=[Collections.ArrayList]@(@{Height=0;PrevHash=('0'*64);BlockHash=$GenBlockHash;StateRoot512=$GenRoot512;Yin=0.5;Yang=0.5;Art='GENESIS'})
+Add-SovereignBTreeKey -Tr $script:SovereignBTree -E ([PSCustomObject]@{Height=0;TsUtc="GENESIS";BlockHash=$GenBlockHash;NotaryRoot=$GenBlockHash;AtmosRoot=$GenBlockHash;RooHash=$GenBlockHash})
+if([System.IO.File]::Exists($DagJsonl)){$al=Get-Content -LiteralPath $DagJsonl -ErrorAction SilentlyContinue;if($al){$la=$null;foreach($ln in $al){if([string]::IsNullOrWhiteSpace($ln)){continue};try{$en=$ln|ConvertFrom-Json;if($en.PSObject.Properties['Height'] -and $en.PSObject.Properties['BlockHash']){Add-SovereignBTreeKey -Tr $script:SovereignBTree -E ([PSCustomObject]@{Height=[int]$en.Height;TsUtc=$(if($en.PSObject.Properties['TsUtc']){[string]$en.TsUtc}else{""});BlockHash=[string]$en.BlockHash;NotaryRoot=$(if($en.PSObject.Properties['NotaryRoot256'] -and $en.NotaryRoot256){[string]$en.NotaryRoot256}else{[string]$en.BlockHash});AtmosRoot=$(if($en.PSObject.Properties['AtmosRoot256'] -and $en.AtmosRoot256){[string]$en.AtmosRoot256}else{[string]$en.BlockHash});RooHash=$(if($en.PSObject.Properties['RooHash256'] -and $en.RooHash256){[string]$en.RooHash256}else{[string]$en.BlockHash})});if($en.PSObject.Properties['Artifact'] -and $en.Artifact -and [System.IO.File]::Exists($en.Artifact)){$la=[string]$en.Artifact}}}catch{}};if($la){try{$lb=Get-Content -LiteralPath $la -Raw|ConvertFrom-Json;if($lb.PSObject.Properties['Height'] -and $lb.PSObject.Properties['BlockHash']){$null=$Chain.Add($lb)}}catch{}}}}
+$script:AutoSeal=$false;$script:LastSeal=[DateTime]::UtcNow
+function Invoke-MasterSeal([bool]$GitPush=$false){
+  $tip=$Chain[$Chain.Count-1];$prevH=if($tip.PSObject.Properties['Height']){[int]$tip.Height}else{0};$prevB=if($tip.PSObject.Properties['BlockHash']){[string]$tip.BlockHash}else{('0'*64)};$prev512=if($tip.PSObject.Properties['StateRoot512'] -and $tip.StateRoot512){[string]$tip.StateRoot512}else{(H512 $prevB)}
+  $h=$prevH+1;$tsFull=[DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ss.fffffffZ');$tag=[DateTime]::UtcNow.ToString('yyyyMMddTHHmmssZ');$fwState=$script:LastFirewallState;$fwRoot=$fwState.firewallRoot256;$domainMinting=Get-MultiChainWalletState;$wRoot=$domainMinting.walletRoot256
+  $xyo=Get-XyoTelemetry;$atmosGrid=Get-AtmosphericWitnessGrid -pa $prevB -so $xyo.sat -kp $xyo.kp -h $h;$atRoot=$atmosGrid.atmosGridRoot256;$yin=[Math]::Round([Math]::Min(0.95,[Math]::Max(0.05,($xyo.kp/9.0)*0.85)),4);$yang=[Math]::Round(1.0-$yin,4)
+  $ent=Get-Entropoly "$prevB|$LicensorEntity|$fwRoot|$atRoot|$wRoot|$($xyo.sat.lat)|$($xyo.sat.lon)|$($xyo.kp)";$s512=H512 "$LicensorEntity|$PrimaryHost|$XyoResolution|$fwRoot|$atRoot|$wRoot|$($ent.Hash)|$($xyo|ConvertTo-Json -Compress)"
+  $sator81=Invoke-PiezoSatorSympathy81 -Seed512 $s512 -Yin $yin -Yang $yang -Height $h;$noRoot=$sator81.notaryRoot256;$strobe=Invoke-PhicsStrobe $s512;$loom=Invoke-RooHashLoom -s512 $s512 -yi $yin -ya $yang -h $h;$art=Render-ChonQubit ((2.0*[Math]::PI*0.32768*$h)+(($yin-$yang)*1.6180339)) $ent.Hash $yin $yang
+  $inv=Get-DirectoryInventoryMerkle -dp $PriLed;$absorbedRoot256=H256 "$prevB|$($inv.Root256)|$LicensorEntity|$fwRoot|$noRoot|$atRoot|$wRoot|$($strobe.root256)|$($loom.rooHash256)|$tsFull";$absorbedRoot512=H512 "$prev512|$($inv.Root512)|$absorbedRoot256|$s512";$ecdsaSign=Sign-P384Hex "FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE|$LicensorEntity|$h|$tsFull|$absorbedRoot256|$absorbedRoot512"
+  $absorbFileName="ABSORB_BLOCK_${h}_$tag.json";$absorbPayload=[ordered]@{policy="FORWARD_ONLY_ABSORB_ONLY_NEVER_DELETE";height=$h;timestampUtc=$tsFull;licensorEntity=$LicensorEntity;tldDomain=$PrimaryHost;xyoLedgerAnchor=$XyoResolution;engineeredBy=$EngineeredBy;identityParadigm=$fwState.identityParadigm;firewallRoot256=$fwRoot;notarySatorRoot256=$noRoot;sympathyCoherence="$($sator81.sympathyCoherencePct)%";previousHeight=$prevH;previousRoot256=$prevB;previousRoot512=$prev512;absorbedFileCount=$inv.Count;inventoryMerkleRoot=$inv.Root256;atmosGridRoot256=$atRoot;walletRoot256=$wRoot;rooHash256=$loom.rooHash256;absorbedRoot512=$absorbedRoot512;absorbedRoot256=$absorbedRoot256;ecdsaCurve="NIST-P384";ecdsaPublicKey=$EcdsaPublicKeyHex;ecdsaSignature=$ecdsaSign.Hex}
+  $absorbPath=Join-Path $PriLed $absorbFileName;$absorbPayload|ConvertTo-Json -Depth 5|Out-File -FilePath $absorbPath -Encoding UTF8 -Force;$astTreeText=Build-MerkleAstLines -L $absorbFileName -V $absorbPayload;$astFilePath=Join-Path $PriLed "KERNEL_AST_TREE_$tag.txt";[System.IO.File]::WriteAllText($astFilePath,"=== $LicensorEntity ($($PrimaryHost.ToUpperInvariant())) // FORWARD-ONLY MERKLE-AST TREE ===`n$astTreeText`n",[System.Text.UTF8Encoding]::new($false))
+  Add-SovereignBTreeKey -Tr $script:SovereignBTree -E ([PSCustomObject]@{Height=$h;TsUtc=$tsFull;BlockHash=$absorbedRoot256;NotaryRoot=$noRoot;AtmosRoot=$atRoot;RooHash=$loom.rooHash256});$btreeRoot=Get-BTreeMerkleRoot $script:SovereignBTree.Root;$btreeArt=Format-BTreeVisual $script:SovereignBTree.Root;$btreeMeta=[ordered]@{order=3;minDegree=2;totalKeys=$script:SovereignBTree.TotalKeys;treeDepth=(Get-BTreeDepth $script:SovereignBTree.Root);bTreeRoot256=$btreeRoot;visual=$btreeArt}
+  $sf=Join-Path $PriLed "PHICS_STROBE_1935_SEAL_$tag.json";$gTag="PHICS_STROBE_1935_${PrimaryHost}_$tag";$blk=[ordered]@{Height=$h;PrevHash=$prevB;TsUtc=$tsFull;LicensorEntity=$LicensorEntity;Host=$PrimaryHost;WebAnchor=$WebAnchor;SelfPath=$SelfPath;SelfSha256=$SelfHash;ChromaticFirewall=$fwState;PiezoSator81=$sator81;BlockHash=$absorbedRoot256;StateRoot512=$absorbedRoot512;ForwardOnlyAbsorb=$absorbPayload;MerkleAstVisual=$astTreeText;AtmosphericTruth=$atmosGrid;BTreeIndex=$btreeMeta;DomainMinting=$domainMinting;Yin=$yin;Yang=$yang;XyoTelemetry=$xyo;Entropoly=$ent;Strobe1935=$strobe;RooHashLoom=$loom;Art=$art;GitTag=$gTag}
+  $blk|ConvertTo-Json -Depth 7|Out-File -FilePath $sf -Encoding UTF8 -Force;Add-Content -LiteralPath $DagJsonl -Value (@{Height=$h;TsUtc=$tsFull;LicensorEntity=$LicensorEntity;ResolvesTo=$XyoResolution;FirewallRoot256=$fwRoot;NotaryRoot256=$noRoot;AtmosRoot256=$atRoot;AbsorbRoot256=$absorbedRoot256;WalletRoot256=$wRoot;BTreeRoot256=$btreeRoot;BlockHash=$absorbedRoot256;Strobe256=$strobe.root256;RooHash256=$loom.rooHash256;Artifact=$sf}|ConvertTo-Json -Compress) -Encoding UTF8;$null=$Chain.Add($blk);$script:LastSeal=[DateTime]::UtcNow
+  if([System.IO.File]::Exists($SelfPath)){Copy-Item -LiteralPath $SelfPath -Destination (Join-Path $PriLed "Invoke-RobdoeSovereign101.ps1") -Force -ErrorAction SilentlyContinue}
+  if([System.IO.File]::Exists($SignerKeyPath)){$p=$ErrorActionPreference;$ErrorActionPreference="Continue";$null=& ssh-keygen.exe -Y sign -f $SignerKeyPath -n "robdoenet-master-seal" $absorbPath 2>&1;$ErrorActionPreference=$p}
   Copy-Item -Path (Join-Path $PriLed '*') -Destination $ErcLed -Force -Recurse -ErrorAction SilentlyContinue
-
-  $syncStatus = @()
-  if($GitPush){
-    foreach($Repo in @($PrimaryRepo, $Erc721Repo)){
-      if([System.IO.Directory]::Exists((Join-Path $Repo ".git"))){
-        Push-Location $Repo
-        try{
-          $p=$ErrorActionPreference;$ErrorActionPreference="Continue"
-          & git add -A 2>&1|Out-Null; & git commit -m "[$PrimaryHost] Seal #$h ($XyoResolution) Root $($strobe.root256)" 2>&1|Out-Null
-          & git tag -a $gTag -m "Seal #$h | $XyoResolution | Root: $($strobe.root256)" 2>&1|Out-Null
-          $br=(& git rev-parse --abbrev-ref HEAD 2>$null).Trim(); if(-not $br -or $br -eq "HEAD"){$br="main"}
-          if((& git remote 2>$null) -contains "origin"){
-            & git push -u origin $br --follow-tags 2>&1|Out-Null
-            $syncStatus += "$Repo ($br -> origin)"
-          } else { $syncStatus += "$Repo ($br local)" }
-          $ErrorActionPreference=$p
-        }finally{Pop-Location}
-      }
-    }
-  } else { $syncStatus += "Local Ledger Only" }
-
-  Write-Host "`n=== PHICS STROBE 1935 // MULTI-CHAIN SOVEREIGN SEAL #$h ===" -ForegroundColor Cyan
-  ($strobe.pulses | Format-Table -AutoSize | Out-String).TrimEnd() | Write-Host -ForegroundColor White
-  Write-Host "`n--- MULTI-CHAIN RPC & WALLET TELEMETRY ($XyoResolution) ---" -ForegroundColor Yellow
-  foreach($w in $domainMinting.wallets){
-    $liveStr = ($w.Networks | ForEach-Object { if($_.Status -eq 'LIVE'){ "$($_.Network): $($_.Balance) $($_.Symbol) (n=$($_.Nonce))" } else { "$($_.Network): OFF" } }) -join " | "
-    Write-Host ("  {0} [{1}] -> {2}" -f $w.Address.Substring(0,10), $w.Type, $liveStr) -ForegroundColor Gray
-  }
-  Write-Host "`n--- STROBOSCOPIC PHASE-SPACE WHEEL (X vs V/w0 | Pulses 1..F,@) ---" -ForegroundColor Yellow
-  Write-Host $strobe.wheel -ForegroundColor Green
-  Write-Host @"
-
-ResolvesTo     : $XyoResolution (AutoMintDNS: $AutoMintDns)
-WalletRoot256  : $wRoot
-FinalRoot256   : $($strobe.root256)
-RooHash256     : $($loom.rooHash256) (Density: $($loom.threadDensity)%)
-ECDSAP384Valid : $($strobe.ecdsaP384Valid) | OpenSSHSigned: $sshSigned
-GitSync        : $($syncStatus -join ' | ')
-"@ -ForegroundColor Gray
-
-  return $blk
+  if($GitPush){foreach($Repo in @($PrimaryRepo,$Erc721Repo)){if([System.IO.Directory]::Exists((Join-Path $Repo ".git"))){Push-Location $Repo;try{$p=$ErrorActionPreference;$ErrorActionPreference="Continue";& git add -A 2>&1|Out-Null;& git commit -m "[$LicensorEntity] Absorb #$h" 2>&1|Out-Null;& git tag -a $gTag -m "[$LicensorEntity] #$h" 2>&1|Out-Null;if((& git remote 2>$null) -contains "origin"){$br=(& git rev-parse --abbrev-ref HEAD 2>$null).Trim();if(-not $br -or $br -eq "HEAD"){$br="main"};& git push -u origin $br --follow-tags 2>&1|Out-Null};$ErrorActionPreference=$p}finally{Pop-Location}}}}
+  Write-Host "`n=== 81-CELL SATOR SYMPATHY ($($sator81.sympathyCoherencePct)%) ===`n$($sator81.visualMatrix)`n`n=== MERKLE-AST ===`n$astTreeText" -ForegroundColor Cyan;return $blk
 }
-
-$null = Invoke-MasterSeal -GitPush $false
-
-# --- AUTO-PORT FALLBACK LISTENER (8080..8099) ---
-$Http = $null; $ListenPrefix = ""
-for ($port = $StartPort; $port -le ($StartPort + 19); $port++) {
-  $tryPrefix = "http://localhost:$port/"
-  $listener = [Net.HttpListener]::new()
-  $listener.Prefixes.Add($tryPrefix)
-  try {
-    $listener.Start()
-    $Http = $listener
-    $ListenPrefix = $tryPrefix
-    break
-  } catch { $listener.Close() }
-}
-if (-not $Http) { throw "No free port available between $StartPort and $($StartPort + 19)." }
-Write-Host "`n=== MASTER SOVEREIGN COCKPIT LIVE AT $ListenPrefix ===" -ForegroundColor Green
-
-$UI = @'
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="utf-8">
-<title>RobdoeNet Cockpit // aiagency101.xyo</title>
-<style>
-body{font-family:monospace;background:#06080d;color:#e2e8f0;max-width:1180px;margin:20px auto;padding:15px}
-.box{border:1px solid #2d3748;background:#0f1420;padding:14px;margin-bottom:14px;border-radius:4px}
-.g{color:#68d391}.b{color:#63b3ed}.y{color:#f6ad55}.p{color:#d6bcfa}.m{color:#718096}
-button{background:#1a202c;color:#fff;border:1px solid #4a5568;padding:6px 12px;cursor:pointer;margin-right:4px}
-pre.art{background:#030508;color:#68d391;padding:10px;overflow-x:auto;line-height:1.15;border:1px solid #1a202c}
-pre.loom{background:#05040a;color:#d6bcfa;padding:10px;overflow-x:auto;line-height:1.15;border:1px solid #2d2342}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px}
-th,td{border:1px solid #2d3748;padding:6px 8px;text-align:left}
-th{background:#171e2e;color:#90cdf4}
-</style>
-</head>
-<body>
-<h2>ROBDOENET // MULTI-CHAIN RPC &times; DOMAIN MINTING &times; PHICS-1935 &times; ROOHASH LOOM</h2>
-<div class="box">
-Block #<b id="h">-</b> | Resolves To: <b class="g" id="res">-</b> (Auto-Mint DNS: <b class="y" id="am">-</b>) |
-XYO Sat: <b class="g" id="sat">-</b> | NOAA Kp: <b class="y" id="kp">-</b><br><br>
-<button onclick="mine(0)">Seal Local</button>
-<button onclick="mine(1)">Seal + Git Push</button>
-<button id="autoBtn" onclick="toggleAuto()">Auto-Seal (15s): OFF</button><br><br>
-WalletRoot256: <code class="b" id="wr">-</code><br>
-PHICS FinalRoot256: <code class="g" id="pr256">-</code> (ECDSA-P384: <b class="g" id="ec">-</b>)<br>
-RooHash Loom Root: <code class="p" id="rh">-</code> (Thread Density: <b class="p" id="dens">-</b>%)<br>
-Block SHA-256: <code class="b" id="bh">-</code>
-<table>
-  <thead>
-    <tr><th>Wallet Address</th><th>Custody Tier</th><th>Local-31334</th><th>Local-31337</th><th>Eth-Mainnet</th><th>Polygon-PoS</th></tr>
-  </thead>
-  <tbody id="wtbody"></tbody>
-</table>
-</div>
-<div class="box">
-<b>RooHash Loom Tapestry (Warp &times; Weft Modular Lattice)</b>
-<pre class="loom" id="loom"></pre>
-</div>
-<div class="grid">
-<div class="box"><b>PHICS Strobe 1935 Phase Wheel</b><pre class="art" id="wheel"></pre></div>
-<div class="box"><b>Piezo-Quartz ChoN-Qubit Field</b><pre class="art" id="art"></pre></div>
-</div>
-<pre class="box" id="out">Loading...</pre>
-<script>
-function fmtNet(n){
-  if(!n||n.Status!=='LIVE')return '<span class="m">OFFLINE</span>';
-  return '<span class="g">'+n.Balance+' '+n.Symbol+'</span> <span class="m">(n='+n.Nonce+')</span>';
-}
-async function load(){
-  const r=await(await fetch('/api/tenet')).json(),d=r.Tip;
-  h.innerText=d.Height;
-  if(d.DomainMinting){
-    res.innerText=d.DomainMinting.resolvesTo;
-    am.innerText=d.DomainMinting.autoMintDns?'ON':'OFF';
-    wr.innerText=d.DomainMinting.walletRoot256;
-    wtbody.innerHTML=d.DomainMinting.wallets.map(w=>{
-      const m={};(w.Networks||[]).forEach(x=>m[x.Network]=x);
-      return '<tr><td><code>'+w.Address+'</code></td><td>'+w.Type+'</td><td>'+fmtNet(m['Local-31334'])+'</td><td>'+fmtNet(m['Local-31337'])+'</td><td>'+fmtNet(m['Eth-Mainnet'])+'</td><td>'+fmtNet(m['Polygon-PoS'])+'</td></tr>';
-    }).join('');
-  }
-  sat.innerText=d.XyoTelemetry.satSource+' ('+d.XyoTelemetry.sat.lat+', '+d.XyoTelemetry.sat.lon+')';
-  kp.innerText=d.XyoTelemetry.kp+' ('+d.XyoTelemetry.swpcSource+')';
-  autoBtn.innerText='Auto-Seal (15s): '+(r.AutoSeal?'ON':'OFF');
-  pr256.innerText=d.Strobe1935.root256; ec.innerText=d.Strobe1935.ecdsaP384Valid;
-  bh.innerText=d.BlockHash;
-  if(d.RooHashLoom){
-    rh.innerText=d.RooHashLoom.rooHash256;
-    dens.innerText=d.RooHashLoom.threadDensity;
-    loom.innerText=d.RooHashLoom.tapestry;
-  }
-  wheel.innerText=d.Strobe1935.wheel;art.innerText=d.Art;
-  const{Art,Strobe1935:{wheel:_w,pulses:_p,...sMeta},RooHashLoom:{tapestry:_t,...lMeta},...meta}=d;
-  meta.Strobe1935=sMeta;meta.RooHashLoom=lMeta;
-  out.innerText=JSON.stringify(meta,null,2);
-}
-async function mine(p){await fetch('/mine?push='+p,{method:'POST'});load();}
-async function toggleAuto(){await fetch('/auto',{method:'POST'});load();}
-setInterval(load,3000);load();
-</script>
-</body>
-</html>
+$null=Invoke-MasterSeal -GitPush $false; $Http=$null; $ListenPrefix=""
+for($port=$StartPort;$port -le ($StartPort+19);$port++){$tp="http://localhost:$port/";$li=[Net.HttpListener]::new();$li.Prefixes.Add($tp);try{$li.Start();$Http=$li;$ListenPrefix=$tp;break}catch{$li.Close()}}
+if(-not $Http){throw "No free port"}; Write-Host "`n=== $LicensorEntity COCKPIT LIVE AT $ListenPrefix ===" -ForegroundColor Green
+$UI=@'
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>ROBDOE PTY TLD // 81-Cell SATOR + Merkle-AST</title><style>body{font-family:monospace;background:#06080d;color:#e2e8f0;max-width:1280px;margin:20px auto;padding:15px}.box{border:1px solid #2d3748;background:#0f1420;padding:14px;margin-bottom:14px;border-radius:4px}.g{color:#68d391}.b{color:#63b3ed}.y{color:#f6ad55}.p{color:#d6bcfa}.m{color:#718096}.c{color:#4fd1c5}.r{color:#fc8181}button{background:#1a202c;color:#fff;border:1px solid #4a5568;padding:6px 12px;cursor:pointer;margin-right:4px}pre.art{background:#030508;color:#68d391;padding:10px;overflow-x:auto;line-height:1.15;border:1px solid #1a202c}pre.loom{background:#05040a;color:#d6bcfa;padding:10px;overflow-x:auto;line-height:1.15;border:1px solid #2d2342}pre.btree{background:#040a0d;color:#4fd1c5;padding:10px;overflow-x:auto;line-height:1.25;border:1px solid #234e52}pre.sator{background:#070510;color:#f6ad55;padding:10px;overflow-x:auto;line-height:1.35;border:1px solid #44337a;font-size:13px;letter-spacing:1px}pre.ast{background:#05070c;color:#e2e8f0;padding:10px;overflow-x:auto;line-height:1.25;border:1px solid #2d3748;font-size:11px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px}th,td{border:1px solid #2d3748;padding:6px 8px;text-align:left}th{background:#171e2e;color:#90cdf4}</style></head><body>
+<h2>ROBDOE PTY TLD // 81-CELL SATOR SYMPATHY &times; CHROMATIC FIREWALL v1.6.0 &times; MERKLE-AST</h2>
+<div class="box">Block #<b id="h">-</b> | Licensor: <b class="y" id="lic">ROBDOE PTY TLD</b> | Identity: <b class="g">THE_EMU_AND_THE_KANGAROO</b> | Policy: <b class="r">NO_RETREAT</b> | Mesh: <b class="g" id="res">-</b> | Files: <b class="c" id="fc">-</b><br><br><button onclick="mine(0)">Absorb &amp; Seal Local</button><button onclick="mine(1)">Seal + Git Push</button><button id="autoBtn" onclick="toggleAuto()">Auto-Seal: OFF</button><br><br>81-Cell SATOR Root256: <code class="y" id="snr">-</code> (Sympathy: <b class="y" id="scoh">-</b>%)<br>Firewall Root256: <code class="r" id="fwr">-</code> | Absorbed Root256: <code class="g" id="bh">-</code><br>AtmosGridRoot256: <code class="y" id="agr">-</code> | B-Tree Root: <code class="c" id="btr">-</code> (Keys: <b class="c" id="btk">-</b>)<br>WalletRoot256: <code class="b" id="wr">-</code> | RooHash: <code class="p" id="rh">-</code></div>
+<div class="grid"><div class="box"><b>81-Cell Piezo-Quartz SATOR Square</b><pre class="sator" id="satorVis"></pre></div><div class="box"><b>81-Cell Symbolic BCD Binary Lattice</b><pre class="sator" id="satorBin" style="font-size:11px;color:#68d391"></pre></div></div>
+<div class="box"><b>Forward-Only Merkle-AST Kernel Tree</b><pre class="ast" id="ast"></pre></div>
+<div class="box"><b>Global Atmospheric Truth Layer</b><table><thead><tr><th>Agency</th><th>Satellite</th><th>Band</th><th>Region</th><th>Source</th><th>Node</th><th>Temp/Albedo</th><th>Sub-Frame Hash256</th></tr></thead><tbody id="atbody"></tbody></table></div>
+<div class="box"><b>Domain Minting &times; Multi-Chain Wallets</b><table><thead><tr><th>Address</th><th>Tier</th><th>Local-31334</th><th>Local-31337</th><th>Eth-Mainnet</th><th>Polygon-PoS</th></tr></thead><tbody id="wtbody"></tbody></table></div>
+<div class="grid"><div class="box"><b>Order-3 B-Tree Index</b><pre class="btree" id="btree"></pre></div><div class="box"><b>RooHash Loom Tapestry</b><pre class="loom" id="loom"></pre></div></div>
+<div class="grid"><div class="box"><b>PHICS Strobe 1935 Wheel</b><pre class="art" id="wheel"></pre></div><div class="box"><b>Piezo-Quartz ChoN-Qubit Field</b><pre class="art" id="art"></pre></div></div>
+<script>function fmt(n){return(!n||n.Status!=='LIVE')?'<span class="m">OFFLINE</span>':'<span class="g">'+n.Balance+' '+n.Symbol+'</span> <span class="m">(n='+n.Nonce+')</span>';}async function load(){const r=await(await fetch('/api/tenet')).json(),d=r.Tip;h.innerText=d.Height;if(d.PiezoSator81){snr.innerText=d.PiezoSator81.notaryRoot256;scoh.innerText=d.PiezoSator81.sympathyCoherencePct;satorVis.innerText=d.PiezoSator81.visualMatrix;satorBin.innerText=d.PiezoSator81.binaryLattice;}if(d.ChromaticFirewall)fwr.innerText=d.ChromaticFirewall.firewallRoot256;if(d.ForwardOnlyAbsorb)fc.innerText=d.ForwardOnlyAbsorb.absorbedFileCount;if(d.MerkleAstVisual)ast.innerText=d.MerkleAstVisual;if(d.AtmosphericTruth){agr.innerText=d.AtmosphericTruth.atmosGridRoot256;atbody.innerHTML=(d.AtmosphericTruth.tiles||[]).map(t=>'<tr><td><b>'+t.Agency+'</b></td><td>'+t.Satellite+'</td><td>'+t.Band+'</td><td>'+t.Region+'</td><td class="g">'+t.Source+'</td><td class="c">'+t.WitnessNode+'</td><td>'+t.BrightnessK+'K / '+t.CloudAlbedo+'</td><td><code>'+t.SubFrameHash256+'</code></td></tr>').join('');}if(d.BTreeIndex){btr.innerText=d.BTreeIndex.bTreeRoot256;btk.innerText=d.BTreeIndex.totalKeys;btree.innerText=d.BTreeIndex.visual;}if(d.DomainMinting){res.innerText=d.DomainMinting.resolvesTo;wr.innerText=d.DomainMinting.walletRoot256;wtbody.innerHTML=d.DomainMinting.wallets.map(w=>{const m={};(w.Networks||[]).forEach(x=>m[x.Network]=x);return '<tr><td><code>'+w.Address+'</code></td><td>'+w.Type+'</td><td>'+fmt(m['Local-31334'])+'</td><td>'+fmt(m['Local-31337'])+'</td><td>'+fmt(m['Eth-Mainnet'])+'</td><td>'+fmt(m['Polygon-PoS'])+'</td></tr>';}).join('');}autoBtn.innerText='Auto-Seal: '+(r.AutoSeal?'ON':'OFF');bh.innerText=d.BlockHash;if(d.RooHashLoom){rh.innerText=d.RooHashLoom.rooHash256;loom.innerText=d.RooHashLoom.tapestry;}wheel.innerText=d.Strobe1935.wheel;art.innerText=d.Art;}async function mine(p){await fetch('/mine?push='+p,{method:'POST'});load();}async function toggleAuto(){await fetch('/auto',{method:'POST'});load();}setInterval(load,3000);load();</script></body></html>
 '@
-
-try{
-  while($Http.IsListening){
-    $ar=$Http.BeginGetContext($null,$null)
-    while(-not $ar.AsyncWaitHandle.WaitOne(500)){
-      if($script:AutoSeal -and (([DateTime]::UtcNow - $script:LastSeal).TotalSeconds -ge $AutoIntervalSec)){
-        $null=Invoke-MasterSeal -GitPush $false
-      }
-    }
-    $ctx=$Http.EndGetContext($ar);$req=$ctx.Request;$res=$ctx.Response;$p=$req.Url.AbsolutePath
-    if($p -eq '/api/tenet' -or $p -eq '/state'){$o=(@{AutoSeal=$script:AutoSeal;Tip=$Chain[$Chain.Count-1]}|ConvertTo-Json -Depth 7);$res.ContentType='application/json'}
-    elseif($p -eq '/api/wallets'){$o=($Chain[$Chain.Count-1].DomainMinting|ConvertTo-Json -Depth 5);$res.ContentType='application/json'}
-    elseif($p -eq '/api/xyo'){$o=($Chain[$Chain.Count-1].XyoTelemetry|ConvertTo-Json -Depth 4);$res.ContentType='application/json'}
-    elseif($p -eq '/api/strobe'){$o=($Chain[$Chain.Count-1].Strobe1935|ConvertTo-Json -Depth 4);$res.ContentType='application/json'}
-    elseif($p -eq '/api/loom'){$o=($Chain[$Chain.Count-1].RooHashLoom|ConvertTo-Json -Depth 4);$res.ContentType='application/json'}
-    elseif($p -eq '/mine' -and $req.HttpMethod -eq 'POST'){$push=($req.QueryString['push'] -eq '1');$null=Invoke-MasterSeal -GitPush $push;$o='{"ok":true}';$res.ContentType='application/json'}
-    elseif($p -eq '/auto' -and $req.HttpMethod -eq 'POST'){$script:AutoSeal=-not $script:AutoSeal;$o=(@{autoSeal=$script:AutoSeal}|ConvertTo-Json);$res.ContentType='application/json'}
-    else{$o=$UI;$res.ContentType='text/html'}
-    $b=[Text.Encoding]::UTF8.GetBytes($o);$res.OutputStream.Write($b,0,$b.Length);$res.Close()
-  }
-}finally{$Http.Stop();$Http.Close()}
+try{while($Http.IsListening){$ar=$Http.BeginGetContext($null,$null);while(-not $ar.AsyncWaitHandle.WaitOne(500)){if($script:AutoSeal -and (([DateTime]::UtcNow-$script:LastSeal).TotalSeconds -ge $AutoIntervalSec)){$null=Invoke-MasterSeal -GitPush $false}};$ctx=$Http.EndGetContext($ar);$req=$ctx.Request;$res=$ctx.Response;$p=$req.Url.AbsolutePath;if($p -eq '/api/tenet' -or $p -eq '/state'){$o=(@{AutoSeal=$script:AutoSeal;Tip=$Chain[$Chain.Count-1]}|ConvertTo-Json -Depth 7);$res.ContentType='application/json'}elseif($p -eq '/api/sator'){$o=($Chain[$Chain.Count-1].PiezoSator81|ConvertTo-Json -Depth 4);$res.ContentType='application/json'}elseif($p -eq '/api/firewall'){$o=($Chain[$Chain.Count-1].ChromaticFirewall|ConvertTo-Json -Depth 4);$res.ContentType='application/json'}elseif($p -eq '/api/absorb'){$o=($Chain[$Chain.Count-1].ForwardOnlyAbsorb|ConvertTo-Json -Depth 5);$res.ContentType='application/json'}elseif($p -eq '/api/atmos'){$o=($Chain[$Chain.Count-1].AtmosphericTruth|ConvertTo-Json -Depth 5);$res.ContentType='application/json'}elseif($p -eq '/api/btree'){$qH=$req.QueryString['h'];if($qH){$f=Search-SovereignBTree -N $script:SovereignBTree.Root -H ([int]$qH);$o=(@{QueryHeight=[int]$qH;Found=($null -ne $f);Entry=$f}|ConvertTo-Json -Depth 5)}else{$o=(@{Order=3;TotalKeys=$script:SovereignBTree.TotalKeys;Depth=(Get-BTreeDepth $script:SovereignBTree.Root);Root256=(Get-BTreeMerkleRoot $script:SovereignBTree.Root);Tree=$script:SovereignBTree.Root}|ConvertTo-Json -Depth 10)};$res.ContentType='application/json'}elseif($p -eq '/api/wallets'){$o=($Chain[$Chain.Count-1].DomainMinting|ConvertTo-Json -Depth 5);$res.ContentType='application/json'}elseif($p -eq '/mine' -and $req.HttpMethod -eq 'POST'){$null=Invoke-MasterSeal -GitPush ($req.QueryString['push'] -eq '1');$o='{"ok":true}';$res.ContentType='application/json'}elseif($p -eq '/auto' -and $req.HttpMethod -eq 'POST'){$script:AutoSeal=-not $script:AutoSeal;$o=(@{autoSeal=$script:AutoSeal}|ConvertTo-Json);$res.ContentType='application/json'}else{$o=$UI;$res.ContentType='text/html'};$b=[Text.Encoding]::UTF8.GetBytes($o);$res.OutputStream.Write($b,0,$b.Length);$res.Close()}}finally{$Http.Stop();$Http.Close()}
