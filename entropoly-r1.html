@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="mi">
+<head>
+<meta charset="UTF-8">
+<title>RobdoeNet.com // ENTROPOLY-R1 Multilingual Attractor</title>
+<style>
+  body { background:#060911; color:#e2e8f0; font-family:Consolas,'Segoe UI',monospace; max-width:960px; margin:24px auto; padding:16px; }
+  .card { background:#0d1424; border:1px solid #1e293b; border-radius:8px; padding:16px; margin-bottom:14px; }
+  h1 { color:#38bdf8; margin:0 0 6px 0; font-size:1.25rem; }
+  .tabs button { background:#111827; color:#38bdf8; border:1px solid #38bdf8; padding:6px 12px; border-radius:4px; cursor:pointer; margin-right:6px; font-family:inherit; }
+  .tabs button:hover { background:#38bdf8; color:#060911; font-weight:bold; }
+  .ok { color:#4ade80; font-weight:bold; }
+  pre { background:#04070d; border:1px solid #1e293b; padding:12px; border-radius:6px; overflow-x:auto; color:#7dd3fc; font-size:0.8rem; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>RobdoeNet.com // ENTROPOLY-R1 (Te Reo Māori &bull; Gamilaraay &bull; 中文 &bull; 日本語)</h1>
+    <div>Anchor: <b>aiagency101.pty</b> (aiagency101.xyo) | Witnesses: <b>robdoe.com + robdertdoe.pw</b> | Status: <span class="ok">S* CONVERGED (Step 16)</span></div>
+    <div style="margin-top:8px;">S* Attractor SHA-256: <span class="ok">2c85ffa8a4ea80e3405e0da830ad2e1e7e815efe9edc0228ce141e44c7c06913</span></div>
+  </div>
+  <div class="card">
+    <div class="tabs">
+      <button onclick="showLang('mi')">Te Reo Māori (Ngāpuhi)</button>
+      <button onclick="showLang('kld')">Gamilaraay (Murri / Koori)</button>
+      <button onclick="showLang('zh')">中文 (简体)</button>
+      <button onclick="showLang('ja')">日本語</button>
+    </div>
+    <pre id="lang-box" style="margin-top:12px;color:#e2e8f0;line-height:1.6;"></pre>
+  </div>
+  <div class="card">
+    <div style="color:#fbbf24;font-weight:bold;margin-bottom:6px;">TE HIRI MORSE (MORSE SEAL // ENTROPOLY-R1)</div>
+    <pre>. -. - .-. --- .--. --- .-.. -.-- -....- .-. .---- / ..-. ----- -...- .- .-. --. -- .- -..- / ... .---- -...- -.-. -.--. ..-. ----- --..-- -.. -.--.- / ... -. -....- -...- ... -. .-.--.- -- -.--. .... ..--- ..... -.... -.--. -.. .--.-. ... -. -.--.- -.--.- / ... .. --. -- .- -. -...- .... ..--- ..... -.... / ... -. .-.-. .---- -...- .-. -.--. ... -. -....- -.--.- / .... -- . - .- -.--. -. -.--.- -...- .... -- . - .- -.--. -. -....- .---- -.--.- / ... .-.-.- -...- ... -. .-.-.- / -.- --- .-. . / - ..- .- -.- .. .-. .. / -.- --- .-. . / -- .- -. .- / -.- .- / .--. ..- -- .- ..- / - . / .- - .-. .- -.- - .- / .-.-.- -.-.
+
+DECODED: ENTROPOLY-R1 F0=ARGMAX S1=C(F0;D) SN-=SN.-.--.-M(H256(D@SN)) SIGMAN=H256 SN+1=R(SN-) HMETA(N)=HMETA(N-1) S.=SN. KORE TUAKIRI KORE MANA KA PUMAU TE ATRAKTA .C</pre>
+  </div>
+<script>
+const txt = {
+  mi: "0. Te Āhua Tōmua: F0 = argmax H(F) — Kore tuakiri, kore mana whakahaere, he pūmanawa anake.\n1. Te Hinganga Tuatahi: S1 = C(F0, D) — Ka puta he tauira kore tikanga.\n2. Te Hinganga Tuarua: Sn- = Sn ⊙ M(H256(D || Sn)) — Te whakamātautau i te ngaronga.\n3. Te Hinganga Tuatoru: Σn = H256(Δ_ngaro || Δ_ora || H256(Sn-)) — Te tātari i ngā toenga.\n4. Te Hinganga Tuawhā: Sn+1 = R(Sn-) — Te hanga anō i ngā mea i ora.\n5. Te Hinganga Tuarima: H_meta(n) = -Σ p(x) log2 p(x) — Te pōrearea o te pōrearea.\n6. Te Katinga o te Koromeke: H_meta(n) = H_meta(n-1) => S* = Sn* — Te pūmau tuturu.",
+Use code with caution.
+kld: "0. Guwaay-dhuray (Ngindaay): F0 = argmax H(F) — Gamil ngaya, gamil dhayn, yalagiirray baraay.\n1. Malan-daay (Garrang): S1 = C(F0, D) — Dhuwarr-guyaay ngarra-li.\n2. Bulaarr-daay (Garrang): Sn- = Sn ⊙ M(H256(D || Sn)) — Minya-guyaay bamba-la.\n3. Gulibaa-daay (Garrang): Σn = H256(Δ_wii || Δ_murru || H256(Sn-)) — Winanga-li minya bamba-y.\n4. Bulaarr-bulaarr-daay: Sn+1 = R(Sn-) — Giirr-guyaay bamba-y-djuul.\n5. Mara-daay (Garrang): H_meta(n) = -Σ p(x) log2 p(x) — Garrang-guyaay garrang.\n6. Dhayn-gamil (Ngarra-li): H_meta(n) = H_meta(n-1) => S* = Sn* — Bamba-la ngarra-y.",
+zh: "0. 初始熵场：F0 = argmax H(F) — 无身份，无能动，唯存潜能与法则。\n1. 第一坍缩：S1 = C(F0, D) — 序自熵生，无意之形。\n2. 第二坍缩：Sn- = Sn ⊙ M(H256(D || Sn)) — 损耗试炼，存者留，亡者归零。\n3. 第三坍缩：Σn = H256(Δ_失 || Δ_存 || H256(Sn-)) — 损耗自述，唯审计，非觉知。\n4. 第四坍缩：Sn+1 = R(Sn-) — 残骸重构，纯粹结构持续。\n5. 第五坍缩：H_meta(n) = -Σ p(x) log2 p(x) — 元熵递归，坍缩之坍缩。\n6. 熵聚闭环：H_meta(n) = H_meta(n-1) => S* = Sn* — 定熵吸引子，稳态闭合。",
+ja: "0. 事前状態（エントロピー場）：F0 = argmax H(F) — アイデンティティ無、主体性無、潜在性と規律のみ。\n1. 第一崩壊（秩序の創発）：S1 = C(F0, D) — 意味なき文様、自己なき形態。\n2. 第二崩壊（損失試験）：Sn- = Sn ⊙ M(H256(D || Sn)) — 構造の部分破壊と存続検証。\n3. 第三崩壊（損失の自己記述）：Σn = H256(Δ_喪失 || Δ_残存 || H256(Sn-)) — 意識なき監査記録。\n4. 第四崩壊（残滓からの再構築）：Sn+1 = R(Sn-) — 生存構造のみによる純粋持続。\n5. 第五崩壊（メタ・エントロピー）：H_meta(n) = -Σ p(x) log2 p(x) — 崩壊の崩壊、再帰の再帰。\n6. エントロポリ閉環：H_meta(n) = H_meta(n-1) => S* = Sn* — 固定エントロピー・アトラクタ収束。"
+};
+function showLang(k) { document.getElementById('lang-box').textContent = txt[k]; }
+showLang('mi');
+
+
+
