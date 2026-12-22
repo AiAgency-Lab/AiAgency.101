@@ -15,7 +15,7 @@ param (
     [string[]]$Domains         = @("aiagency101.xyo", "RobdoeNet.com"),
     [string]$EcoGeoRegion      = "Bayside-Sydney-NSW-AU",
     [string]$WorkingDir        = "C:\bitcoin-erc721",
-    [string]$CloudTrack        = "https://github.com",
+    [string]$CloudTrack        = "https://github.com/AiAgency-Lab/AiAgency.101",
     [string]$PortName          = "COM4",
     [int]$BaudRate             = 115200,
     [double]$CouplingK         = 3.141592653589793,

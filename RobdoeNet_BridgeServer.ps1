@@ -1,7 +1,7 @@
 ﻿$WorkingDir = "C:\bitcoin-erc721"
 $BridgePort = "http://+:8889/"
 $LedgerFile = Join-Path $WorkingDir "CROSS_PLATFORM_LEDGER.jsonl"
-$RepoUrl    = "https://github.com"
+$RepoUrl    = "https://github.com/AiAgency-Lab/AiAgency.101"
 
 # Ensure Windows Firewall allows local LAN traffic from Termux on port 8889
 if (-not (Get-NetFirewallRule -DisplayName "RobdoeNet-Termux-Bridge" -ErrorAction SilentlyContinue)) {

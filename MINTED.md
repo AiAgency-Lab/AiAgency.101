@@ -1,4 +1,4 @@
-```
+﻿```
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║                                                                              ║
 ║                    ⟨⟩ WITNESSED PROOF-OF-EXISTENCE ⟨⟩                       ║
@@ -103,7 +103,7 @@ RFC3161 Timestamp:    GPS-backed, authority-signed
 
 ✅ **Technical:**
 - System running continuously (cycle-locked)
-- All 14 Byzantine engines synchronized (K ≥ 0.99)
+- All 14 Byzantine engines synchronized (K >= 0.917)
 - Multi-satellite verification operational
 - XYO witness ledger active and anchored
 - Production Docker infrastructure deployed

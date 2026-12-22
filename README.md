@@ -1,4 +1,4 @@
-   ```
+﻿   ```
     ╔═══════════════════════════════════════════════════════════════════╗
     ║                                                                   ║
     ║        🐻‍❄️  PIZZLEY BEAR ARCHITECTURE — SOVEREIGN TRUTH ENGINE   ║
@@ -105,7 +105,7 @@ The system is built on three cryptographic layers driven by 14-engine Byzantine 
 2. **Decomposition Layer** — SHA256 tile hashing and cryptographic fingerprinting of every grid tile
 3. **Witness Layer** — XYO bound-witness mesh + RFC3161 GPS-backed timestamping + immutable ledger anchoring
 
-**Consensus gate:** 14 engines · Supermajority 10/14 required · K ≥ 0.99 threshold — execution gates open only when K ≥ 0.99.
+**Consensus gate:** 14 engines · Supermajority 10/14 required · K >= 0.917 threshold — execution gates open only when K >= 0.917.
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the full engine ring design, persistence layer, and API gateway specification.
 
@@ -216,7 +216,7 @@ See [USE_CASES.md](USE_CASES.md) for detailed scenarios.
 | Trust model | Trust-based — believe the agency | Proof-based — verify the math |
 | Data integrity | Institutional attestation | SHA256 tile hashing + HMAC-SHA256 witness signatures |
 | Auditability | None (or proprietary) | Append-only immutable ledger |
-| Consensus | Single source | 14-engine Byzantine fault-tolerant (K ≥ 0.99) |
+| Consensus | Single source | 14-engine Byzantine fault-tolerant (K >= 0.917) |
 | Timestamping | Internal clock | RFC3161 GPS-backed authority |
 | Multi-source verification | Occasional | Always — BOM + Himawari-8 + GOES-16 + Meteosat |
 | Historical revision | Possible | Cryptographically prevented |
@@ -255,7 +255,7 @@ Full metric definitions, instrumentation, and Prometheus/Grafana configuration a
 - **RFC3161 Timestamping:** GPS-backed timestamp authority binds the signed hash bundle to an independently verifiable moment; backdating is cryptographically impossible.
 - **Append-Only Ledger:** The XYO witness ledger is write-once — no entry can be modified or deleted without breaking the chain of custody.
 - **Multi-Satellite Consensus:** Independent observations from BOM, Himawari-8, GOES-16, and Meteosat must converge before a tile is accepted.
-- **14-Engine Byzantine Fault Tolerance:** Decisions require K ≥ 0.99 coherence across 14 distributed engines; a single compromised engine cannot alter consensus.
+- **14-Engine Byzantine Fault Tolerance:** Decisions require K >= 0.917 coherence across 14 distributed engines; a single compromised engine cannot alter consensus.
 - **Non-Root Containers & Network Policies:** All services run as non-root; Kubernetes network policies restrict inter-service traffic to declared paths only.
 
 Full threat model and cryptographic specification: [SECURITY.md](SECURITY.md)
@@ -283,7 +283,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for implementation details and [SECURITY.
 
 Atmospheric Truth Layer is prepared for Series A diligence across all dimensions:
 
-- ✅ **Technical:** All 14 Byzantine engines synchronized (K ≥ 0.99); multi-satellite verification live; production Docker + Kubernetes infrastructure deployed; PostgreSQL + Redis persistence configured.
+- ✅ **Technical:** All 14 Byzantine engines synchronized (K >= 0.917); multi-satellite verification live; production Docker + Kubernetes infrastructure deployed; PostgreSQL + Redis persistence configured.
 - ✅ **Documentation:** Complete — README, ARCHITECTURE, API, DEPLOYMENT, SECURITY, BUSINESS, USE_CASES, and investor materials all present in this repository.
 - ✅ **Business case:** Market analysis, revenue model, and financial projections documented in [BUSINESS.md](BUSINESS.md) and [SERIES_A_PITCH.md](SERIES_A_PITCH.md).
 - ✅ **Security:** SHA256 + HMAC-SHA256 + RFC3161 + append-only ledger + non-root containers + network policies.

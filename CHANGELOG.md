@@ -1,4 +1,4 @@
-# Changelog
+﻿# Changelog
 
 All notable changes to Atmospheric Truth Layer are documented here.
 
@@ -27,7 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 - **Ultimate Engine (E02):** Byzantine consensus coordinator
   - 14-engine synchronization
   - K-value coherence metric computation (0.0 to 1.0)
-  - Execution gates (open only at K ≥ 0.99)
+  - Execution gates (open only at K >= 0.917)
   - 12 Byzantine layers
   - Phase space dynamics (dX/dt = -λ(X - X_ref))
   

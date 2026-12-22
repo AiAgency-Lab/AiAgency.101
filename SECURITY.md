@@ -1,4 +1,4 @@
-# SECURITY
+﻿# SECURITY
 
 ## Security Policy
 
@@ -40,7 +40,7 @@ If you discover a security vulnerability:
 
 - **14 distributed engines:** No single point of failure
 - **Supermajority required:** 10/14 engines must agree
-- **K-value threshold:** K ≥ 0.99 (99% minimum alignment)
+- **K-value threshold:** K >= 0.917 (99% minimum alignment)
 - **Proven mathematics:** PBFT-style consensus (30+ year track record)
 
 ### Layer 3: Data Integrity

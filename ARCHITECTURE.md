@@ -1,4 +1,4 @@
-# Architecture: Atmospheric Truth Layer
+﻿# Architecture: Atmospheric Truth Layer
 
 ## Overview
 
@@ -41,7 +41,7 @@ Result: Globally verifiable atmospheric truth grounded in mathematics, not insti
 │  │  ├─ Consensus algorithm: Byzantine (PBFT-style)                        │ │
 │  │  ├─ Supermajority: 10/14 required                                      │ │
 │  │  ├─ K-value threshold: ≥ 0.99 (99% coherence)                          │ │
-│  │  └─ Execution gates: Open only at K ≥ 0.99                            │ │
+│  │  └─ Execution gates: Open only at K >= 0.917                            │ │
 │  └────────────────────────────────────────────────────────────────────────┘ │
 └─────────────────────────────────────────────────────────────────────────────┘
                                      ↓
@@ -141,7 +141,7 @@ Result: Globally verifiable atmospheric truth grounded in mathematics, not insti
    ├─ All engines converge toward equilibrium
    ├─ Compute K-value: 1 / (1 + distance_to_equilibrium)
    ├─ K = 0.995 (99.5% alignment)
-   ├─ Check: K ≥ 0.99? YES
+   ├─ Check: K >= 0.917? YES
    └─ Execution gate OPENS
 
 5. WITNESS ATTESTATION
@@ -227,7 +227,7 @@ Phase 3: COMMIT
 ├─ Core ring collects all peer states
 ├─ Computes coherence metric K-value
 ├─ K = 1 / (1 + distance_to_equilibrium)
-├─ Check: K ≥ 0.99?
+├─ Check: K >= 0.917?
 │  IF YES: Execution gate OPENS
 │  IF NO: Return to Phase 1 (retry)
 └─ On success, consensus achieved
@@ -266,7 +266,7 @@ Interpretation:
 ├─ K = 0.999: Near-perfect consensus (highest confidence)
 └─ K = 1.00: Perfect consensus (mathematically ideal)
 
-Our execution gate threshold: K ≥ 0.99 (99% minimum alignment)
+Our execution gate threshold: K >= 0.917 (99% minimum alignment)
 ```
 
 ---

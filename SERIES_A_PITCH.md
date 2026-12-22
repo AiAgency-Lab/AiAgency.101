@@ -1,4 +1,4 @@
-# Series A Pitch Deck - Atmospheric Truth Layer
+﻿# Series A Pitch Deck - Atmospheric Truth Layer
 
 ## Deck Structure (50 Slides)
 
@@ -123,7 +123,7 @@ Confidence: 1.0 (100% signal quality)
 - Tolerates 4 failures/corruption
 - Requires 10/14 supermajority
 - K-value: Coherence metric (0.0 to 1.0)
-- Threshold: K ≥ 0.99 (99% alignment)
+- Threshold: K >= 0.917 (99% alignment)
 
 **Slide 16: K-Value (Coherence Metric)**
 - K = 1 / (1 + distance_to_equilibrium)
@@ -131,7 +131,7 @@ Confidence: 1.0 (100% signal quality)
 - K=0.50: Half-way converged (weak)
 - K=0.75: Strong convergence
 - K=0.99+: Near-perfect consensus
-- Execution gates open only at K ≥ 0.99
+- Execution gates open only at K >= 0.917
 - Prevents forged consensus
 
 **Slide 17: Consensus Convergence**

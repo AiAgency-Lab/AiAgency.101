@@ -4,3 +4,15 @@ cache/
 lib/
 .ipfs_local/
 *.log
+
+.env
+
+.env.lock
+
+config/.env.lock
+
+*.key
+
+*.pem
+
+venv/
