@@ -1,43 +1,39 @@
-{
-    "name":  "aiagency101.xyo // Diamond Hut Unified Seal #96",
-    "description":  "ENGINE-5D Elemental Quartz Lattice, XYO Bound Witness, and Reconciled Portfolio Truth anchored in an Order-4 B-Tree Root.",
-    "external_url":  "https://aiagency101.xyo",
+﻿{
+    "name":  "RobdoeNet.com (1 of 1)",
+    "description":  "1-of-1 Blockchain .COM Domain Asset engineered by robdoe | Anchored to aiagency101.pty | Dual Witnesses: robdoe.com \u0026 robdertdoe.pw.",
+    "external_url":  "https://RobdoeNet.com",
     "attributes":  [
                        {
-                           "value":  "aiagency101.xyo",
-                           "trait_type":  "Resolves To"
+                           "value":  "1 of 1",
+                           "trait_type":  "Edition"
                        },
                        {
-                           "value":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
-                           "trait_type":  "Self-Custody Vault 1"
+                           "value":  "RobdoeNet.com",
+                           "trait_type":  "Primary Domain"
                        },
                        {
-                           "value":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
-                           "trait_type":  "Self-Custody Vault 2"
+                           "value":  "aiagency101.pty",
+                           "trait_type":  "Domain Anchor"
                        },
                        {
-                           "value":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
-                           "trait_type":  "Custody Lite Signer"
+                           "value":  "robdoe.com",
+                           "trait_type":  "Witness 1"
                        },
                        {
-                           "value":  "0x67950442b559e8892cf66d9a9e6f5030e7f978663a34a56647d94339ce2ced95",
-                           "trait_type":  "B-Tree Root Hash"
+                           "value":  "robdertdoe.pw",
+                           "trait_type":  "Witness 2"
                        },
                        {
-                           "value":  "0x8ac840360229bb597433ef9a05ddd18c6387245ba12743bb404fd11e62adcb03",
-                           "trait_type":  "XYO Bound Witness"
+                           "value":  "4 x 13 = 52",
+                           "trait_type":  "Season Formula"
                        },
                        {
-                           "value":  "0x6ba5dd22204e33e9338425c6d49433b961217e83e088a177402288b199567204",
-                           "trait_type":  "Portfolio Truth SHA-256"
+                           "value":  "0.052 x 10 = 0.520",
+                           "trait_type":  "Seed Constant"
                        },
                        {
-                           "value":  "$73768355953.5",
-                           "trait_type":  "Reconciled Net NAV (USD)"
-                       },
-                       {
-                           "value":  "768f6e6a7dfc1565e194577ab3dda95ac20ccb49",
-                           "trait_type":  "Git Commit Seal"
+                           "value":  "ec098336127be35094ff44fc31350ff8f9d1ba963091cc3997175a1ee1a4776c",
+                           "trait_type":  "Genesis SHA-256"
                        }
                    ]
 }
