@@ -1,0 +1,61 @@
+﻿{
+    "system":  "RobdoeNet.com Live EcoGeo + Multi-Token Subsystem",
+    "status":  "LIVE_PRODUCTION_READY",
+    "primaryHost":  "RobdoeNet.com",
+    "linkedDomain":  "ERC721.com",
+    "anchors":  {
+                    "xyo":  "aiagency101.xyo",
+                    "pty":  "aiagency101.pty",
+                    "web":  "AiAgency101.pw",
+                    "witnesses":  [
+                                      "robdoe.com",
+                                      "robdertdoe.pw"
+                                  ]
+                },
+    "engineeredBy":  "robdoe",
+    "publishedUTC":  "2026-12-22T21:41:22.2816521Z",
+    "ecoGeoSubsystem":  {
+                            "region":  "AU_NSW_BEVERLY_HILLS_HORNSBY (-33.949, 151.081)",
+                            "phicsStrobe256":  "912a5cb66c05ef99074ca2912734f2219360bb4c8f6fc17fa64fa5606145345e",
+                            "charterSha256":  "f5d605ff8c2a0327339cc872b2b20252703f363ead0874ff1591639d4409e2aa",
+                            "tileMerkleRoot":  "43913e609e2b92d4a10e0a473ac4552255933d0b3fbeb8fd9e37f5a61d8d79c7",
+                            "constellation":  [
+                                                  "BOM",
+                                                  "Himawari",
+                                                  "GOES",
+                                                  "Meteosat"
+                                              ]
+                        },
+    "tokenStandards":  {
+                           "erc1155":  {
+                                           "endpoint":  "./erc1155.json",
+                                           "totalClasses":  52,
+                                           "seasons":  4,
+                                           "weeksPerSeason":  13
+                                       },
+                           "erc20":  {
+                                         "supply":  "52,000,000",
+                                         "endpoint":  "./erc20.json",
+                                         "invariant":  "4x13=52 | 0.052x10=0.520",
+                                         "symbol":  "RDN"
+                                     },
+                           "erc721":  {
+                                          "edition":  "1 of 1",
+                                          "endpoint":  "./erc721.json",
+                                          "genesisRoot":  "3a0c784d04662527232defa20e4bbd771a847511f2f207822b7abd81a1b13bbc",
+                                          "tokenId":  1
+                                      }
+                       },
+    "cryptographicRoots":  {
+                               "merkleDagRoot":  "ae2c7642de24afc4bd958fe1c0b390e02109d740a352dcea5a4ba8e2761d29e9",
+                               "order4BTreeRoot":  "903a5446820f5a9f42196f1e3a0f466ac07209a5b3c59ad54f0d23fd5de27963",
+                               "masterRollupRoot":  "0fafabc37188fa23bcf3d3ca3b3ea28cc55c11723a74818606fde180779dadd7"
+                           },
+    "commercialTier":  {
+                           "sha256":  "PENDING",
+                           "priceUSD":  20,
+                           "name":  "RobdoeNet Sovereign Suite v1.0.0 - 20 USD Lifetime Subscription",
+                           "bundlePath":  "./releases/RobdoeNet_Sovereign_Suite_v1.0.0.zip",
+                           "billing":  "One-Time Lifetime Access"
+                       }
+}
