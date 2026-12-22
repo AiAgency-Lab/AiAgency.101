@@ -1,6 +1,6 @@
 ﻿{
-    "name":  "RobdoeNet.com // 1-of-1 Genesis Domain Asset",
-    "description":  "Permanent 1-of-1 Blockchain .COM Domain Attestation (RobdoeNet.com / ERC721.com) anchored to aiagency101.pty and witnessed by robdoe.com \u0026 robdertdoe.pw.",
+    "name":  "RobdoeNet.com // ERC721.com (1 of 1 Permanent Lock)",
+    "description":  "Permanent 1-of-1 Blockchain .COM Domain \u0026 Web3 Control Registry (RobdoeNet.com / ERC721.com) resolving to aiagency101.xyo \u0026 aiagency101.pty, witnessed by robdoe.com \u0026 robdertdoe.pw.",
     "external_url":  "https://RobdoeNet.com",
     "attributes":  [
                        {
@@ -8,12 +8,20 @@
                            "trait_type":  "Edition"
                        },
                        {
+                           "value":  "1",
+                           "trait_type":  "Token ID"
+                       },
+                       {
                            "value":  "RobdoeNet.com",
                            "trait_type":  "Primary Domain"
                        },
                        {
                            "value":  "ERC721.com",
-                           "trait_type":  "Linked Domain"
+                           "trait_type":  "ERC-721 Domain"
+                       },
+                       {
+                           "value":  "aiagency101.xyo",
+                           "trait_type":  "XYO Resolution"
                        },
                        {
                            "value":  "aiagency101.pty",
@@ -28,32 +36,32 @@
                            "trait_type":  "Witness 2"
                        },
                        {
-                           "value":  "robdoe",
-                           "trait_type":  "Engineered By"
+                           "value":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                           "trait_type":  "Wallet W1"
+                       },
+                       {
+                           "value":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                           "trait_type":  "Wallet W2"
+                       },
+                       {
+                           "value":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                           "trait_type":  "Wallet W3"
                        },
                        {
                            "value":  "4x13=52 | 0.052x10=0.520",
                            "trait_type":  "Math Invariants"
                        },
                        {
-                           "value":  "ec098336127be35094ff44fc31350ff8f9d1ba963091cc3997175a1ee1a4776c",
-                           "trait_type":  "Genesis Mint SHA256"
+                           "value":  "3a0c784d04662527232defa20e4bbd771a847511f2f207822b7abd81a1b13bbc",
+                           "trait_type":  "Permanent Lock Root"
                        },
                        {
-                           "value":  "PENDING",
-                           "trait_type":  "XYO Satellite Root"
+                           "value":  "2026-12-22T15:39:26.1546202Z",
+                           "trait_type":  "Locked UTC"
                        },
                        {
-                           "value":  "216db8c8ec6dc7660e078646a9dc18dbeff14d24218054d584c6af0e289f58f8",
-                           "trait_type":  "TMR BlackBox Root"
-                       },
-                       {
-                           "value":  "8483f8f6e51b2dcb8c65a74f54a321d0cbc85fe8a62b61979bc2f8970d5a8b9d",
-                           "trait_type":  "Markov Chain Root"
-                       },
-                       {
-                           "value":  "2026-12-22T15:34:22.2388240Z",
-                           "trait_type":  "Published UTC"
+                           "value":  "52f450cbabd8e50fdb2721a31d05c0f52d7ef88b8212a3c8c0f6c96b01f08474",
+                           "trait_type":  "B-Tree Merkle Root"
                        }
                    ]
 }
