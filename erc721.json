@@ -62,6 +62,14 @@
                        {
                            "value":  "52f450cbabd8e50fdb2721a31d05c0f52d7ef88b8212a3c8c0f6c96b01f08474",
                            "trait_type":  "B-Tree Merkle Root"
+                       },
+                       {
+                           "value":  "f87e78edb9b43edc83c6e633c12f565ffd591b6db44aa21ac815e759f2005863",
+                           "trait_type":  "Satoshi Merkle Root"
+                       },
+                       {
+                           "value":  "000055ed2a334dd2ab103cc12cd181d752d9c4e495eeedd1d96cc36992d516d1",
+                           "trait_type":  "BlockDAG PoW Hash"
                        }
                    ]
 }
